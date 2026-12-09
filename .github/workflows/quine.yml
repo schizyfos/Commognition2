@@ -31,12 +31,28 @@ jobs:
       - name: Generate Markmap
         run: npx markmap-cli README.md -o index.html --no-open
 
-      - name: Collapse branches on load
+      - name: Collapse branches before render
         run: |
           python -c '
-          import re
           html = open("index.html", encoding="utf-8").read()
-          html = re.sub(r"(\"content\":\"<strong>[^<]+</strong>\")", r"\1,\"payload\":{\"fold\":1}", html)
+          patch = """<script>
+          (function(){
+            const origCreate = window.markmap && window.markmap.Markmap && window.markmap.Markmap.create;
+            if (origCreate) {
+              window.markmap.Markmap.create = function(svg, opts, data) {
+                if (data && data.children) {
+                  data.children.forEach(c => { c.payload = Object.assign({}, c.payload, { fold: 1 }); });
+                }
+                return origCreate.call(this, svg, opts, data);
+              };
+            }
+          })();
+          </script>"""
+          html = html.replace("</body>", patch + "</body>")
+          # Presunieme nas patch tesne pred posledny skript v body, ktory vola Markmap.create
+          parts = html.rsplit("<script>", 2)
+          if len(parts) == 3:
+              html = parts[0] + patch.replace("</body>", "") + "<script>" + parts[1]
           open("index.html", "w", encoding="utf-8").write(html)
           '
 
