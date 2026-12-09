@@ -4,7 +4,7 @@ import re
 import urllib.request
 from collections import defaultdict
 
-SUBSTACK_URL = "https://substack.com"
+SUBSTACK_URL = "https://ivanbaltay271484.substack.com"
 ROOT_POST_URL = f"{SUBSTACK_URL}/p/splnanie-renyiho-sna-0"
 CACHE_FILE = "substack_cache.json"
 
