@@ -25,7 +25,7 @@ if os.path.exists(CACHE_FILE):
     with open(CACHE_FILE, "r", encoding="utf-8") as f:
         cache = json.load(f)
 
-# 1. Načítanie presných názvov a dátumov z posts.csv
+# 1. Presné názvy a dátumy z posts.csv
 date_map = {}
 if os.path.exists(CSV_FILE):
     with open(CSV_FILE, "r", encoding="utf-8") as f:
@@ -44,7 +44,7 @@ if os.path.exists(CSV_FILE):
                 if post_date:
                     cache[url]["date"] = post_date
 
-# 2. Načítanie nových článkov vrátane presnej sekcie cez Substack JSON API
+# 2. Nové články vrátane presnej sekcie cez Substack API
 api_ok = False
 try:
     req = urllib.request.Request(
@@ -65,8 +65,6 @@ try:
                 if url == ROOT_POST_URL:
                     continue
                 sec = (p.get("section_name") or "").strip()
-                if not sec and isinstance(p.get("publishedBylines"), list):
-                    pass
                 if sec not in ALLOWED_SECTIONS and url in cache:
                     sec = cache[url].get("section", "OTHER")
                 if sec in ALLOWED_SECTIONS:
@@ -74,7 +72,7 @@ try:
 except Exception as e:
     print("Substack API fallback na RSS:", e)
 
-# 3. Záložný RSS feed (ak by API dočasne neodpovedalo)
+# 3. Záložný RSS feed
 if not api_ok:
     try:
         req = urllib.request.Request(
@@ -114,7 +112,6 @@ if not api_ok:
 with open(CACHE_FILE, "w", encoding="utf-8") as f:
     json.dump(cache, f, ensure_ascii=False, indent=2)
 
-# Zoradenie od najnovších po najstaršie
 sorted_items = sorted(
     cache.items(),
     key=lambda kv: kv[1].get("date") or date_map.get(kv[0], ""),
@@ -129,7 +126,20 @@ for url, info in sorted_items:
     if sec in tree:
         tree[sec].append((info.get("title", ""), url))
 
-lines = [f"# [Commognition]({ROOT_POST_URL})", ""]
+lines = [
+    "---",
+    "markmap:",
+    "  initialExpandLevel: 2",
+    "  maxWidth: 420",
+    "  spacingVertical: 10",
+    "  spacingHorizontal: 110",
+    "  duration: 350",
+    "---",
+    "",
+    f"# [Commognition]({ROOT_POST_URL})",
+    ""
+]
+
 for sec_name in ALLOWED_SECTIONS:
     items = tree[sec_name]
     if not items:
