@@ -1,7 +1,7 @@
 import json
 from playwright.sync_api import sync_playwright
 
-SUBSTACK_URL = "https://ivanbaltay271484.substack.com"
+SUBSTACK_URL = "https://substack.com"
 ROOT_POST_URL = f"{SUBSTACK_URL}/p/splnanie-renyiho-sna-0"
 
 ALLOWED_SECTIONS = [
@@ -23,9 +23,9 @@ with sync_playwright() as p:
         user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
     )
     page = context.new_page()
-    page.goto(SUBSTACK_URL, wait_until="networkidle", timeout=30000)
+    page.goto(SUBSTACK_URL, wait_until="domcontentloaded", timeout=45000)
+    page.wait_for_timeout(2000)
 
-    # Získanie presnej mapy sekcií (ID -> Názov) priamo zo stránky
     sections_data = page.evaluate("""() => {
         try {
             const pub = window._preloads?.pub || window._preloads?.publication || {};
@@ -36,7 +36,6 @@ with sync_playwright() as p:
         if s.get("id") and s.get("name"):
             section_map[s["id"]] = s["name"].strip()
 
-    # Stiahnutie všetkých článkov cez interné fetch priamo v kontexte prehliadača
     all_posts = page.evaluate("""async () => {
         let posts = [], offset = 0;
         while (true) {
@@ -86,5 +85,4 @@ for sec_name in ALLOWED_SECTIONS:
 
 with open("README.md", "w", encoding="utf-8") as f:
     f.write("\n".join(lines))
-
 
