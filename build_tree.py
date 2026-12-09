@@ -1,4 +1,3 @@
-python
 import urllib.request
 import xml.etree.ElementTree as ET
 import re
@@ -17,7 +16,6 @@ SECTIONS = {
 }
 
 def get_subbranch(title):
-    # Automaticky zoskupí série (napr. "Spĺňanie Rényiho sna 1" -> "Spĺňanie Rényiho sna")
     clean = re.sub(r'[\s\-–:]+(\d+|I+|V+|X+)$', '', title).strip()
     if ":" in clean:
         return clean.split(":", 1)[0].strip()
@@ -25,14 +23,7 @@ def get_subbranch(title):
         return clean.split("–", 1)[0].strip()
     return clean if len(clean) < 40 else "Ostatné dialógy"
 
-# Nastavenie Markmapu: na začiatku rozbalí LEN prvé 2 úrovne (Root + Hlavné sekcie)
 lines = [
-    "---",
-    "markmap:",
-    "  initialExpandLevel: 2",
-    "  maxWidth: 300",
-    "---",
-    "",
     f"# [Commognition — Readme (Root)]({ROOT_POST_URL})",
     ""
 ]
@@ -57,7 +48,6 @@ for slug, sec_name in SECTIONS.items():
     if subbranches:
         lines.append(f"## {sec_name}")
         for branch, items in subbranches.items():
-            # Ak má séria viac článkov, vytvorí pod-konár; ak je článok sám, dá ho priamo
             if len(items) > 1:
                 lines.append(f"### {branch} ({len(items)})")
                 for title, link in items:
@@ -69,3 +59,4 @@ for slug, sec_name in SECTIONS.items():
 
 with open("README.md", "w", encoding="utf-8") as f:
     f.write("\n".join(lines))
+
