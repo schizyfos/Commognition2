@@ -1,7 +1,7 @@
 import csv
 import os
 
-SUBSTACK_URL = "https://substack.com"
+SUBSTACK_URL = "https://ivanbaltay271484.substack.com"
 ROOT_POST_URL = f"{SUBSTACK_URL}/p/splnanie-renyiho-sna-0"
 
 # Presne vašich 7 položiek menu (žiadne ďalšie sekcie nevzniknú)
