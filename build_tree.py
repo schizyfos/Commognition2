@@ -3,17 +3,43 @@ import os
 import re
 from collections import defaultdict
 
-SUBSTACK_URL = "https://ivanbaltay271484.substack.com"
+SUBSTACK_URL = "https://substack.com"
 ROOT_POST_URL = f"{SUBSTACK_URL}/p/splnanie-renyiho-sna-0"
 
+# Rozšírené kľúčové slová pre vaše 7 hlavných konárov
 BRANCH_RULES = [
-    ("Slovník", ["slovník", "definícia", "pojem", "význam", "jazyk", "terminológia", "metafora"]),
-    ("Kalibrácia", ["kalibrácia", "predikcia", "odhad", "pravdepodobnosť", "chyba", "omyl", "istota", "bayesian", "realistický"]),
-    ("Testovanie", ["testovanie", "test", "hádanka", "experiment", "dôkaz", "falzifikácia", "overenie", "pokus"]),
-    ("Štruktúrovanie", ["štruktúr", "mapa", "bludisko", "toy pomôcka", "hranica", "zásah hranicou", "architektúra", "systém", "lešenie", "okraj"]),
-    ("Zovšeobecňovanie", ["zovšeobecn", "abstrakcia", "fyzikálna poézia", "manifest", "princíp", "zákon", "teória", "univerzál", "efektívnej vyčísliteľnosti", "nestlačiteľnosť"]),
-    ("Prepájanie", ["prepájanie", "prepojenie", "analógia", "kontext", "roj", "multiagent", "komunikácia", "dialóg", "commognition", "spĺňanie rényiho sna"]),
-    ("Naučiteľnosť", ["naučiteľnosť", "učenie", "pochopiť", "porozumenie", "počúvanie", "tvorivosť", "optimalizácia", "vzdelávanie", "myslenie", "poznanie"])
+    ("Slovník", [
+        "slovník", "definícia", "pojem", "význam", "jazyk", "terminológia",
+        "metafora", "slovo", "pomenovanie", "znak", "symbol"
+    ]),
+    ("Kalibrácia", [
+        "kalibrácia", "predikcia", "odhad", "pravdepodobnosť", "chyba", "omyl",
+        "istota", "bayesian", "realistický", "miera", "presnosť", "váha", "riziko"
+    ]),
+    ("Testovanie", [
+        "testovanie", "test", "hádanka", "experiment", "dôkaz", "falzifikácia",
+        "overenie", "pokus", "simulácia", "úloha", "problém", "riešenie", "paradox"
+    ]),
+    ("Štruktúrovanie", [
+        "štruktúr", "mapa", "bludisko", "toy pomôcka", "hranica", "zásah hranicou",
+        "architektúra", "systém", "lešenie", "okraj", "vrstva", "strom", "sieť",
+        "hierarchia", "poriadok", "tvar", "priestor", "uzol"
+    ]),
+    ("Zovšeobecňovanie", [
+        "zovšeobecn", "abstrakcia", "fyzikálna poézia", "manifest", "princíp",
+        "zákon", "teória", "univerzál", "efektívnej vyčísliteľnosti",
+        "nestlačiteľnosť", "pravidlo", "vzor", "invariant", "podstata", "filozofia"
+    ]),
+    ("Prepájanie", [
+        "prepájanie", "prepojenie", "analógia", "kontext", "roj", "multiagent",
+        "komunikácia", "dialóg", "commognition", "spĺňanie rényiho sna",
+        "vzťah", "most", "spojenie", "rozhovor", "interakcia", "zdieľanie"
+    ]),
+    ("Naučiteľnosť", [
+        "naučiteľnosť", "učenie", "pochopiť", "porozumenie", "počúvanie",
+        "tvorivosť", "optimalizácia", "vzdelávanie", "myslenie", "poznanie",
+        "intuícia", "pozornosť", "pamäť", "návyk", "zručnosť", "inteligencia", "ai", "llm"
+    ])
 ]
 
 tree = {branch: [] for branch, _ in BRANCH_RULES}
@@ -47,7 +73,7 @@ if os.path.exists("posts.csv"):
             else:
                 tree["Ostatné nezaradené"].append((title, url))
 
-def make_subbranches(items):
+def group_series(items):
     groups = defaultdict(list)
     for title, url in items:
         base = re.split(r'\s+[-–:]\s+', title, maxsplit=1)[0]
@@ -56,13 +82,14 @@ def make_subbranches(items):
             base = " ".join(base.split()[:3])
         groups[base].append((title, url))
 
-    merged = defaultdict(list)
-    for base, grp in groups.items():
+    # Ak má séria 2+ článkov, vytvorí pod-uzol; samostatné články idú PRIAMO pod sekciu
+    result = []
+    for base, grp in sorted(groups.items(), key=lambda x: len(x[1]), reverse=True):
         if len(grp) >= 2:
-            merged[base].extend(grp)
+            result.append((base, grp))
         else:
-            merged["Samostatné texty"].extend(grp)
-    return merged
+            result.append((None, grp))
+    return result
 
 lines = [
     f"# [Commognition — Readme (Root)]({ROOT_POST_URL})",
@@ -73,9 +100,8 @@ for branch_name, items in tree.items():
     if not items:
         continue
     lines.append(f"## {branch_name} ({len(items)})")
-    subs = make_subbranches(items)
-    for sub_name, sub_items in sorted(subs.items(), key=lambda x: len(x[1]), reverse=True):
-        if len(sub_items) > 1:
+    for sub_name, sub_items in group_series(items):
+        if sub_name:
             lines.append(f"### {sub_name} ({len(sub_items)})")
             for title, url in sub_items:
                 lines.append(f"- [{title}]({url})")
