@@ -1,4 +1,4 @@
-vimport re
+import re
 from playwright.sync_api import sync_playwright
 
 SUBSTACK_URL = "https://" + "ivanbaltay271484" + ".substack.com"
