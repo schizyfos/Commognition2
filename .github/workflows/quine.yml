@@ -39,18 +39,12 @@ jobs:
         run: |
           python -c '
           html = open("index.html", encoding="utf-8").read()
+          html = html.replace("{\"colorFreezeLevel\":2}", "{\"colorFreezeLevel\":2,\"duration\":0,\"initialExpandLevel\":2}")
           script = """<script>
           setInterval(() => {
-            if (window.mm && window.mm.state && window.mm.state.data && !window._folded) {
-              window._folded = true;
-              window.mm.setOptions({ duration: 0 });
-              const d = window.mm.state.data;
-              if (d.children) d.children.forEach(c => c.payload = Object.assign({}, c.payload, { fold: 1 }));
-              window.mm.setData(d);
-              window.mm.fit().then(() => {
-                window.mm.rescale(2.2);
-                setTimeout(() => window.mm.setOptions({ duration: 300 }), 100);
-              });
+            if (window.mm && !window._scaled) {
+              window._scaled = true;
+              window.mm.rescale(1.6).then(() => window.mm.setOptions({ duration: 250 }));
             }
           }, 50);
           </script>"""
