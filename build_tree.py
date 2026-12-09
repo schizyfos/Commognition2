@@ -1,11 +1,10 @@
 import csv
 import os
-import re
-from collections import defaultdict
 
-SUBSTACK_URL = "https://ivanbaltay271484.substack.com"
+SUBSTACK_URL = "https://substack.com"
 ROOT_POST_URL = f"{SUBSTACK_URL}/p/splnanie-renyiho-sna-0"
 
+# Presne vašich 7 položiek menu (žiadne ďalšie sekcie nevzniknú)
 BRANCH_RULES = [
     ("Slovník", [
         "slovník", "definícia", "pojem", "význam", "jazyk", "terminológia",
@@ -34,15 +33,10 @@ BRANCH_RULES = [
         "komunikácia", "dialóg", "commognition", "spĺňanie rényiho sna",
         "vzťah", "most", "spojenie", "rozhovor", "interakcia", "zdieľanie"
     ]),
-    ("Naučiteľnosť", [
-        "naučiteľnosť", "učenie", "pochopiť", "porozumenie", "počúvanie",
-        "tvorivosť", "optimalizácia", "vzdelávanie", "myslenie", "poznanie",
-        "intuícia", "pozornosť", "pamäť", "návyk", "zručnosť", "inteligencia", "ai", "llm"
-    ])
+    ("Naučiteľnosť", [])  # Všetky zvyšné články idú sem, nevzniká žiadne "Nezaradené"
 ]
 
 tree = {branch: [] for branch, _ in BRANCH_RULES}
-tree["Ostatné nezaradené"] = []
 
 if os.path.exists("posts.csv"):
     with open("posts.csv", mode="r", encoding="utf-8") as f:
@@ -61,31 +55,13 @@ if os.path.exists("posts.csv"):
                 continue
 
             search_text = f"{title} {subtitle}".lower()
-            matched_branch = None
+            matched_branch = "Naučiteľnosť"
             for branch_name, keywords in BRANCH_RULES:
-                if any(kw in search_text for kw in keywords):
+                if keywords and any(kw in search_text for kw in keywords):
                     matched_branch = branch_name
                     break
 
-            if matched_branch:
-                tree[matched_branch].append((title, url))
-            else:
-                tree["Ostatné nezaradené"].append((title, url))
-
-def group_series(items):
-    groups = defaultdict(list)
-    for title, url in items:
-        base = re.split(r'\s+[-–:]\s+', title, maxsplit=1)[0]
-        base = re.sub(r'\s+\d+$', '', base).strip()
-        groups[base].append((title, url))
-
-    result = []
-    for base, grp in sorted(groups.items(), key=lambda x: len(x[1]), reverse=True):
-        if len(grp) >= 2:
-            result.append((base, grp))
-        else:
-            result.append((None, grp))
-    return result
+            tree[matched_branch].append((title, url))
 
 lines = [
     f"# [Commognition — Readme (Root)]({ROOT_POST_URL})",
@@ -96,14 +72,8 @@ for branch_name, items in tree.items():
     if not items:
         continue
     lines.append(f"## {branch_name} ({len(items)})")
-    for sub_name, sub_items in group_series(items):
-        if sub_name:
-            lines.append(f"### {sub_name} ({len(sub_items)})")
-            for title, url in sub_items:
-                lines.append(f"- [{title}]({url})")
-        else:
-            title, url = sub_items[0]
-            lines.append(f"- [{title}]({url})")
+    for title, url in items:
+        lines.append(f"- [{title}]({url})")
     lines.append("")
 
 with open("README.md", "w", encoding="utf-8") as f:
