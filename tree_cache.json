@@ -1,770 +1,962 @@
 {
   "https://ivanbaltay271484.substack.com/p/pocuvanie": {
     "title": "Počúvanie",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-11-18T19:15:51.757Z"
   },
   "https://ivanbaltay271484.substack.com/p/vysledok-nie-je-porozumenie": {
     "title": "Výsledok nie je porozumenie",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-11-21T19:54:01.225Z"
   },
   "https://ivanbaltay271484.substack.com/p/ako-ludovit-odor-porazil-richarda": {
     "title": "Ako Ľudovít Ódor prekonal Richarda Sulíka (a Ivana Mikloša)",
-    "section": "Testovanie"
+    "section": "Testovanie",
+    "date": "2026-11-19T10:55:30.872Z"
   },
   "https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-mikroskopicke-cierne": {
     "title": "Fyzikálna poézia 11 - mikroskopické čierne diery",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-12-07T09:11:30.691Z"
   },
   "https://ivanbaltay271484.substack.com/p/predikcia": {
     "title": "Mapa2 - Predikcia",
-    "section": "Štruktúrovanie"
+    "section": "Štruktúrovanie",
+    "date": "2026-12-09T11:20:58.949Z"
   },
   "https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-10-dolezitost-efektivnej": {
     "title": "Fyzikálna poézia 10 - dôležitosť efektívnej vyčísliteľnosti",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-11-17T22:32:48.782Z"
   },
   "https://ivanbaltay271484.substack.com/p/toy-pomocka": {
     "title": "Toy pomôcka pre cestu von z bludiska",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-11-20T12:45:24.767Z"
   },
   "https://ivanbaltay271484.substack.com/p/toy-pomocka-pre-cestu-von-z-bludiska": {
     "title": "Toy pomôcka pre cestu von z bludiska 2",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-11-22T10:07:15.131Z"
   },
   "https://ivanbaltay271484.substack.com/p/mapa": {
     "title": "Mapa",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-12-08T08:42:51.464Z"
   },
   "https://ivanbaltay271484.substack.com/p/tvorivost-a-optimalizacia-2": {
     "title": "Tvorivosť a optimalizácia 2",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-11-23T07:02:49.808Z"
   },
   "https://ivanbaltay271484.substack.com/p/hadanka": {
     "title": "Hádanka",
-    "section": "Testovanie"
+    "section": "Testovanie",
+    "date": "2026-11-14T09:30:38.802Z"
   },
   "https://ivanbaltay271484.substack.com/p/realisticky-pohlad-na-hodnotovy-realizmus": {
     "title": "Realistický pohľad na hodnotový realizmus",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-11-17T04:39:52.570Z"
   },
   "https://ivanbaltay271484.substack.com/p/hadanka-2": {
     "title": "Hádanka 2",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-11-14T10:38:56.930Z"
   },
   "https://ivanbaltay271484.substack.com/p/tvorivost-a-optimalizacia": {
     "title": "Tvorivosť a optimalizácia",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-11-11T04:20:31.140Z"
   },
   "https://ivanbaltay271484.substack.com/p/okraj": {
     "title": "Okraj",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-11-14T18:17:36.104Z"
   },
   "https://ivanbaltay271484.substack.com/p/multiagentovy-roj": {
     "title": "Multiagentový roj",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-11-13T08:53:23.860Z"
   },
   "https://ivanbaltay271484.substack.com/p/limita": {
     "title": "Limita",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-11-08T12:18:58.818Z"
   },
   "https://ivanbaltay271484.substack.com/p/najdlhsi-problem": {
     "title": "Najdlhší problém",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-11-12T20:57:35.493Z"
   },
   "https://ivanbaltay271484.substack.com/p/pochopit-znamena-prekonat": {
     "title": "Pochopiť znamená prekonať",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-11-16T04:03:39.219Z"
   },
   "https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-9": {
     "title": "Fyzikálna poézia 9 - Fyzikálny EFS manifest",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-11-12T14:41:52.442Z"
   },
   "https://ivanbaltay271484.substack.com/p/neevolvovatelnost-llms": {
     "title": "Neevolvovateľnosť kontextového okna LLMs",
-    "section": "Testovanie"
+    "section": "Testovanie",
+    "date": "2026-11-07T14:46:08.652Z"
   },
   "https://ivanbaltay271484.substack.com/p/zasah-hranicou": {
     "title": "Zásah hranicou 1",
-    "section": "Testovanie"
+    "section": "Testovanie",
+    "date": "2026-11-01T23:46:15.983Z"
   },
   "https://ivanbaltay271484.substack.com/p/matematika-20": {
     "title": "Matematika 2.0",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-10-22T08:29:22.390Z"
   },
   "https://ivanbaltay271484.substack.com/p/rozpravka": {
     "title": "Rozprávka",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-10-29T21:46:28.385Z"
   },
   "https://ivanbaltay271484.substack.com/p/nestlacitelnost": {
     "title": "Fyzikálna poézia 8 - Nestlačiteľnosť",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-11-03T15:04:58.528Z"
   },
   "https://ivanbaltay271484.substack.com/p/prosperita-ako-adverzarialna-perturbacia": {
     "title": "Bezhodnotová prosperita je adverzariálna perturbácia",
-    "section": "Testovanie"
+    "section": "Testovanie",
+    "date": "2026-11-06T11:46:19.074Z"
   },
   "https://ivanbaltay271484.substack.com/p/horizont": {
     "title": "Horizont",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-10-31T09:42:33.105Z"
   },
   "https://ivanbaltay271484.substack.com/p/2-poucenia": {
     "title": "2 poučenia",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-10-26T10:26:54.088Z"
   },
   "https://ivanbaltay271484.substack.com/p/rekurzivna-telesnost": {
     "title": "Fyzikálna poézia 7 - Šachovnica a figúrky",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-10-25T06:51:56.954Z"
   },
   "https://ivanbaltay271484.substack.com/p/zasah-hranicou-2": {
     "title": "Zásah hranicou 2",
-    "section": "Testovanie"
+    "section": "Testovanie",
+    "date": "2026-11-03T11:23:41.171Z"
   },
   "https://ivanbaltay271484.substack.com/p/nastroj-clarity-a-viacvrstvovitosti": {
     "title": "Nástroj clarity a viacvrstvovitosti",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-10-21T19:25:01.121Z"
   },
   "https://ivanbaltay271484.substack.com/p/extended-frege-objavovanie-a-brouwerova": {
     "title": "Extended Frege objavovanie a Brouwerova intuícia",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-10-06T03:13:13.570Z"
   },
   "https://ivanbaltay271484.substack.com/p/transformacia": {
     "title": "Transformácia",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-10-20T08:29:35.870Z"
   },
   "https://ivanbaltay271484.substack.com/p/tvorivost-podla-fregeho-rozsireneho": {
     "title": "Tvorivosť podľa Fregeho rozšíreného systému",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-10-16T07:50:02.021Z"
   },
   "https://ivanbaltay271484.substack.com/p/nonkonformita-vody": {
     "title": "NonKonformita vody",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-10-05T06:27:07.953Z"
   },
   "https://ivanbaltay271484.substack.com/p/dan-odor-carney-stubb-bengio-predikcia": {
     "title": "Dan, Ódor, Carney, Stubb, Bengio (zlá predikcia)",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-10-06T05:46:02.819Z"
   },
   "https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-6": {
     "title": "Fyzikálna poézia 6",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-10-15T13:48:59.683Z"
   },
   "https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-5": {
     "title": "Fyzikálna poézia 5",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-10-09T07:19:44.215Z"
   },
   "https://ivanbaltay271484.substack.com/p/bootstrap": {
     "title": "Bootstrap",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-10-06T12:30:46.222Z"
   },
   "https://ivanbaltay271484.substack.com/p/uzemnenie": {
     "title": "Uzemnenie",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-10-01T06:12:14.709Z"
   },
   "https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-4-mucha-a-drosophila": {
     "title": "Fyzikálna poézia 4, Mucha a drosophila",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-09-27T10:09:50.420Z"
   },
   "https://ivanbaltay271484.substack.com/p/optimum-nie-je-priemer-normalita": {
     "title": "Optimum nie je priemer (nie je normálnosť)",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-09-26T06:50:07.930Z"
   },
   "https://ivanbaltay271484.substack.com/p/sebaklam": {
     "title": "Sebaklam",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-09-20T09:11:19.167Z"
   },
   "https://ivanbaltay271484.substack.com/p/atonalna-kadencia": {
     "title": "Atonálna kadencia",
-    "section": "Štruktúrovanie"
+    "section": "Štruktúrovanie",
+    "date": "2026-09-26T09:38:17.642Z"
   },
   "https://ivanbaltay271484.substack.com/p/systematicka-chyba-normalnosti": {
     "title": "Systematická chyba normálnosti",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-09-21T05:52:11.522Z"
   },
   "https://ivanbaltay271484.substack.com/p/blowup-a-protipriklad": {
     "title": "Blowup a protipríklad",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-09-28T09:10:04.828Z"
   },
   "https://ivanbaltay271484.substack.com/p/zabudnime-na-zrak": {
     "title": "Zabudnime na zrak",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-09-25T08:08:22.782Z"
   },
   "https://ivanbaltay271484.substack.com/p/chybajuce-od-do": {
     "title": "Chýbajúce od-do",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-09-22T12:44:14.308Z"
   },
   "https://ivanbaltay271484.substack.com/p/senzoricka-hra-s-filter-kavou": {
     "title": "Senzorická hra s filter kávou",
-    "section": "Testovanie"
+    "section": "Testovanie",
+    "date": "2026-09-30T11:21:45.392Z"
   },
   "https://ivanbaltay271484.substack.com/p/imerzia-a-perkolacia": {
     "title": "Imerzia a perkolácia",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-09-18T12:30:37.917Z"
   },
   "https://ivanbaltay271484.substack.com/p/gyc": {
     "title": "Gýč",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-09-14T06:52:10.478Z"
   },
   "https://ivanbaltay271484.substack.com/p/magicko-realisticke": {
     "title": "Magicko realistické",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-09-17T07:56:17.680Z"
   },
   "https://ivanbaltay271484.substack.com/p/komputacna-teoria-ucenia": {
     "title": "Komputačná teória učenia",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-09-10T09:32:01.547Z"
   },
   "https://ivanbaltay271484.substack.com/p/par-vetami-3": {
     "title": "Pár vetami 3",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-09-09T11:20:26.097Z"
   },
   "https://ivanbaltay271484.substack.com/p/stratovost-komprimacie": {
     "title": "Ihla a kopa sena 2 (Stratovosť komprimácie)",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-09-16T05:03:38.148Z"
   },
   "https://ivanbaltay271484.substack.com/p/ujasnovanie-pojmov-6": {
     "title": "Ujasňovanie pojmov 6",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-09-09T09:35:39.038Z"
   },
   "https://ivanbaltay271484.substack.com/p/citadela-versus-trhovisko": {
     "title": "Citadela versus Trhovisko",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-09-08T11:16:25.940Z"
   },
   "https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-2": {
     "title": "Fyzikálna poézia 2",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-09-09T10:18:52.651Z"
   },
   "https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-3": {
     "title": "Fyzikálna poézia 3",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-09-15T08:00:14.239Z"
   },
   "https://ivanbaltay271484.substack.com/p/ihla-a-kopa-sena": {
     "title": "Ihla a kopa sena",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-09-11T05:46:21.396Z"
   },
   "https://ivanbaltay271484.substack.com/p/vychodisko-drtiveho-vitazstva": {
     "title": "Východisko drtivého víťazstva nad Smerom nielen vo voľbách 2027",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-09-05T10:00:21.286Z"
   },
   "https://ivanbaltay271484.substack.com/p/ujasnovanie-pojmov-4": {
     "title": "Ujasňovanie pojmov 4",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-09-02T14:37:33.954Z"
   },
   "https://ivanbaltay271484.substack.com/p/ucit-sa-vypoctu-matematiky-kazdodennosti": {
     "title": "Učiť sa výpočtu matematiky každodennosti",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-08-28T07:07:56.536Z"
   },
   "https://ivanbaltay271484.substack.com/p/ujasnovanie-pojmov-3": {
     "title": "Ujasňovanie pojmov 3",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-09-02T07:32:48.747Z"
   },
   "https://ivanbaltay271484.substack.com/p/ujasnovanie-pojmov": {
     "title": "Ujasňovanie pojmov",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-09-01T08:38:48.460Z"
   },
   "https://ivanbaltay271484.substack.com/p/fyzikalna-poezia": {
     "title": "Fyzikálna poézia",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-09-04T07:41:41.985Z"
   },
   "https://ivanbaltay271484.substack.com/p/tepelna-smrt-vesmiru-je-ako-smrt": {
     "title": "Tepelná smrť vesmíru je ako smrť osieho hniezda",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-08-31T11:37:33.963Z"
   },
   "https://ivanbaltay271484.substack.com/p/ujasnovanie-pojmov-5": {
     "title": "Ujasňovanie pojmov 5",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-09-03T11:18:18.119Z"
   },
   "https://ivanbaltay271484.substack.com/p/ujasnovanie-pojmov-2": {
     "title": "Ujasňovanie pojmov 2",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-09-01T20:21:42.864Z"
   },
   "https://ivanbaltay271484.substack.com/p/hustota-vs-textura": {
     "title": "Hustota vs. textúra",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-09-06T10:56:37.475Z"
   },
   "https://ivanbaltay271484.substack.com/p/par-vetami-2": {
     "title": "Pár vetami 2",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-08-26T14:07:08.474Z"
   },
   "https://ivanbaltay271484.substack.com/p/achilles-a-korytnacka": {
     "title": "Achilles a korytnačka",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-08-08T10:14:46.322Z"
   },
   "https://ivanbaltay271484.substack.com/p/hyper-kineticka-bezpribehovost": {
     "title": "Hyper-kinetická bezpríbehovosť",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-08-18T06:55:34.253Z"
   },
   "https://ivanbaltay271484.substack.com/p/eticky-pragmatizmus": {
     "title": "Etický pragmatizmus",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-08-22T11:00:01.777Z"
   },
   "https://ivanbaltay271484.substack.com/p/parelizmus-kolektivnej-inteligencie": {
     "title": "Paralelizmus kolektívnej inteligencie",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-08-12T11:40:04.301Z"
   },
   "https://ivanbaltay271484.substack.com/p/zenon-a-goedel": {
     "title": "Zenón a Goedel",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-08-19T06:25:18.100Z"
   },
   "https://ivanbaltay271484.substack.com/p/eticky-pragmatizmus-2": {
     "title": "Etický pragmatizmus 2",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-08-23T05:40:49.872Z"
   },
   "https://ivanbaltay271484.substack.com/p/matematicky-tvar-urcuje-kazdodennost": {
     "title": "Matematický tvar určuje každodennosť",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-07-31T19:22:39.949Z"
   },
   "https://ivanbaltay271484.substack.com/p/autisticke-augustove-zhrnutie-stranky": {
     "title": "Autistické augustové zhrnutie stránky",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-08-22T07:44:44.553Z"
   },
   "https://ivanbaltay271484.substack.com/p/hustota-abstraktnej-struktury": {
     "title": "Hustota abstraktnej štruktúry",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-08-22T07:09:30.685Z"
   },
   "https://ivanbaltay271484.substack.com/p/limit-je-odrazovy-mostik": {
     "title": "Limit je odrazový mostík",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-07-28T14:45:37.018Z"
   },
   "https://ivanbaltay271484.substack.com/p/sebadehumanizacia": {
     "title": "Sebadehumanizácia",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-07-26T07:46:03.320Z"
   },
   "https://ivanbaltay271484.substack.com/p/goedel": {
     "title": "Goedel",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-07-23T09:48:48.658Z"
   },
   "https://ivanbaltay271484.substack.com/p/talmud": {
     "title": "Talmud",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-07-26T16:27:27.623Z"
   },
   "https://ivanbaltay271484.substack.com/p/4d-atraktor": {
     "title": "4D atraktor",
-    "section": "Štruktúrovanie"
+    "section": "Štruktúrovanie",
+    "date": "2026-07-24T09:24:24.406Z"
   },
   "https://ivanbaltay271484.substack.com/p/ocesatelnost": {
     "title": "Očesateľnosť",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-07-29T07:51:27.428Z"
   },
   "https://ivanbaltay271484.substack.com/p/matematicky-tvar-urcuje-fyziku": {
     "title": "Matematický tvar určuje fyziku",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-07-31T08:12:15.455Z"
   },
   "https://ivanbaltay271484.substack.com/p/prekonavanie-jabesa": {
     "title": "Prekonávanie Jabèsa",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-07-26T05:59:36.892Z"
   },
   "https://ivanbaltay271484.substack.com/p/dava-priblizovanie-sa-citaku-ku-orakulu": {
     "title": "Ako z ciťáku spraviť kratší logický obvod?",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-07-27T05:21:27.873Z"
   },
   "https://ivanbaltay271484.substack.com/p/prekonavanie-nasho-hmotnostneho-metrickeho": {
     "title": "Prekonávanie hmotnostného metrického pravítka",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-07-28T07:58:22.771Z"
   },
   "https://ivanbaltay271484.substack.com/p/idm": {
     "title": "IDM",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-07-22T11:39:40.298Z"
   },
   "https://ivanbaltay271484.substack.com/p/iniciativa": {
     "title": "Iniciatíva",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-07-20T06:55:43.226Z"
   },
   "https://ivanbaltay271484.substack.com/p/citanie-feynmana": {
     "title": "Dobrá približnosť každodennosti",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-07-17T07:05:38.396Z"
   },
   "https://ivanbaltay271484.substack.com/p/renyiho-sen-je-nastroj-pre-kazdeho": {
     "title": "Rényiho sen je nástroj pre každého",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-07-15T09:27:11.693Z"
   },
   "https://ivanbaltay271484.substack.com/p/dvoma-vetami": {
     "title": "Pár vetami",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-07-18T07:49:10.066Z"
   },
   "https://ivanbaltay271484.substack.com/p/strategia": {
     "title": "Stratégia",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-07-21T07:01:41.112Z"
   },
   "https://ivanbaltay271484.substack.com/p/distribucia": {
     "title": "Distribúcia",
-    "section": "Štruktúrovanie"
+    "section": "Štruktúrovanie",
+    "date": "2026-07-19T06:22:19.544Z"
   },
   "https://ivanbaltay271484.substack.com/p/necakana-vec-v-pripade-ze-p-np": {
     "title": "Neočakávaná vec aj v prípade, že P = NP",
-    "section": "Štruktúrovanie"
+    "section": "Štruktúrovanie",
+    "date": "2026-07-19T06:32:46.914Z"
   },
   "https://ivanbaltay271484.substack.com/p/preskumatelnost": {
     "title": "Preskúmateľnosť",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-07-14T06:15:41.426Z"
   },
   "https://ivanbaltay271484.substack.com/p/brownov-pohyb-alebo-levyho-skoky": {
     "title": "Brownov pohyb, alebo Lévyho skoky?",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-07-12T11:41:43.096Z"
   },
   "https://ivanbaltay271484.substack.com/p/metodicky-nespravny-zoznam": {
     "title": "Metodicky nesprávny zoznam",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-07-07T06:52:49.863Z"
   },
   "https://ivanbaltay271484.substack.com/p/webern-a-korczak": {
     "title": "Webern / Korczak",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-07-05T09:41:39.614Z"
   },
   "https://ivanbaltay271484.substack.com/p/nie": {
     "title": "3xNie potvrdené 1xÁno",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-07-10T07:01:08.930Z"
   },
   "https://ivanbaltay271484.substack.com/p/nieco-tu-nesedi": {
     "title": "Niečo tu nesedí",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-07-12T09:00:38.314Z"
   },
   "https://ivanbaltay271484.substack.com/p/cucoriedka": {
     "title": "Príklad tvorby ciťáku",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-07-01T16:28:14.583Z"
   },
   "https://ivanbaltay271484.substack.com/p/odvazna-demokracia": {
     "title": "Odvážna demokracia",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-07-11T18:27:15.887Z"
   },
   "https://ivanbaltay271484.substack.com/p/cutoff-2": {
     "title": "Cutoff 2",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-07-11T09:07:18.415Z"
   },
   "https://ivanbaltay271484.substack.com/p/preskrtnute": {
     "title": "Preškrtnuté / Crossed out",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-07-04T09:28:31.347Z"
   },
   "https://ivanbaltay271484.substack.com/p/prekonavanie-wittgensteinovho-mlcania": {
     "title": "Snažím sa o prekonávanie Wittgensteinovho mlčania",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-07-08T09:04:05.014Z"
   },
   "https://ivanbaltay271484.substack.com/p/everett-a-schroedinger": {
     "title": "Everett / Schroedinger",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-07-02T18:09:12.067Z"
   },
   "https://ivanbaltay271484.substack.com/p/terminologia": {
     "title": "Nová terminológia otázky Prečo? / New terminology for the question Why?",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-06-22T05:55:07.238Z"
   },
   "https://ivanbaltay271484.substack.com/p/nechyba-ai-mandat": {
     "title": "Nechýba AI mandát",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-06-26T15:02:40.620Z"
   },
   "https://ivanbaltay271484.substack.com/p/manifest-novehokruhu-af-virtualny": {
     "title": "Manifest NovéhoKruhu AF: Virtuálny Reichenbach",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-06-17T13:23:36.323Z"
   },
   "https://ivanbaltay271484.substack.com/p/penrose-vs-wheeler": {
     "title": "Penrose / Wheeler",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-06-16T06:18:33.404Z"
   },
   "https://ivanbaltay271484.substack.com/p/realita": {
     "title": "Realita 1",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-06-20T07:32:14.270Z"
   },
   "https://ivanbaltay271484.substack.com/p/preco-2": {
     "title": "Prečo? 2",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-06-29T05:28:06.014Z"
   },
   "https://ivanbaltay271484.substack.com/p/odkial-su-bity-a-symetrie": {
     "title": "Odkiaľ sú bity a symetrie?",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-06-17T07:44:14.376Z"
   },
   "https://ivanbaltay271484.substack.com/p/preco": {
     "title": "Prečo? 1",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-06-18T05:09:20.559Z"
   },
   "https://ivanbaltay271484.substack.com/p/realita-2": {
     "title": "Realita 2",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-07-01T11:14:26.506Z"
   },
   "https://ivanbaltay271484.substack.com/p/katamaran-v-dvoch-riekach": {
     "title": "Katamarán v dvoch riekach",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-06-15T10:08:54.866Z"
   },
   "https://ivanbaltay271484.substack.com/p/neopotrebovatelnost-barokoveho-kontrapunktu": {
     "title": "Neopotrebovateľnosť barokového kontrapunktu a serializmu / The inexhaustibility of baroque counterpoint and serialism",
-    "section": "Štruktúrovanie"
+    "section": "Štruktúrovanie",
+    "date": "2026-06-14T07:32:32.907Z"
   },
   "https://ivanbaltay271484.substack.com/p/pravidla-ktorymi-sa-ustava-brani": {
     "title": "Pravidlá ktorými sa Ústava bráni sama",
-    "section": "Štruktúrovanie"
+    "section": "Štruktúrovanie",
+    "date": "2026-06-10T12:51:49.905Z"
   },
   "https://ivanbaltay271484.substack.com/p/nvida-rtx-spark": {
     "title": "NVIDA RTX Spark",
-    "section": "Testovanie"
+    "section": "Testovanie",
+    "date": "2026-06-01T12:03:49.295Z"
   },
   "https://ivanbaltay271484.substack.com/p/vsetko-v-jednom-kroku": {
     "title": "Všetko v jednom kroku",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-06-04T04:28:51.129Z"
   },
   "https://ivanbaltay271484.substack.com/p/fraktal": {
     "title": "Fraktál?",
-    "section": "Štruktúrovanie"
+    "section": "Štruktúrovanie",
+    "date": "2026-06-09T11:19:07.830Z"
   },
   "https://ivanbaltay271484.substack.com/p/scientist-ai": {
     "title": "Scientist AI",
-    "section": "Testovanie"
+    "section": "Testovanie",
+    "date": "2026-06-12T07:48:30.671Z"
   },
   "https://ivanbaltay271484.substack.com/p/lorenzov-atraktor": {
     "title": "Lorenzov atraktor",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-05-29T08:02:27.547Z"
   },
   "https://ivanbaltay271484.substack.com/p/cesanie-guloveho-jezka": {
     "title": "Česanie guľového ježka",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-06-06T08:16:31.324Z"
   },
   "https://ivanbaltay271484.substack.com/p/tvorivost": {
     "title": "Tvorivosť",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-06-13T06:18:04.193Z"
   },
   "https://ivanbaltay271484.substack.com/p/sennheiser-hdb-630": {
     "title": "IDM je slúchadlová hudba",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-05-28T10:46:33.754Z"
   },
   "https://ivanbaltay271484.substack.com/p/kava": {
     "title": "Káva",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-05-27T09:23:21.818Z"
   },
   "https://ivanbaltay271484.substack.com/p/jazz": {
     "title": "Jazz",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-05-27T10:09:32.039Z"
   },
   "https://ivanbaltay271484.substack.com/p/najzlozitejsia-najjednoduchsia-hra": {
     "title": "Najzložitejšia najjednoduchšia hra",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-05-25T10:44:12.386Z"
   },
   "https://ivanbaltay271484.substack.com/p/nemozem-mat-vsetko": {
     "title": "Nemôžem mať všetko",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-05-19T07:49:42.974Z"
   },
   "https://ivanbaltay271484.substack.com/p/llm-ako-denotat": {
     "title": "Váhy LLMs sú inferencie signifikátov tvorivosti. Potrebujú byť inferenciami denotátov tvorivosti.",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-05-18T07:44:37.025Z"
   },
   "https://ivanbaltay271484.substack.com/p/prepojenie-matematiky-a-kazdodennosti": {
     "title": "Prepojenie matematiky a každodennosti",
-    "section": "Testovanie"
+    "section": "Testovanie",
+    "date": "2026-05-26T12:57:33.021Z"
   },
   "https://ivanbaltay271484.substack.com/p/slobodna-identita-cloveka": {
     "title": "Slobodná identita človeka",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-05-22T07:09:26.305Z"
   },
   "https://ivanbaltay271484.substack.com/p/limitacie-llms-s-otvorenymi-vahami": {
     "title": "Limitácie LLMs s otvorenými váhami",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-05-17T09:32:27.989Z"
   },
   "https://ivanbaltay271484.substack.com/p/tvorba": {
     "title": "Tvorba",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-05-16T07:54:03.270Z"
   },
   "https://ivanbaltay271484.substack.com/p/caj": {
     "title": "Čaj",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-05-27T09:52:03.228Z"
   },
   "https://ivanbaltay271484.substack.com/p/etika-ako-analog-holografickeho-principu": {
     "title": "Etika ako analóg holografického princípu",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-04-29T07:51:15.418Z"
   },
   "https://ivanbaltay271484.substack.com/p/oprava-smullyanovskej-klasifikacie": {
     "title": "Oprava Smullyanovskej klasifikácie Shklarovskou",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-05-08T10:23:21.877Z"
   },
   "https://ivanbaltay271484.substack.com/p/ramec-humanities": {
     "title": "Rámec humanities",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-04-28T12:40:09.888Z"
   },
   "https://ivanbaltay271484.substack.com/p/prekonavanie-limitacie-v-claude-1": {
     "title": "Hiatus",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-05-10T08:27:52.033Z"
   },
   "https://ivanbaltay271484.substack.com/p/pokracovanie1-za-sucasnym-stavom": {
     "title": "Limitácie 2. session po importe súhrnu z prvej",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-05-02T09:39:28.961Z"
   },
   "https://ivanbaltay271484.substack.com/p/stav-medzi-vlnou-a-casticou": {
     "title": "Limitácie Diferenciálneho orákula",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-05-07T10:24:31.740Z"
   },
   "https://ivanbaltay271484.substack.com/p/poucenie-z-testovania-llms": {
     "title": "Limitácie OpenEvolve checkpointovania 1",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-05-04T06:42:59.172Z"
   },
   "https://ivanbaltay271484.substack.com/p/paradox": {
     "title": "Limitácie LLM teoretizovania",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-05-09T06:53:52.208Z"
   },
   "https://ivanbaltay271484.substack.com/p/absolutna-volnost": {
     "title": "Absolútna voľnosť?",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-05-15T08:46:23.587Z"
   },
   "https://ivanbaltay271484.substack.com/p/orakulum": {
     "title": "Limitácie OpenEvolve checkpointovania 2",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-05-05T07:16:18.813Z"
   },
   "https://ivanbaltay271484.substack.com/p/pokracovanie-je-najvacsie-vitazstvo": {
     "title": "Pokračovanie je najväčšie víťazstvo",
-    "section": "Testovanie"
+    "section": "Testovanie",
+    "date": "2026-04-27T10:59:18.236Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-34": {
     "title": "Prehra/Výhra",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-04-15T12:11:31.578Z"
   },
   "https://ivanbaltay271484.substack.com/p/stimulaciamotivacia-2": {
     "title": "Stimulácia/Motivácia 2",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-04-22T10:40:50.485Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna": {
     "title": "Cutoff",
-    "section": "Štruktúrovanie"
+    "section": "Štruktúrovanie",
+    "date": "2026-04-19T03:14:23.563Z"
   },
   "https://ivanbaltay271484.substack.com/p/formalizacia-etiky-ako-grupy": {
     "title": "Formalizácia etiky ako grupy",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-04-25T07:48:15.108Z"
   },
   "https://ivanbaltay271484.substack.com/p/mravec-ai-clovek": {
     "title": "Mravec, AI, človek",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-04-26T04:10:31.375Z"
   },
   "https://ivanbaltay271484.substack.com/p/naraz-na-zlozitost-aj-v-zlozitosti": {
     "title": "Náraz na zložitosť aj v zložitosti",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-04-25T10:34:29.256Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-33-learnability": {
     "title": "Pravda/Priateľstvo",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-04-15T12:05:21.486Z"
   },
   "https://ivanbaltay271484.substack.com/p/dierovace-a-antidierovace": {
     "title": "Pasce a Anti-Pasce",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-04-24T04:53:56.255Z"
   },
   "https://ivanbaltay271484.substack.com/p/iba-z-prirodzeneho-jazyka-sa-dokazu": {
     "title": "Iba z prirodzeného jazyka sa dokážu deti naučiť jazyk a to je ich štrukturálna prekážka",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-04-27T23:01:13.064Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-27": {
     "title": "Claude/Gemini 2",
-    "section": "Testovanie"
+    "section": "Testovanie",
+    "date": "2026-04-01T10:33:20.647Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-25": {
     "title": "Kalibrácia/Autonómia",
-    "section": "Kalibrácia"
+    "section": "Kalibrácia",
+    "date": "2026-03-31T06:59:00.855Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-31": {
     "title": "Šťastie/Gýč",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-04-12T21:06:19.458Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-30": {
     "title": "Približovanie NP do P 2",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-04-12T08:48:24.444Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-24": {
     "title": "Probably Approximately Correct/Messiaen",
-    "section": "Testovanie"
+    "section": "Testovanie",
+    "date": "2026-03-29T20:36:39.742Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-23": {
     "title": "Približovanie NP do P 1",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-03-27T10:11:55.552Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-26": {
     "title": "Claude/Gemini",
-    "section": "Testovanie"
+    "section": "Testovanie",
+    "date": "2026-03-31T12:51:04.796Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-32": {
     "title": "Sci-fi",
-    "section": "Testovanie"
+    "section": "Testovanie",
+    "date": "2026-04-14T06:32:34.401Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-29": {
     "title": "Dualita",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-04-10T07:39:08.196Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-28": {
     "title": "Limitácie 1 LLM session vo väčšom kontextovom okne",
-    "section": "Zovšeobecňovanie"
+    "section": "Zovšeobecňovanie",
+    "date": "2026-04-02T08:40:05.469Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-14": {
     "title": "Stimulácia/Motivácia",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-03-17T11:54:02.487Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-18": {
     "title": "Kritické myslenie/Etická opodstatnenosť",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-03-21T10:30:27.010Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-22": {
     "title": "Hegelova štvrťkruhová špirála",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-03-27T09:17:01.776Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-21": {
     "title": "Dataset",
-    "section": "OTHER"
+    "section": "OTHER",
+    "date": "2026-03-26T09:19:48.091Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-17": {
     "title": "Oblečený/Nahý pojem",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-03-21T09:41:27.958Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-13": {
     "title": "Gradient",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-03-16T00:09:13.832Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-20": {
     "title": "Približovanie k Zóne proximálneho rozvoja 2",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-03-22T08:21:00.423Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-16": {
     "title": "Referenčnosť/Agentickosť",
-    "section": "Naučiteľnosť"
+    "section": "Naučiteľnosť",
+    "date": "2026-03-19T03:45:10.148Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-15": {
     "title": "Zužovanie",
-    "section": "Štruktúrovanie"
+    "section": "Štruktúrovanie",
+    "date": "2026-03-18T11:27:59.314Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-19": {
     "title": "Približovanie k Zóne proximálneho rozvoja 1",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-03-21T12:05:03.162Z"
   },
   "https://ivanbaltay271484.substack.com/p/spnanie-renyiho-sna-7": {
     "title": "Zoomovanie",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-03-03T15:40:19.909Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-11": {
     "title": "Približovanie PAC do HUM",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-03-10T09:47:08.590Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-12": {
     "title": "Myslenie a Objektivita",
-    "section": "Slovník"
+    "section": "Slovník",
+    "date": "2026-03-11T11:13:30.462Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-10": {
     "title": "Približovanie STEM do HUM 2",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-03-08T08:32:42.051Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-6": {
     "title": "AI Assisted intuition/Math",
-    "section": "Testovanie"
+    "section": "Testovanie",
+    "date": "2026-02-28T07:08:50.813Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-5": {
     "title": "Fixný bod 2",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-02-25T12:50:31.059Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-4": {
     "title": "Fixný bod",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-02-24T11:59:23.769Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-3": {
     "title": "Prevodový/prekladový slovník 2",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-02-23T13:44:29.864Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-9": {
     "title": "Približovanie STEM do HUM 1",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-03-07T07:49:30.976Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-8": {
     "title": "AI Assisted intuition/Humanities",
-    "section": "Testovanie"
+    "section": "Testovanie",
+    "date": "2026-03-06T11:42:14.449Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-1": {
     "title": "Prevodový/prekladový slovník",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-02-22T07:45:16.444Z"
   },
   "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-2": {
     "title": "Rekurzívne učenie",
-    "section": "Prepájanie"
+    "section": "Prepájanie",
+    "date": "2026-02-22T08:24:03.217Z"
   }
 }
