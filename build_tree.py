@@ -3,7 +3,7 @@ import xml.etree.ElementTree as ET
 import re
 from collections import defaultdict
 
-SUBSTACK_URL = "https://ivanbaltay271484.substack.com/"
+SUBSTACK_URL = "https://ivanbaltay271484.substack.com"
 ROOT_POST_URL = f"{SUBSTACK_URL}/p/splnanie-renyiho-sna-0"
 
 SECTIONS = {
