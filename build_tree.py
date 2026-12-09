@@ -84,7 +84,7 @@ except Exception as e:
 with open(CACHE_FILE, "w", encoding="utf-8") as f:
     json.dump(cache, f, ensure_ascii=False, indent=2)
 
-lines = [f"# [Commognition — Readme (Root)]({ROOT_POST_URL})", ""]
+lines = [f"# [Commognition]({ROOT_POST_URL})", ""]
 for sec_name in ALLOWED_SECTIONS:
     items = cache[sec_name]
     if not items:
@@ -96,3 +96,4 @@ for sec_name in ALLOWED_SECTIONS:
 
 with open("README.md", "w", encoding="utf-8") as f:
     f.write("\n".join(lines))
+
