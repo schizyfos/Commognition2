@@ -3,10 +3,9 @@ import os
 import re
 from collections import defaultdict
 
-SUBSTACK_URL = "https://substack.com"
+SUBSTACK_URL = "https://ivanbaltay271484.substack.com"
 ROOT_POST_URL = f"{SUBSTACK_URL}/p/splnanie-renyiho-sna-0"
 
-# Rozšírené kľúčové slová pre vaše 7 hlavných konárov
 BRANCH_RULES = [
     ("Slovník", [
         "slovník", "definícia", "pojem", "význam", "jazyk", "terminológia",
@@ -78,11 +77,8 @@ def group_series(items):
     for title, url in items:
         base = re.split(r'\s+[-–:]\s+', title, maxsplit=1)[0]
         base = re.sub(r'\s+\d+$', '', base).strip()
-        if len(base) > 32:
-            base = " ".join(base.split()[:3])
         groups[base].append((title, url))
 
-    # Ak má séria 2+ článkov, vytvorí pod-uzol; samostatné články idú PRIAMO pod sekciu
     result = []
     for base, grp in sorted(groups.items(), key=lambda x: len(x[1]), reverse=True):
         if len(grp) >= 2:
@@ -112,3 +108,4 @@ for branch_name, items in tree.items():
 
 with open("README.md", "w", encoding="utf-8") as f:
     f.write("\n".join(lines))
+
