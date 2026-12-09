@@ -64,7 +64,8 @@ for url, info in cache.items():
     if url not in known_posts and url != ROOT_POST_URL:
         known_posts[url] = info.get("title", "")
 
-to_check = [u for u in known_posts if u not in cache or cache[u].get("section") not in ALLOWED_SECTIONS + ["OTHER"]]
+# Kontrolujeme všetko, čo ešte nemá platnú sekciu zo 7 hlavných (vrátane predchádzajúcich OTHER)
+to_check = [u for u in known_posts if cache.get(u, {}).get("section") not in ALLOWED_SECTIONS]
 print(f"Celkovo článkov: {len(known_posts)} | Na overenie sekcie: {len(to_check)}")
 
 async def detect_sections():
@@ -75,7 +76,6 @@ async def detect_sections():
         context = await browser.new_context(
             user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
         )
-        # Blokujeme obrázky a štýly pre 5x vyššiu rýchlosť načítania
         await context.route("**/*.{png,jpg,jpeg,gif,webp,svg,css,woff,woff2}", lambda route: route.abort())
 
         sem = asyncio.Semaphore(5)
@@ -87,19 +87,20 @@ async def detect_sections():
                 page = await context.new_page()
                 try:
                     await page.goto(url, wait_until="domcontentloaded", timeout=25000)
-                    await page.wait_for_timeout(800)
-                    sec_name = await page.evaluate("""(allowed) => {
-                        const links = Array.from(document.querySelectorAll('a[href*="/s/"]'));
-                        for (const a of links) {
-                            const txt = (a.innerText || a.textContent || '').trim();
-                            if (allowed.includes(txt)) return txt;
-                        }
-                        const bodyText = document.body.innerText.slice(0, 800);
-                        for (const s of allowed) {
-                            if (bodyText.includes('\\n' + s + '\\n')) return s;
-                        }
-                        return 'OTHER';
-                    }""", ALLOWED_SECTIONS)
+                    html = await page.content()
+                    sec_name = "OTHER"
+                    # 1. Hľadáme presné JSON pole Substacku ("section_name":"..." alebo "section":{...,"name":"..."})
+                    for sec in ALLOWED_SECTIONS:
+                        if f'"section_name":"{sec}"' in html or f'"name":"{sec}"' in html:
+                            sec_name = sec
+                            break
+                    # 2. Záložne v texte stránky
+                    if sec_name == "OTHER":
+                        body_txt = await page.evaluate("() => document.body ? document.body.innerText : ''")
+                        for sec in ALLOWED_SECTIONS:
+                            if re.search(rf"(^|\s){re.escape(sec)}(\s|$)", body_txt[:1500]):
+                                sec_name = sec
+                                break
                     cache[url] = {"title": known_posts[url], "section": sec_name}
                 except Exception as e:
                     print(f"Chyba {url}: {e}")
@@ -107,7 +108,8 @@ async def detect_sections():
                     await page.close()
                     done += 1
                     if done % 20 == 0 or done == len(to_check):
-                        print(f"Hotovo {done}/{len(to_check)}")
+                        counts = {s: sum(1 for v in cache.values() if v.get("section") == s) for s in ALLOWED_SECTIONS}
+                        print(f"Hotovo {done}/{len(to_check)} | Priebežné počty: {counts}")
                         with open(CACHE_FILE, "w", encoding="utf-8") as f:
                             json.dump(cache, f, ensure_ascii=False, indent=2)
 
