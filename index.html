@@ -25,7 +25,7 @@ html {
 }
 </style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/markmap-toolbar@0.18.13/dist/style.css">
-<style>svg.markmap { font-size: 24px !important; } .markmap-foreign { font-size: 24px !important; line-height: 1.5 !important; }</style></head>
+</head>
 <body>
 <svg id="mindmap"></svg>
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script><script src="https://cdn.jsdelivr.net/npm/markmap-view@0.18.13/dist/browser/index.js"></script><script src="https://cdn.jsdelivr.net/npm/markmap-toolbar@0.18.13/dist/index.js"></script><script>((r) => {
@@ -52,11 +52,12 @@ html {
 setInterval(() => {
   if (window.mm && window.mm.state && window.mm.state.data && !window._folded) {
     window._folded = true;
-    window.mm.setOptions({ maxInitialScale: 10, paddingX: 30, spacingVertical: 16, spacingHorizontal: 120 });
     const d = window.mm.state.data;
     if (d.children) d.children.forEach(c => c.payload = Object.assign({}, c.payload, { fold: 1 }));
     window.mm.setData(d);
-    setTimeout(() => window.mm.fit(), 300);
+    setTimeout(() => {
+      window.mm.fit().then(() => window.mm.rescale(3.2));
+    }, 200);
   }
 }, 200);
 </script></body>
