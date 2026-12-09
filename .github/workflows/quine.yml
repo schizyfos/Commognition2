@@ -62,6 +62,6 @@ jobs:
         run: |
           git config user.name "Commognition Bot"
           git config user.email "bot@https://github.com"
-          git add README.md index.html substack_cache.json
+          git add -A
           git commit -m "Auto-update stromu" || exit 0
           git push
