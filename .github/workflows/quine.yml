@@ -35,24 +35,24 @@ jobs:
       - name: Generate Markmap
         run: npx markmap-cli README.md -o index.html --no-open
 
-      - name: Style and Fit
+      - name: Style and Zoom
         run: |
           python -c '
           html = open("index.html", encoding="utf-8").read()
-          style = "<style>svg.markmap { font-size: 24px !important; } .markmap-foreign { font-size: 24px !important; line-height: 1.5 !important; }</style>"
           script = """<script>
           setInterval(() => {
             if (window.mm && window.mm.state && window.mm.state.data && !window._folded) {
               window._folded = true;
-              window.mm.setOptions({ maxInitialScale: 10, paddingX: 30, spacingVertical: 16, spacingHorizontal: 120 });
               const d = window.mm.state.data;
               if (d.children) d.children.forEach(c => c.payload = Object.assign({}, c.payload, { fold: 1 }));
               window.mm.setData(d);
-              setTimeout(() => window.mm.fit(), 300);
+              setTimeout(() => {
+                window.mm.fit().then(() => window.mm.rescale(3.2));
+              }, 200);
             }
           }, 200);
           </script>"""
-          html = html.replace("</head>", style + "</head>").replace("</body>", script + "</body>")
+          html = html.replace("</body>", script + "</body>")
           open("index.html", "w", encoding="utf-8").write(html)
           '
 
