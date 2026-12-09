@@ -25,24 +25,10 @@ html {
 }
 </style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/markmap-toolbar@0.18.13/dist/style.css">
-<style>svg.markmap { font-size: 24px !important; line-height: 1.4 !important; } .markmap-foreign { font-size: 24px !important; }</style></head>
+<style>svg.markmap { font-size: 22px !important; } .markmap-foreign { font-size: 22px !important; }</style></head>
 <body>
 <svg id="mindmap"></svg>
-<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script><script src="https://cdn.jsdelivr.net/npm/markmap-view@0.18.13/dist/browser/index.js"></script><script src="https://cdn.jsdelivr.net/npm/markmap-toolbar@0.18.13/dist/index.js"></script><script>
-(function(){
-  const origCreate = window.markmap && window.markmap.Markmap && window.markmap.Markmap.create;
-  if (origCreate) {
-    window.markmap.Markmap.create = function(svg, opts, data) {
-      if (data && data.children) {
-        data.children.forEach(c => { c.payload = Object.assign({}, c.payload, { fold: 1 }); });
-      }
-      const mm = origCreate.call(this, svg, Object.assign({ paddingX: 24, spacingVertical: 14, spacingHorizontal: 100 }, opts), data);
-      setTimeout(() => mm.fit(), 150);
-      return mm;
-    };
-  }
-})();
-</script><script>((r) => {
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script><script src="https://cdn.jsdelivr.net/npm/markmap-view@0.18.13/dist/browser/index.js"></script><script src="https://cdn.jsdelivr.net/npm/markmap-toolbar@0.18.13/dist/index.js"></script><script>((r) => {
           setTimeout(r);
         })(() => {
   const { markmap, mm } = window;
@@ -51,4 +37,16 @@ html {
   const el = toolbar.render();
   el.setAttribute("style", "position:absolute;bottom:20px;right:20px");
   document.body.append(el);
-})</script>
+})</script><script>((getMarkmap, getOptions, root2, jsonOptions) => {
+              const markmap = getMarkmap();
+              window.mm = markmap.Markmap.create(
+                "svg#mindmap",
+                (getOptions || markmap.deriveOptions)(jsonOptions),
+                root2
+              );
+              if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+                document.documentElement.classList.add("markmap-dark");
+              }
+            })(() => window.markmap,null,{"content":"<a href=\"https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-0\">Commognition &#x2014; Readme (Root)</a>","children":[],"payload":{"tag":"h1","lines":"0,1"}},null)</script>
+<script>window.addEventListener("load",()=>setTimeout(()=>{if(window.mm&&window.mm.state&&window.mm.state.data){const d=window.mm.state.data;if(d.children)d.children.forEach(c=>c.payload=Object.assign({},c.payload,{fold:1}));window.mm.setData(d);window.mm.fit();}},300));</script></body>
+</html>
