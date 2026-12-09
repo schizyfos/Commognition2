@@ -35,6 +35,16 @@ jobs:
       - name: Generate Markmap
         run: npx markmap-cli README.md -o index.html --no-open
 
+      - name: Style and Fit
+        run: |
+          python -c '
+          html = open("index.html", encoding="utf-8").read()
+          style = "<style>svg.markmap { font-size: 22px !important; } .markmap-foreign { font-size: 22px !important; }</style>"
+          script = "<script>setInterval(()=>{if(window.mm&&window.mm.state&&window.mm.state.data&&!window._folded){window._folded=true;const d=window.mm.state.data;if(d.children)d.children.forEach(c=>c.payload=Object.assign({},c.payload,{fold:1}));window.mm.setData(d);window.mm.fit();}},200);</script>"
+          html = html.replace("</head>", style + "</head>").replace("</body>", script + "</body>")
+          open("index.html", "w", encoding="utf-8").write(html)
+          '
+
       - name: Commit and Push
         run: |
           git config user.name "Commognition Bot"
