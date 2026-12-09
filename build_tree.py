@@ -1,7 +1,6 @@
-import json
 from playwright.sync_api import sync_playwright
 
-SUBSTACK_URL = "https://ivanbaltay271484.substack.com"
+SUBSTACK_URL = "https://substack.com"
 ROOT_POST_URL = f"{SUBSTACK_URL}/p/splnanie-renyiho-sna-0"
 
 ALLOWED_SECTIONS = [
@@ -24,7 +23,7 @@ with sync_playwright() as p:
     )
     page = context.new_page()
     page.goto(SUBSTACK_URL, wait_until="domcontentloaded", timeout=45000)
-    page.wait_for_timeout(2000)
+    page.wait_for_timeout(2500)
 
     sections_data = page.evaluate("""() => {
         try {
