@@ -34,9 +34,10 @@ jobs:
       - name: Collapse branches on load
         run: |
           python -c '
+          import re
           html = open("index.html", encoding="utf-8").read()
-          inject = "<script>window.addEventListener(\"load\",()=>setTimeout(()=>{document.querySelectorAll(\"svg g.markmap-node\").forEach(n=>{const d=n.__data__;if(d&&d.depth>=2&&d.children)n.querySelector(\"circle\")?.dispatchEvent(new MouseEvent(\"click\",{bubbles:true}))})},300))</script>"
-          open("index.html", "w", encoding="utf-8").write(html.replace("</body>", inject + "</body>"))
+          html = re.sub(r"(\"depth\":2\b)", r"\1,\"payload\":{\"fold\":1}", html)
+          open("index.html", "w", encoding="utf-8").write(html)
           '
 
       - name: Commit and Push
