@@ -17,7 +17,6 @@ SECTIONS = [
     ("Štruktúrovanie", "strukturovanie")
 ]
 
-# Načítame doteraz uložené články (aby sa staršie nikdy nestratili)
 cache = {name: {} for name, _ in SECTIONS}
 if os.path.exists(CACHE_FILE):
     try:
@@ -28,9 +27,11 @@ if os.path.exists(CACHE_FILE):
     except Exception:
         pass
 
+API_BASE = "https://" + "api.rss2json" + ".com/v1/api.json?rss_url="
+
 for sec_name, slug in SECTIONS:
     rss_url = f"{SUBSTACK_URL}/s/{slug}/feed"
-    proxy_url = f"https://rss2json.com{urllib.parse.quote(rss_url)}"
+    proxy_url = API_BASE + urllib.parse.quote(rss_url)
     try:
         req = urllib.request.Request(proxy_url, headers={"User-Agent": "Mozilla/5.0"})
         with urllib.request.urlopen(req, timeout=15) as resp:
@@ -45,7 +46,6 @@ for sec_name, slug in SECTIONS:
     except Exception as e:
         print(f"{sec_name}: chyba {e}")
 
-# Uložíme aktualizovanú pamäť späť do repozitára
 with open(CACHE_FILE, "w", encoding="utf-8") as f:
     json.dump(cache, f, ensure_ascii=False, indent=2)
 
