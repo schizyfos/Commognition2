@@ -25,7 +25,7 @@ html {
 }
 </style>
 
-</head>
+<style>body, html { margin: 0; padding: 16px; box-sizing: border-box; height: 100vh; overflow: hidden; } svg#mindmap { width: 100%; height: 100%; }</style></head>
 <body>
 <svg id="mindmap"></svg>
 <script>// https://d3js.org v7.9.0 Copyright 2010-2023 Mike Bostock
@@ -1496,13 +1496,21 @@ html {
     }
     const mm = orig.call(this, svg, Object.assign({
       duration: 200,
-      maxInitialScale: 1.45,
+      maxInitialScale: 1.15,
       paddingX: 16,
-      spacingVertical: 8,
-      spacingHorizontal: 70
+      spacingVertical: 6,
+      spacingHorizontal: 60
     }, opts), data);
     document.addEventListener("click", (e) => {
-      if (e.target.closest(".markmap-node")) {
+      const nodeEl = e.target.closest(".markmap-node");
+      if (nodeEl) {
+        const clickedData = nodeEl.__data__?.data || nodeEl.__data__;
+        if (clickedData && clickedData.depth === 1 && mm.state.data && mm.state.data.children) {
+          mm.state.data.children.forEach(c => {
+            if (c !== clickedData) c.payload = Object.assign({}, c.payload, { fold: 1 });
+          });
+          mm.setData(mm.state.data);
+        }
         setTimeout(() => mm.fit(), 220);
       }
     });
