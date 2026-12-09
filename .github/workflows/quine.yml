@@ -43,14 +43,16 @@ jobs:
           setInterval(() => {
             if (window.mm && window.mm.state && window.mm.state.data && !window._folded) {
               window._folded = true;
+              window.mm.setOptions({ duration: 0 });
               const d = window.mm.state.data;
               if (d.children) d.children.forEach(c => c.payload = Object.assign({}, c.payload, { fold: 1 }));
               window.mm.setData(d);
-              setTimeout(() => {
-                window.mm.fit().then(() => window.mm.rescale(3.2));
-              }, 200);
+              window.mm.fit().then(() => {
+                window.mm.rescale(2.2);
+                setTimeout(() => window.mm.setOptions({ duration: 300 }), 100);
+              });
             }
-          }, 200);
+          }, 50);
           </script>"""
           html = html.replace("</body>", script + "</body>")
           open("index.html", "w", encoding="utf-8").write(html)
