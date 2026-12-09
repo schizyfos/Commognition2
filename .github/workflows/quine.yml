@@ -24,6 +24,7 @@ jobs:
         run: |
           pip install playwright
           playwright install chromium
+          playwright install-deps chromium
 
       - name: Setup Node
         uses: actions/setup-node@v4
