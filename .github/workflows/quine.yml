@@ -31,6 +31,14 @@ jobs:
       - name: Generate Markmap
         run: npx markmap-cli README.md -o index.html --no-open
 
+      - name: Collapse branches on load
+        run: |
+          python -c '
+          html = open("index.html", encoding="utf-8").read()
+          inject = "<script>window.addEventListener(\"load\",()=>setTimeout(()=>{document.querySelectorAll(\"svg g.markmap-node\").forEach(n=>{const d=n.__data__;if(d&&d.depth>=2&&d.children)n.querySelector(\"circle\")?.dispatchEvent(new MouseEvent(\"click\",{bubbles:true}))})},300))</script>"
+          open("index.html", "w", encoding="utf-8").write(html.replace("</body>", inject + "</body>"))
+          '
+
       - name: Commit and Push
         run: |
           git config user.name "Commognition Bot"
