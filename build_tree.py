@@ -1,13 +1,11 @@
-python
 import csv
 import os
 import re
 from collections import defaultdict
 
-SUBSTACK_URL = "https://substack.com"
+SUBSTACK_URL = "https://ivanbaltay271484.substack.com"
 ROOT_POST_URL = f"{SUBSTACK_URL}/p/splnanie-renyiho-sna-0"
 
-# Pravidlá pre vaše 7 hlavných konárov (kľúčové slová v názve alebo podnadpise)
 BRANCH_RULES = [
     ("Slovník", ["slovník", "definícia", "pojem", "význam", "jazyk", "terminológia", "metafora"]),
     ("Kalibrácia", ["kalibrácia", "predikcia", "odhad", "pravdepodobnosť", "chyba", "omyl", "istota", "bayesian", "realistický"]),
@@ -52,7 +50,6 @@ if os.path.exists("posts.csv"):
 def make_subbranches(items):
     groups = defaultdict(list)
     for title, url in items:
-        # Zoskupí série podľa textu pred pomlčkou/dvojbodkou alebo bez koncového čísla
         base = re.split(r'\s+[-–:]\s+', title, maxsplit=1)[0]
         base = re.sub(r'\s+\d+$', '', base).strip()
         if len(base) > 32:
