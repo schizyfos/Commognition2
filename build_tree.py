@@ -1,12 +1,13 @@
-import csv
 import json
 import os
-import urllib.parse
+import re
+import time
 import urllib.request
 
 SUBSTACK_URL = "https://" + "ivanbaltay271484" + ".substack.com"
 ROOT_POST_URL = f"{SUBSTACK_URL}/p/splnanie-renyiho-sna-0"
 CACHE_FILE = "tree_cache.json"
+JINA_PREFIX = "https://" + "r.jina" + ".ai/"
 
 ALLOWED_SECTIONS = [
     "Prepájanie",
@@ -18,80 +19,98 @@ ALLOWED_SECTIONS = [
     "Štruktúrovanie"
 ]
 
-BRANCH_RULES = [
-    ("Slovník", ["slovník", "definícia", "pojem", "význam", "jazyk", "terminológia", "metafora", "slovo", "pomenovanie"]),
-    ("Kalibrácia", ["kalibrácia", "predikcia", "odhad", "pravdepodobnosť", "chyba", "omyl", "istota", "bayesian", "realistický", "miera", "presnosť"]),
-    ("Testovanie", ["testovanie", "test", "hádanka", "experiment", "dôkaz", "falzifikácia", "overenie", "pokus", "simulácia", "úloha", "problém"]),
-    ("Štruktúrovanie", ["štruktúr", "mapa", "bludisko", "toy pomôcka", "hranica", "zásah hranicou", "architektúra", "systém", "lešenie", "okraj", "vrstva"]),
-    ("Zovšeobecňovanie", ["zovšeobecn", "abstrakcia", "fyzikálna poézia", "manifest", "princíp", "zákon", "teória", "univerzál", "efektívnej vyčísliteľnosti", "nestlačiteľnosť"]),
-    ("Prepájanie", ["prepájanie", "prepojenie", "analógia", "kontext", "roj", "multiagent", "komunikácia", "dialóg", "commognition", "spĺňanie rényiho sna", "vzťah", "most"]),
-]
+def fetch_via_jina(url):
+    req = urllib.request.Request(
+        JINA_PREFIX + url,
+        headers={"User-Agent": "Mozilla/5.0", "X-Return-Format": "markdown"}
+    )
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        return resp.read().decode("utf-8", errors="ignore")
 
-def classify_post(title, subtitle=""):
-    text = f"{title} {subtitle}".lower()
-    for sec_name, keywords in BRANCH_RULES:
-        if any(kw in text for kw in keywords):
-            return sec_name
-    return "Naučiteľnosť"
-
-cache = {name: {} for name in ALLOWED_SECTIONS}
+# 1. Načítanie existujúcej pamäte (url -> {"title": ..., "section": ...})
+cache = {}
 if os.path.exists(CACHE_FILE):
     try:
-        with open(CACHE_FILE, "r", encoding="utf-8") as f:
-            loaded = json.load(f)
-            for name in ALLOWED_SECTIONS:
-                cache[name] = loaded.get(name, {})
+        loaded = json.load(open(CACHE_FILE, "r", encoding="utf-8"))
+        # Overíme, či má cache nový formát (url -> dict); ak má starý, začneme načisto
+        if loaded and isinstance(next(iter(loaded.values())), dict) and "section" in next(iter(loaded.values())):
+            cache = loaded
     except Exception:
         pass
 
-if sum(len(v) for v in cache.values()) == 0 and os.path.exists("posts.csv"):
-    with open("posts.csv", mode="r", encoding="utf-8") as f:
-        reader = csv.DictReader(f)
-        for row in reader:
-            if row.get("is_published", "").lower() != "true":
-                continue
-            title = (row.get("title") or "").strip()
-            subtitle = (row.get("subtitle") or "").strip()
-            raw_id = (row.get("post_id") or "").strip()
-            slug = raw_id.split(".", 1)[-1] if "." in raw_id else raw_id
-            if not title or not slug:
-                continue
-            url = f"{SUBSTACK_URL}/p/{slug}"
-            if url != ROOT_POST_URL:
-                sec = classify_post(title, subtitle)
-                cache[sec][url] = title
-
-MAIN_FEED = f"{SUBSTACK_URL}/feed"
-API_URL = "https://" + "api.rss2json" + ".com/v1/api.json?rss_url=" + urllib.parse.quote(MAIN_FEED)
-
+# 2. Stiahnutie kompletného zoznamu všetkých článkov zo sitemap.xml cez neblokovanú proxy
+all_urls = []
 try:
-    req = urllib.request.Request(API_URL, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=15) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
-        if data.get("status") == "ok":
-            for item in data.get("items", []):
-                title = (item.get("title") or "").strip()
-                link = (item.get("link") or "").strip().split("?")[0]
-                desc = (item.get("description") or "")[:300]
-                if not title or not link or link == ROOT_POST_URL:
-                    continue
-                if not any(link in cache[s] for s in ALLOWED_SECTIONS):
-                    sec = classify_post(title, desc)
-                    cache[sec][link] = title
+    sitemap_text = fetch_via_jina(f"{SUBSTACK_URL}/sitemap.xml")
+    found = re.findall(r"https://ivanbaltay271484\.substack\.com/p/[a-zA-Z0-9_-]+", sitemap_text)
+    seen = set()
+    for u in found:
+        if u not in seen and u != ROOT_POST_URL:
+            seen.add(u)
+            all_urls.append(u)
+    print(f"Nájdených článkov v sitemap.xml: {len(all_urls)}")
 except Exception as e:
-    print("RSS info:", e)
+    print(f"Chyba sitemap: {e}")
+
+# 3. Pre každý článok, ktorý ešte nemáme v pamäti, zistíme jeho skutočnú sekciu a presný nadpis
+new_count = 0
+for url in all_urls:
+    if url in cache and cache[url].get("section") in ALLOWED_SECTIONS:
+        continue
+
+    try:
+        md = fetch_via_jina(url)
+        # Názov článku býva v prvom riadku "Title: ..." alebo "# Nadpis"
+        title_match = re.search(r"^Title:\s*(.+)$", md, re.MULTILINE)
+        if title_match:
+            title = title_match.group(1).split("|")[0].strip()
+        else:
+            h1 = re.search(r"^#\s+(.+)$", md, re.MULTILINE)
+            title = h1.group(1).strip() if h1 else url.split("/p/")[-1]
+
+        # Sekcia je v hlavičke článku ako odkaz [Názov sekcie](.../s/...)
+        detected_sec = None
+        for sec in ALLOWED_SECTIONS:
+            if re.search(rf"\[{re.escape(sec)}\]\([^)]*/s/", md):
+                detected_sec = sec
+                break
+
+        if detected_sec:
+            cache[url] = {"title": title, "section": detected_sec}
+            new_count += 1
+            print(f"[{new_count}] {detected_sec} -> {title}")
+        else:
+            # Články mimo 7 hlavných sekcií (napr. How to?, No section) uložíme ako None, aby sme ich znova nesťahovali
+            cache[url] = {"title": title, "section": "OTHER"}
+
+        # Ukladáme priebežne každých 15 článkov (ak by vypršal čas behu, ďalší beh plynulo nadviaže)
+        if new_count % 15 == 0:
+            with open(CACHE_FILE, "w", encoding="utf-8") as f:
+                json.dump(cache, f, ensure_ascii=False, indent=2)
+
+        time.sleep(0.4)
+    except Exception as e:
+        print(f"Chyba pri {url}: {e}")
+        time.sleep(1)
 
 with open(CACHE_FILE, "w", encoding="utf-8") as f:
     json.dump(cache, f, ensure_ascii=False, indent=2)
 
+# 4. Zostavenie stromu s presnými číslami
+tree = {sec: [] for sec in ALLOWED_SECTIONS}
+for url in all_urls:
+    info = cache.get(url)
+    if info and info.get("section") in tree:
+        tree[info["section"]].append((info["title"], url))
+
 lines = [f"# [Commognition]({ROOT_POST_URL})", ""]
 for sec_name in ALLOWED_SECTIONS:
-    items = cache[sec_name]
+    items = tree[sec_name]
     if not items:
         continue
     lines.append(f"## {sec_name} ({len(items)})")
-    for link, title in items.items():
-        lines.append(f"- [{title}]({link})")
+    for title, url in items:
+        lines.append(f"- [{title}]({url})")
     lines.append("")
 
 with open("README.md", "w", encoding="utf-8") as f:
