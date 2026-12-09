@@ -1,15 +1,15 @@
+import asyncio
 import csv
 import json
 import os
 import re
-import time
 import urllib.parse
 import urllib.request
+from playwright.async_api import async_playwright
 
 SUBSTACK_URL = "https://" + "ivanbaltay271484" + ".substack.com"
 ROOT_POST_URL = f"{SUBSTACK_URL}/p/splnanie-renyiho-sna-0"
 CACHE_FILE = "tree_cache.json"
-JINA_PREFIX = "https://" + "r.jina" + ".ai/"
 RSS_PROXY = "https://" + "api.rss2json" + ".com/v1/api.json?rss_url="
 
 ALLOWED_SECTIONS = [
@@ -22,15 +22,6 @@ ALLOWED_SECTIONS = [
     "Štruktúrovanie"
 ]
 
-def fetch_via_jina(url):
-    req = urllib.request.Request(
-        JINA_PREFIX + url,
-        headers={"User-Agent": "Mozilla/5.0", "X-Return-Format": "markdown"}
-    )
-    with urllib.request.urlopen(req, timeout=25) as resp:
-        return resp.read().decode("utf-8", errors="ignore")
-
-# 1. Načítanie existujúcej pamäte (url -> {"title": ..., "section": ...})
 cache = {}
 if os.path.exists(CACHE_FILE):
     try:
@@ -40,7 +31,6 @@ if os.path.exists(CACHE_FILE):
     except Exception:
         pass
 
-# 2. Zozbierame všetky články z posts.csv (história)
 known_posts = {}
 if os.path.exists("posts.csv"):
     with open("posts.csv", mode="r", encoding="utf-8") as f:
@@ -57,7 +47,6 @@ if os.path.exists("posts.csv"):
             if url != ROOT_POST_URL:
                 known_posts[url] = title
 
-# 3. Doplníme najnovšie články z hlavného RSS feedu (budúcnosť)
 try:
     req = urllib.request.Request(RSS_PROXY + urllib.parse.quote(f"{SUBSTACK_URL}/feed"), headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=15) as resp:
@@ -71,48 +60,65 @@ try:
 except Exception as e:
     print("RSS info:", e)
 
-# Zahrnieme aj všetko, čo už bolo v cache
 for url, info in cache.items():
     if url not in known_posts and url != ROOT_POST_URL:
         known_posts[url] = info.get("title", "")
 
-print(f"Celkovo článkov na spracovanie: {len(known_posts)}")
+to_check = [u for u in known_posts if u not in cache or cache[u].get("section") not in ALLOWED_SECTIONS + ["OTHER"]]
+print(f"Celkovo článkov: {len(known_posts)} | Na overenie sekcie: {len(to_check)}")
 
-# 4. Pre každý článok, ktorý ešte nemá zistenú skutočnú sekciu, ju prečítame zo stránky článku
-checked = 0
-for url, csv_title in known_posts.items():
-    if url in cache and cache[url].get("section") in ALLOWED_SECTIONS + ["OTHER"]:
-        continue
+async def detect_sections():
+    if not to_check:
+        return
+    async with async_playwright() as p:
+        browser = await p.chromium.launch(headless=True, args=["--disable-blink-features=AutomationControlled"])
+        context = await browser.new_context(
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+        )
+        # Blokujeme obrázky a štýly pre 5x vyššiu rýchlosť načítania
+        await context.route("**/*.{png,jpg,jpeg,gif,webp,svg,css,woff,woff2}", lambda route: route.abort())
 
-    try:
-        md = fetch_via_jina(url)
-        detected_sec = None
-        for sec in ALLOWED_SECTIONS:
-            # Sekcia je na stránke článku ako odkaz [Názov sekcie](.../s/...) alebo text nad nadpisom
-            if re.search(rf"\[{re.escape(sec)}\]\([^)]*/s/", md) or re.search(rf"(^|\n)\s*{re.escape(sec)}\s*(\n|$)", md[:1500]):
-                detected_sec = sec
-                break
+        sem = asyncio.Semaphore(5)
+        done = 0
 
-        cache[url] = {
-            "title": csv_title,
-            "section": detected_sec if detected_sec else "OTHER"
-        }
-        checked += 1
-        print(f"[{checked}] {cache[url]['section']} -> {csv_title}")
+        async def check_one(url):
+            nonlocal done
+            async with sem:
+                page = await context.new_page()
+                try:
+                    await page.goto(url, wait_until="domcontentloaded", timeout=25000)
+                    await page.wait_for_timeout(800)
+                    sec_name = await page.evaluate("""(allowed) => {
+                        const links = Array.from(document.querySelectorAll('a[href*="/s/"]'));
+                        for (const a of links) {
+                            const txt = (a.innerText || a.textContent || '').trim();
+                            if (allowed.includes(txt)) return txt;
+                        }
+                        const bodyText = document.body.innerText.slice(0, 800);
+                        for (const s of allowed) {
+                            if (bodyText.includes('\\n' + s + '\\n')) return s;
+                        }
+                        return 'OTHER';
+                    }""", ALLOWED_SECTIONS)
+                    cache[url] = {"title": known_posts[url], "section": sec_name}
+                except Exception as e:
+                    print(f"Chyba {url}: {e}")
+                finally:
+                    await page.close()
+                    done += 1
+                    if done % 20 == 0 or done == len(to_check):
+                        print(f"Hotovo {done}/{len(to_check)}")
+                        with open(CACHE_FILE, "w", encoding="utf-8") as f:
+                            json.dump(cache, f, ensure_ascii=False, indent=2)
 
-        if checked % 15 == 0:
-            with open(CACHE_FILE, "w", encoding="utf-8") as f:
-                json.dump(cache, f, ensure_ascii=False, indent=2)
+        await asyncio.gather(*(check_one(u) for u in to_check))
+        await browser.close()
 
-        time.sleep(0.35)
-    except Exception as e:
-        print(f"Chyba pri {url}: {e}")
-        time.sleep(1)
+asyncio.run(detect_sections())
 
 with open(CACHE_FILE, "w", encoding="utf-8") as f:
     json.dump(cache, f, ensure_ascii=False, indent=2)
 
-# 5. Zostavenie stromu s presnými číslami
 tree = {sec: [] for sec in ALLOWED_SECTIONS}
 for url, title in known_posts.items():
     info = cache.get(url)
