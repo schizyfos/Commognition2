@@ -30,7 +30,7 @@ if os.path.exists(CACHE_FILE):
 
 for sec_name, slug in SECTIONS:
     rss_url = f"{SUBSTACK_URL}/s/{slug}/feed"
-    proxy_url = f"https://rss2json.com{urllib.parse.quote(rss_url)}&count=50"
+    proxy_url = f"https://rss2json.com{urllib.parse.quote(rss_url)}"
     try:
         req = urllib.request.Request(proxy_url, headers={"User-Agent": "Mozilla/5.0"})
         with urllib.request.urlopen(req, timeout=15) as resp:
