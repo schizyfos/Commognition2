@@ -1,9 +1,770 @@
 {
-  "Prepájanie": {},
-  "Slovník": {},
-  "Kalibrácia": {},
-  "Naučiteľnosť": {},
-  "Zovšeobecňovanie": {},
-  "Testovanie": {},
-  "Štruktúrovanie": {}
+  "https://ivanbaltay271484.substack.com/p/mapa": {
+    "title": "Mapa",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-mikroskopicke-cierne": {
+    "title": "Fyzikálna poézia 11 - mikroskopické čierne diery",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/predikcia": {
+    "title": "Mapa2 - Predikcia",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/tvorivost-a-optimalizacia-2": {
+    "title": "Tvorivosť a optimalizácia 2",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/toy-pomocka-pre-cestu-von-z-bludiska": {
+    "title": "Toy pomôcka pre cestu von z bludiska 2",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/toy-pomocka": {
+    "title": "Toy pomôcka pre cestu von z bludiska",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/vysledok-nie-je-porozumenie": {
+    "title": "Výsledok nie je porozumenie",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/ako-ludovit-odor-porazil-richarda": {
+    "title": "Ako Ľudovít Ódor prekonal Richarda Sulíka (a Ivana Mikloša)",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/pocuvanie": {
+    "title": "Počúvanie",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-10-dolezitost-efektivnej": {
+    "title": "Fyzikálna poézia 10 - dôležitosť efektívnej vyčísliteľnosti",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/okraj": {
+    "title": "Okraj",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/realisticky-pohlad-na-hodnotovy-realizmus": {
+    "title": "Realistický pohľad na hodnotový realizmus",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/pochopit-znamena-prekonat": {
+    "title": "Pochopiť znamená prekonať",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/hadanka-2": {
+    "title": "Hádanka 2",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/hadanka": {
+    "title": "Hádanka",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/multiagentovy-roj": {
+    "title": "Multiagentový roj",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-9": {
+    "title": "Fyzikálna poézia 9 - Fyzikálny EFS manifest",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/najdlhsi-problem": {
+    "title": "Najdlhší problém",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/limita": {
+    "title": "Limita",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/tvorivost-a-optimalizacia": {
+    "title": "Tvorivosť a optimalizácia",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/neevolvovatelnost-llms": {
+    "title": "Neevolvovateľnosť kontextového okna LLMs",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/nestlacitelnost": {
+    "title": "Fyzikálna poézia 8 - Nestlačiteľnosť",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/prosperita-ako-adverzarialna-perturbacia": {
+    "title": "Bezhodnotová prosperita je adverzariálna perturbácia",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/zasah-hranicou-2": {
+    "title": "Zásah hranicou 2",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/zasah-hranicou": {
+    "title": "Zásah hranicou 1",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/horizont": {
+    "title": "Horizont",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/rozpravka": {
+    "title": "Rozprávka",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/2-poucenia": {
+    "title": "2 poučenia",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/rekurzivna-telesnost": {
+    "title": "Fyzikálna poézia 7 - Šachovnica a figúrky",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/matematika-20": {
+    "title": "Matematika 2.0",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/nastroj-clarity-a-viacvrstvovitosti": {
+    "title": "Nástroj clarity a viacvrstvovitosti",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/transformacia": {
+    "title": "Transformácia",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/tvorivost-podla-fregeho-rozsireneho": {
+    "title": "Tvorivosť podľa Fregeho rozšíreného systému",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-6": {
+    "title": "Fyzikálna poézia 6",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/bootstrap": {
+    "title": "Bootstrap",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-5": {
+    "title": "Fyzikálna poézia 5",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/dan-odor-carney-stubb-bengio-predikcia": {
+    "title": "Dan, Ódor, Carney, Stubb, Bengio (zlá predikcia)",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/extended-frege-objavovanie-a-brouwerova": {
+    "title": "Extended Frege objavovanie a Brouwerova intuícia",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/nonkonformita-vody": {
+    "title": "NonKonformita vody",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/uzemnenie": {
+    "title": "Uzemnenie",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-4-mucha-a-drosophila": {
+    "title": "Fyzikálna poézia 4, Mucha a drosophila",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/senzoricka-hra-s-filter-kavou": {
+    "title": "Senzorická hra s filter kávou",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/atonalna-kadencia": {
+    "title": "Atonálna kadencia",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/blowup-a-protipriklad": {
+    "title": "Blowup a protipríklad",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/optimum-nie-je-priemer-normalita": {
+    "title": "Optimum nie je priemer (nie je normálnosť)",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/zabudnime-na-zrak": {
+    "title": "Zabudnime na zrak",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/chybajuce-od-do": {
+    "title": "Chýbajúce od-do",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/systematicka-chyba-normalnosti": {
+    "title": "Systematická chyba normálnosti",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/sebaklam": {
+    "title": "Sebaklam",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/imerzia-a-perkolacia": {
+    "title": "Imerzia a perkolácia",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-3": {
+    "title": "Fyzikálna poézia 3",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/stratovost-komprimacie": {
+    "title": "Ihla a kopa sena 2 (Stratovosť komprimácie)",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/gyc": {
+    "title": "Gýč",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/ihla-a-kopa-sena": {
+    "title": "Ihla a kopa sena",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/komputacna-teoria-ucenia": {
+    "title": "Komputačná teória učenia",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/par-vetami-3": {
+    "title": "Pár vetami 3",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/ujasnovanie-pojmov-6": {
+    "title": "Ujasňovanie pojmov 6",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/magicko-realisticke": {
+    "title": "Magicko realistické",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-2": {
+    "title": "Fyzikálna poézia 2",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/citadela-versus-trhovisko": {
+    "title": "Citadela versus Trhovisko",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/hustota-vs-textura": {
+    "title": "Hustota vs. textúra",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/vychodisko-drtiveho-vitazstva": {
+    "title": "Východisko drtivého víťazstva nad Smerom nielen vo voľbách 2027",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/fyzikalna-poezia": {
+    "title": "Fyzikálna poézia",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/ujasnovanie-pojmov-5": {
+    "title": "Ujasňovanie pojmov 5",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/ujasnovanie-pojmov-4": {
+    "title": "Ujasňovanie pojmov 4",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/ujasnovanie-pojmov-3": {
+    "title": "Ujasňovanie pojmov 3",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/ujasnovanie-pojmov-2": {
+    "title": "Ujasňovanie pojmov 2",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/ujasnovanie-pojmov": {
+    "title": "Ujasňovanie pojmov",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/par-vetami-2": {
+    "title": "Pár vetami 2",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/tepelna-smrt-vesmiru-je-ako-smrt": {
+    "title": "Tepelná smrť vesmíru je ako smrť osieho hniezda",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/ucit-sa-vypoctu-matematiky-kazdodennosti": {
+    "title": "Učiť sa výpočtu matematiky každodennosti",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/eticky-pragmatizmus-2": {
+    "title": "Etický pragmatizmus 2",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/autisticke-augustove-zhrnutie-stranky": {
+    "title": "Autistické augustové zhrnutie stránky",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/eticky-pragmatizmus": {
+    "title": "Etický pragmatizmus",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/hustota-abstraktnej-struktury": {
+    "title": "Hustota abstraktnej štruktúry",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/zenon-a-goedel": {
+    "title": "Zenón a Goedel",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/achilles-a-korytnacka": {
+    "title": "Achilles a korytnačka",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/parelizmus-kolektivnej-inteligencie": {
+    "title": "Paralelizmus kolektívnej inteligencie",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/hyper-kineticka-bezpribehovost": {
+    "title": "Hyper-kinetická bezpríbehovosť",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/matematicky-tvar-urcuje-kazdodennost": {
+    "title": "Matematický tvar určuje každodennosť",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/matematicky-tvar-urcuje-fyziku": {
+    "title": "Matematický tvar určuje fyziku",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/ocesatelnost": {
+    "title": "Očesateľnosť",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/limit-je-odrazovy-mostik": {
+    "title": "Limit je odrazový mostík",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/prekonavanie-nasho-hmotnostneho-metrickeho": {
+    "title": "Prekonávanie hmotnostného metrického pravítka",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/dava-priblizovanie-sa-citaku-ku-orakulu": {
+    "title": "Ako z ciťáku spraviť kratší logický obvod?",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/talmud": {
+    "title": "Talmud",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/sebadehumanizacia": {
+    "title": "Sebadehumanizácia",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/4d-atraktor": {
+    "title": "4D atraktor",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/prekonavanie-jabesa": {
+    "title": "Prekonávanie Jabèsa",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/goedel": {
+    "title": "Goedel",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/idm": {
+    "title": "IDM",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/strategia": {
+    "title": "Stratégia",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/distribucia": {
+    "title": "Distribúcia",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/necakana-vec-v-pripade-ze-p-np": {
+    "title": "Neočakávaná vec aj v prípade, že P = NP",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/iniciativa": {
+    "title": "Iniciatíva",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/dvoma-vetami": {
+    "title": "Pár vetami",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/citanie-feynmana": {
+    "title": "Dobrá približnosť každodennosti",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/renyiho-sen-je-nastroj-pre-kazdeho": {
+    "title": "Rényiho sen je nástroj pre každého",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/preskumatelnost": {
+    "title": "Preskúmateľnosť",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/brownov-pohyb-alebo-levyho-skoky": {
+    "title": "Brownov pohyb, alebo Lévyho skoky?",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/nieco-tu-nesedi": {
+    "title": "Niečo tu nesedí",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/odvazna-demokracia": {
+    "title": "Odvážna demokracia",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/nie": {
+    "title": "3xNie potvrdené 1xÁno",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/cutoff-2": {
+    "title": "Cutoff 2",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/metodicky-nespravny-zoznam": {
+    "title": "Metodicky nesprávny zoznam",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/prekonavanie-wittgensteinovho-mlcania": {
+    "title": "Snažím sa o prekonávanie Wittgensteinovho mlčania",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/preskrtnute": {
+    "title": "Preškrtnuté / Crossed out",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/everett-a-schroedinger": {
+    "title": "Everett / Schroedinger",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/webern-a-korczak": {
+    "title": "Webern / Korczak",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/realita-2": {
+    "title": "Realita 2",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/cucoriedka": {
+    "title": "Príklad tvorby ciťáku",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/preco-2": {
+    "title": "Prečo? 2",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/nechyba-ai-mandat": {
+    "title": "Nechýba AI mandát",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/terminologia": {
+    "title": "Nová terminológia otázky Prečo? / New terminology for the question Why?",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/realita": {
+    "title": "Realita 1",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/preco": {
+    "title": "Prečo? 1",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/manifest-novehokruhu-af-virtualny": {
+    "title": "Manifest NovéhoKruhu AF: Virtuálny Reichenbach",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/penrose-vs-wheeler": {
+    "title": "Penrose / Wheeler",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/odkial-su-bity-a-symetrie": {
+    "title": "Odkiaľ sú bity a symetrie?",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/katamaran-v-dvoch-riekach": {
+    "title": "Katamarán v dvoch riekach",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/tvorivost": {
+    "title": "Tvorivosť",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/scientist-ai": {
+    "title": "Scientist AI",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/pravidla-ktorymi-sa-ustava-brani": {
+    "title": "Pravidlá ktorými sa Ústava bráni sama",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/cesanie-guloveho-jezka": {
+    "title": "Česanie guľového ježka",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/vsetko-v-jednom-kroku": {
+    "title": "Všetko v jednom kroku",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/fraktal": {
+    "title": "Fraktál?",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/nvida-rtx-spark": {
+    "title": "NVIDA RTX Spark",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/neopotrebovatelnost-barokoveho-kontrapunktu": {
+    "title": "Neopotrebovateľnosť barokového kontrapunktu a serializmu / The inexhaustibility of baroque counterpoint and serialism",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/lorenzov-atraktor": {
+    "title": "Lorenzov atraktor",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/sennheiser-hdb-630": {
+    "title": "IDM je slúchadlová hudba",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/jazz": {
+    "title": "Jazz",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/caj": {
+    "title": "Čaj",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/prepojenie-matematiky-a-kazdodennosti": {
+    "title": "Prepojenie matematiky a každodennosti",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/kava": {
+    "title": "Káva",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/najzlozitejsia-najjednoduchsia-hra": {
+    "title": "Najzložitejšia najjednoduchšia hra",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/slobodna-identita-cloveka": {
+    "title": "Slobodná identita človeka",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/nemozem-mat-vsetko": {
+    "title": "Nemôžem mať všetko",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/llm-ako-denotat": {
+    "title": "Váhy LLMs sú inferencie signifikátov tvorivosti. Potrebujú byť inferenciami denotátov tvorivosti.",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/limitacie-llms-s-otvorenymi-vahami": {
+    "title": "Limitácie LLMs s otvorenými váhami",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/tvorba": {
+    "title": "Tvorba",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/absolutna-volnost": {
+    "title": "Absolútna voľnosť?",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/prekonavanie-limitacie-v-claude-1": {
+    "title": "Hiatus",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/paradox": {
+    "title": "Limitácie LLM teoretizovania",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/oprava-smullyanovskej-klasifikacie": {
+    "title": "Oprava Smullyanovskej klasifikácie Shklarovskou",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/orakulum": {
+    "title": "Limitácie OpenEvolve checkpointovania 2",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/poucenie-z-testovania-llms": {
+    "title": "Limitácie OpenEvolve checkpointovania 1",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/pokracovanie1-za-sucasnym-stavom": {
+    "title": "Limitácie 2. session po importe súhrnu z prvej",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/etika-ako-analog-holografickeho-principu": {
+    "title": "Etika ako analóg holografického princípu",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/stav-medzi-vlnou-a-casticou": {
+    "title": "Limitácie Diferenciálneho orákula",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/ramec-humanities": {
+    "title": "Rámec humanities",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/mravec-ai-clovek": {
+    "title": "Mravec, AI, človek",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/pokracovanie-je-najvacsie-vitazstvo": {
+    "title": "Pokračovanie je najväčšie víťazstvo",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/naraz-na-zlozitost-aj-v-zlozitosti": {
+    "title": "Náraz na zložitosť aj v zložitosti",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/formalizacia-etiky-ako-grupy": {
+    "title": "Formalizácia etiky ako grupy",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/dierovace-a-antidierovace": {
+    "title": "Pasce a Anti-Pasce",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/stimulaciamotivacia-2": {
+    "title": "Stimulácia/Motivácia 2",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/iba-z-prirodzeneho-jazyka-sa-dokazu": {
+    "title": "Iba z prirodzeného jazyka sa dokážu deti naučiť jazyk a to je ich štrukturálna prekážka",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna": {
+    "title": "Cutoff",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-34": {
+    "title": "Prehra/Výhra",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-33-learnability": {
+    "title": "Pravda/Priateľstvo",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-32": {
+    "title": "Sci-fi",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-30": {
+    "title": "Približovanie NP do P 2",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-29": {
+    "title": "Dualita",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-28": {
+    "title": "Limitácie 1 LLM session vo väčšom kontextovom okne",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-31": {
+    "title": "Šťastie/Gýč",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-27": {
+    "title": "Claude/Gemini 2",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-26": {
+    "title": "Claude/Gemini",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-25": {
+    "title": "Kalibrácia/Autonómia",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-24": {
+    "title": "Probably Approximately Correct/Messiaen",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-23": {
+    "title": "Približovanie NP do P 1",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-22": {
+    "title": "Hegelova štvrťkruhová špirála",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-20": {
+    "title": "Približovanie k Zóne proximálneho rozvoja 2",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-18": {
+    "title": "Kritické myslenie/Etická opodstatnenosť",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-19": {
+    "title": "Približovanie k Zóne proximálneho rozvoja 1",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-17": {
+    "title": "Oblečený/Nahý pojem",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-15": {
+    "title": "Zužovanie",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-16": {
+    "title": "Referenčnosť/Agentickosť",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-14": {
+    "title": "Stimulácia/Motivácia",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-21": {
+    "title": "Dataset",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-13": {
+    "title": "Gradient",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-12": {
+    "title": "Myslenie a Objektivita",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-11": {
+    "title": "Približovanie PAC do HUM",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-10": {
+    "title": "Približovanie STEM do HUM 2",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-9": {
+    "title": "Približovanie STEM do HUM 1",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-8": {
+    "title": "AI Assisted intuition/Humanities",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/spnanie-renyiho-sna-7": {
+    "title": "Zoomovanie",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-6": {
+    "title": "AI Assisted intuition/Math",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-4": {
+    "title": "Fixný bod",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-3": {
+    "title": "Prevodový/prekladový slovník 2",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-5": {
+    "title": "Fixný bod 2",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-2": {
+    "title": "Rekurzívne učenie",
+    "section": "OTHER"
+  },
+  "https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-1": {
+    "title": "Prevodový/prekladový slovník",
+    "section": "OTHER"
+  }
 }
