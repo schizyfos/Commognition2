@@ -35,11 +35,10 @@ jobs:
       - name: Generate Markmap
         run: npx markmap-cli README.md -o index.html --no-open
 
-      - name: Fold Branches Cleanly
+      - name: Fold Branches Instantly
         run: |
           python -c '
           html = open("index.html", encoding="utf-8").read()
-          html = html.replace("window.markmap.Markmap.create(", "window.markmap.Markmap.create(")
           inject = """<script>
           (function(){
             const orig = window.markmap.Markmap.create;
@@ -47,7 +46,9 @@ jobs:
               if (data && data.children) {
                 data.children.forEach(c => { c.payload = Object.assign({}, c.payload, { fold: 1 }); });
               }
-              return orig.call(this, svg, Object.assign({ maxInitialScale: 1.8, paddingX: 20, spacingVertical: 10 }, opts), data);
+              const mm = orig.call(this, svg, Object.assign({ duration: 0, maxInitialScale: 1.8, paddingX: 20, spacingVertical: 10 }, opts), data);
+              setTimeout(() => mm.setOptions({ duration: 250 }), 50);
+              return mm;
             };
           })();
           </script>"""
