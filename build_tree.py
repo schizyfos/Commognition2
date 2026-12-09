@@ -1,7 +1,7 @@
 import json
 from playwright.sync_api import sync_playwright
 
-SUBSTACK_URL = "https://substack.com"
+SUBSTACK_URL = "https://ivanbaltay271484.substack.com"
 ROOT_POST_URL = f"{SUBSTACK_URL}/p/splnanie-renyiho-sna-0"
 
 ALLOWED_SECTIONS = [
