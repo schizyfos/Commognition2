@@ -1,4 +1,4 @@
-# [Commognition — Readme (Root)](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-0)
+# [Commognition](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-0)
 
 ## Prepájanie (10)
 - [Multiagentový roj](https://ivanbaltay271484.substack.com/p/multiagentovy-roj)
