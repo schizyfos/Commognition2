@@ -57,24 +57,28 @@ jobs:
               document.addEventListener("click", (e) => {
                 const nodeEl = e.target.closest(".markmap-node");
                 if (nodeEl) {
-                  const clickedData = nodeEl.__data__?.data || nodeEl.__data__;
-                  if (clickedData && clickedData.depth >= 1 && mm.state.data) {
-                    const collapseSiblings = (node) => {
-                      if (!node.children) return;
-                      if (node.children.includes(clickedData)) {
-                        node.children.forEach(c => {
-                          if (c !== clickedData && c.children && c.children.length) {
-                            c.payload = Object.assign({}, c.payload, { fold: 1 });
-                          }
-                        });
-                      } else {
-                        node.children.forEach(collapseSiblings);
-                      }
-                    };
-                    collapseSiblings(mm.state.data);
-                    mm.setData(mm.state.data);
-                  }
-                  setTimeout(() => mm.fit(), 220);
+                  const raw = nodeEl.__data__;
+                  const clickedData = (raw && raw.data) ? raw.data : raw;
+                  setTimeout(() => {
+                    if (clickedData && clickedData.depth >= 1 && mm.state && mm.state.data) {
+                      const collapseSiblings = (node) => {
+                        if (!node.children) return;
+                        const found = node.children.some(c => c === clickedData || c.content === clickedData.content);
+                        if (found) {
+                          node.children.forEach(c => {
+                            if (c !== clickedData && c.content !== clickedData.content && c.children && c.children.length) {
+                              c.payload = Object.assign({}, c.payload, { fold: 1 });
+                            }
+                          });
+                        } else {
+                          node.children.forEach(collapseSiblings);
+                        }
+                      };
+                      collapseSiblings(mm.state.data);
+                      mm.setData(mm.state.data);
+                    }
+                    mm.fit();
+                  }, 30);
                 }
               });
               window.addEventListener("resize", () => mm.fit());
