@@ -29,9 +29,6 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Install Playwright
-        run: pip install playwright && playwright install chromium
-
       - name: Build Tree
         run: python build_tree.py
 
@@ -42,7 +39,7 @@ jobs:
         run: |
           python -c '
           html = open("index.html", encoding="utf-8").read()
-          style = "<style>body, html { margin: 0; padding: 24px; box-sizing: border-box; height: 100vh; overflow: hidden; } svg#mindmap { width: 100%; height: 100%; }</style>"
+          style = "<style>body, html { margin: 0; padding: 16px; box-sizing: border-box; height: 100vh; overflow: hidden; } svg#mindmap { width: 100%; height: 100%; }</style>"
           inject = """<script>
           (function(){
             const orig = window.markmap.Markmap.create;
@@ -52,7 +49,7 @@ jobs:
               }
               const mm = orig.call(this, svg, Object.assign({
                 duration: 200,
-                maxInitialScale: 0.95,
+                maxInitialScale: 1.15,
                 paddingX: 16,
                 spacingVertical: 6,
                 spacingHorizontal: 60
@@ -61,10 +58,20 @@ jobs:
                 const nodeEl = e.target.closest(".markmap-node");
                 if (nodeEl) {
                   const clickedData = nodeEl.__data__?.data || nodeEl.__data__;
-                  if (clickedData && clickedData.depth === 1 && mm.state.data && mm.state.data.children) {
-                    mm.state.data.children.forEach(c => {
-                      if (c !== clickedData) c.payload = Object.assign({}, c.payload, { fold: 1 });
-                    });
+                  if (clickedData && clickedData.depth >= 1 && mm.state.data) {
+                    const collapseSiblings = (node) => {
+                      if (!node.children) return;
+                      if (node.children.includes(clickedData)) {
+                        node.children.forEach(c => {
+                          if (c !== clickedData && c.children && c.children.length) {
+                            c.payload = Object.assign({}, c.payload, { fold: 1 });
+                          }
+                        });
+                      } else {
+                        node.children.forEach(collapseSiblings);
+                      }
+                    };
+                    collapseSiblings(mm.state.data);
                     mm.setData(mm.state.data);
                   }
                   setTimeout(() => mm.fit(), 220);
@@ -84,7 +91,7 @@ jobs:
       - name: Commit and Push
         run: |
           git config user.name "Commognition Bot"
-          git config user.email "commognition-bot@example.com"
+          git config user.email "bot@https://github.com"
           git add -A
           git commit -m "Auto-update stromu" || exit 0
           git pull --rebase origin main
