@@ -66,7 +66,7 @@ jobs:
                         const found = node.children.some(c => c === clickedData || c.content === clickedData.content);
                         if (found) {
                           node.children.forEach(c => {
-                            if (c !== clickedData && c.content !== clickedData.content && c.children && c.children.length) {
+                            if (c !== clickedData && c.content !== clickedData.content) {
                               c.payload = Object.assign({}, c.payload, { fold: 1 });
                             }
                           });
