@@ -208,7 +208,8 @@
   - [AI Assisted intuition/Humanities](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-8)
   - [AI Assisted intuition/Math](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-6)
 
-## Štruktúrovanie (10)
+## Štruktúrovanie (11)
+- [Validácia](https://ivanbaltay271484.substack.com/p/validacia)
 - [Mapa2 - Predikcia](https://ivanbaltay271484.substack.com/p/predikcia)
 - [Atonálna kadencia](https://ivanbaltay271484.substack.com/p/atonalna-kadencia)
 - [4D atraktor](https://ivanbaltay271484.substack.com/p/4d-atraktor)
@@ -218,4 +219,5 @@
 - [Pravidlá ktorými sa Ústava bráni sama](https://ivanbaltay271484.substack.com/p/pravidla-ktorymi-sa-ustava-brani)
 - [Fraktál?](https://ivanbaltay271484.substack.com/p/fraktal)
 - [Cutoff](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna)
-- [Zužovanie](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-15)
+- 11–11 <!-- markmap: fold -->
+  - [Zužovanie](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-15)
