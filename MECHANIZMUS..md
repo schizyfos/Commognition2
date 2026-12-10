@@ -1,7 +1,7 @@
 Mechanizmus spolupráce: quine.yml, build_tree.py, tree_cache.json, posts.csv, README.md a index.html
 
 Systém funguje ako autonómny, seba-aktualizujúci (Quine) CI/CD pipeline nad GitHub Actions a GitHub Pages:
-+--------------------+   +-----------+   +-----------------+
+'''+--------------------+   +-----------+   +-----------------+
 | Substack API / RSS | + | posts.csv | + | tree_cache.json |
 +--------------------+   +-----------+   +-----------------+
                                 |
@@ -23,7 +23,7 @@ Systém funguje ako autonómny, seba-aktualizujúci (Quine) CI/CD pipeline nad G
                                 v  (git commit & push do main)
                         +---------------+
                         | GitHub Pages  |
-                        +---------------+
+                        +---------------+'''
 
 1. Orchestrátor: .github/workflows/quine.yml
 
