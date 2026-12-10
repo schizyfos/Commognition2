@@ -4,29 +4,26 @@ Systém funguje ako autonómny, seba-aktualizujúci (Quine) CI/CD pipeline nad G
 +--------------------+   +-----------+   +-----------------+
 | Substack API / RSS | + | posts.csv | + | tree_cache.json |
 +--------------------+   +-----------+   +-----------------+
-|
-v  (spusta quine.yml kazdu hodinu)
-+---------------+
-                    | build_tree.py |
-                    +---------------+
-                            |
-                            v  (generuje hierarchiu a chunking)
-                    +---------------+
-
-                    |   README.md   |
-                    +---------------+
-                            |
-                            v  (kompiluje markmap-cli --offline)
-                    +---------------+
-
-                    |  index.html   | <-- (injektuje akordeon & auto-fit)
-                    +---------------+
-                            |
-                            v  (git commit & push do main)
-                    +---------------+
-
-                    | GitHub Pages  |
-                    +---------------+
+                                |
+                                v  (spusta quine.yml kazdu hodinu)
+                        +---------------+
+                        | build_tree.py |
+                        +---------------+
+                                |
+                                v  (generuje hierarchiu a chunking)
+                        +---------------+
+                        |   README.md   |
+                        +---------------+
+                                |
+                                v  (kompiluje markmap-cli --offline)
+                        +---------------+
+                        |  index.html   | <-- (injektuje akordeon & auto-fit)
+                        +---------------+
+                                |
+                                v  (git commit & push do main)
+                        +---------------+
+                        | GitHub Pages  |
+                        +---------------+
 
 1. Orchestrátor: .github/workflows/quine.yml
 
