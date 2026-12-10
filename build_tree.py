@@ -3,6 +3,7 @@ import json
 import os
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 
 SUBSTACK_URL = "https://" + "ivanbaltay271484" + ".substack.com"
 ROOT_POST_URL = f"{SUBSTACK_URL}/p/splnanie-renyiho-sna-0"
@@ -21,6 +22,26 @@ ALLOWED_SECTIONS = [
 ]
 
 CHUNK_SIZE = 10
+
+def guess_section(title, extra_text=""):
+    full = (title + " " + extra_text).lower()
+    for sec in ALLOWED_SECTIONS:
+        if f"sekcia: {sec.lower()}" in full or f"sekcie {sec.lower()}" in full:
+            return sec
+    t_low = title.lower()
+    if "slovník" in t_low or "ujasňovanie" in t_low or "pojm" in t_low:
+        return "Slovník"
+    if "kalibr" in t_low or "limita" in t_low or "chyba" in t_low:
+        return "Kalibrácia"
+    if "test" in t_low or "hra" in t_low or "pomôcka" in t_low:
+        return "Testovanie"
+    if "štruktúr" in t_low or "mapa" in t_low or "validác" in t_low:
+        return "Štruktúrovanie"
+    if "zovšeobecn" in t_low:
+        return "Zovšeobecňovanie"
+    if "prepáj" in t_low or "poézia" in t_low:
+        return "Prepájanie"
+    return "Naučiteľnosť"
 
 cache = {}
 if os.path.exists(CACHE_FILE):
@@ -45,6 +66,7 @@ if os.path.exists(CSV_FILE):
                 if post_date:
                     cache[url]["date"] = post_date
 
+# 1. Pokus: Substack JSON API
 api_ok = False
 try:
     req = urllib.request.Request(
@@ -70,9 +92,40 @@ try:
                 if sec in ALLOWED_SECTIONS:
                     cache[url] = {"title": title, "section": sec, "date": pub_date}
 except Exception as e:
-    print("Substack API fallback na RSS:", e)
+    print("Substack API fallback na priamy RSS:", e)
 
+# 2. Pokus: Priamy XML RSS feed bez cache proxy
+rss_ok = False
 if not api_ok:
+    try:
+        req = urllib.request.Request(
+            f"{SUBSTACK_URL}/feed",
+            headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+        )
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            xml_data = resp.read()
+            root = ET.fromstring(xml_data)
+            items = root.findall(".//item")
+            if items:
+                rss_ok = True
+                for item in items:
+                    title = (item.findtext("title") or "").strip()
+                    link = (item.findtext("link") or "").strip().split("?")[0]
+                    pub_date = (item.findtext("pubDate") or "").strip()
+                    desc = (item.findtext("description") or "").strip()
+                    if not title or not link or link == ROOT_POST_URL:
+                        continue
+                    if link not in cache or cache[link].get("title") == "Commognition":
+                        sec = cache.get(link, {}).get("section")
+                        if sec not in ALLOWED_SECTIONS:
+                            sec = guess_section(title, desc[:500])
+                        cache[link] = {"title": title, "section": sec, "date": pub_date}
+                print("Priamy XML RSS úspešný, položiek:", len(items))
+    except Exception as e:
+        print("Priamy RSS fallback na rss2json:", e)
+
+# 3. Pokus: Záložný rss2json proxy
+if not api_ok and not rss_ok:
     try:
         req = urllib.request.Request(
             RSS_PROXY + urllib.parse.quote(f"{SUBSTACK_URL}/feed"),
@@ -85,28 +138,16 @@ if not api_ok:
                     title = (item.get("title") or "").strip()
                     link = (item.get("link") or "").strip().split("?")[0]
                     pub_date = (item.get("pubDate") or "").strip()
+                    desc = (item.get("description") or "").strip()
                     if not title or not link or link == ROOT_POST_URL:
                         continue
                     if link not in cache or cache[link].get("title") == "Commognition":
-                        t_low = title.lower()
-                        sec = cache.get(link, {}).get("section", "Naučiteľnosť")
+                        sec = cache.get(link, {}).get("section")
                         if sec not in ALLOWED_SECTIONS:
-                            sec = "Naučiteľnosť"
-                            if "slovník" in t_low or "ujasňovanie" in t_low or "pojm" in t_low:
-                                sec = "Slovník"
-                            elif "kalibr" in t_low or "limita" in t_low or "chyba" in t_low:
-                                sec = "Kalibrácia"
-                            elif "test" in t_low or "hra" in t_low or "pomôcka" in t_low:
-                                sec = "Testovanie"
-                            elif "štruktúr" in t_low or "mapa" in t_low:
-                                sec = "Štruktúrovanie"
-                            elif "zovšeobecn" in t_low:
-                                sec = "Zovšeobecňovanie"
-                            elif "prepáj" in t_low or "poézia" in t_low:
-                                sec = "Prepájanie"
+                            sec = guess_section(title, desc[:500])
                         cache[link] = {"title": title, "section": sec, "date": pub_date}
     except Exception as e:
-        print("RSS info:", e)
+        print("RSS proxy info:", e)
 
 with open(CACHE_FILE, "w", encoding="utf-8") as f:
     json.dump(cache, f, ensure_ascii=False, indent=2)
