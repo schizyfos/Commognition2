@@ -20,14 +20,13 @@ ALLOWED_SECTIONS = [
     "Štruktúrovanie"
 ]
 
-CHUNK_SIZE = 12
+CHUNK_SIZE = 10
 
 cache = {}
 if os.path.exists(CACHE_FILE):
     with open(CACHE_FILE, "r", encoding="utf-8") as f:
         cache = json.load(f)
 
-# 1. Presné názvy a dátumy z posts.csv
 date_map = {}
 if os.path.exists(CSV_FILE):
     with open(CSV_FILE, "r", encoding="utf-8") as f:
@@ -46,7 +45,6 @@ if os.path.exists(CSV_FILE):
                 if post_date:
                     cache[url]["date"] = post_date
 
-# 2. Automatické načítanie nových článkov vrátane presnej sekcie cez Substack API
 api_ok = False
 try:
     req = urllib.request.Request(
@@ -74,7 +72,6 @@ try:
 except Exception as e:
     print("Substack API fallback na RSS:", e)
 
-# 3. Záložný RSS feed
 if not api_ok:
     try:
         req = urllib.request.Request(
@@ -134,17 +131,15 @@ for sec_name in ALLOWED_SECTIONS:
     if not items:
         continue
     lines.append(f"## {sec_name} ({len(items)})")
-    # Prvých 12 článkov sa ukáže okamžite pri rozkliknutí sekcie
     for title, url in items[:CHUNK_SIZE]:
         lines.append(f"- [{title}]({url})")
-    # Ďalšie skupiny zostanú zbalené ako stručné nadpisy bez duplicitných čísel
     for i in range(CHUNK_SIZE, len(items), CHUNK_SIZE):
         chunk = items[i:i + CHUNK_SIZE]
         start_num = i + 1
         end_num = i + len(chunk)
-        lines.append(f"### Články {start_num}–{end_num}")
+        lines.append(f"- {start_num}–{end_num} <!-- markmap: fold -->")
         for title, url in chunk:
-            lines.append(f"- [{title}]({url})")
+            lines.append(f"  - [{title}]({url})")
     lines.append("")
 
 with open("README.md", "w", encoding="utf-8") as f:
