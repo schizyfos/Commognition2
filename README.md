@@ -1,7 +1,6 @@
 # [Commognition](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-0)
 
 ## Prepájanie (52)
-### Najnovšie (1–12)
 - [Fyzikálna poézia 11 - mikroskopické čierne diery](https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-mikroskopicke-cierne)
 - [Tvorivosť a optimalizácia 2](https://ivanbaltay271484.substack.com/p/tvorivost-a-optimalizacia-2)
 - [Toy pomôcka pre cestu von z bludiska 2](https://ivanbaltay271484.substack.com/p/toy-pomocka-pre-cestu-von-z-bludiska)
@@ -14,7 +13,7 @@
 - [Fyzikálna poézia 6](https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-6)
 - [Fyzikálna poézia 5](https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-5)
 - [Dan, Ódor, Carney, Stubb, Bengio (zlá predikcia)](https://ivanbaltay271484.substack.com/p/dan-odor-carney-stubb-bengio-predikcia)
-### Články 13–24 (13–24)
+### Články 13–24
 - [Extended Frege objavovanie a Brouwerova intuícia](https://ivanbaltay271484.substack.com/p/extended-frege-objavovanie-a-brouwerova)
 - [NonKonformita vody](https://ivanbaltay271484.substack.com/p/nonkonformita-vody)
 - [Blowup a protipríklad](https://ivanbaltay271484.substack.com/p/blowup-a-protipriklad)
@@ -27,7 +26,7 @@
 - [Fyzikálna poézia](https://ivanbaltay271484.substack.com/p/fyzikalna-poezia)
 - [Tepelná smrť vesmíru je ako smrť osieho hniezda](https://ivanbaltay271484.substack.com/p/tepelna-smrt-vesmiru-je-ako-smrt)
 - [Talmud](https://ivanbaltay271484.substack.com/p/talmud)
-### Články 25–36 (25–36)
+### Články 25–36
 - [Goedel](https://ivanbaltay271484.substack.com/p/goedel)
 - [Realita 2](https://ivanbaltay271484.substack.com/p/realita-2)
 - [Realita 1](https://ivanbaltay271484.substack.com/p/realita)
@@ -40,7 +39,7 @@
 - [Oprava Smullyanovskej klasifikácie Shklarovskou](https://ivanbaltay271484.substack.com/p/oprava-smullyanovskej-klasifikacie)
 - [Etika ako analóg holografického princípu](https://ivanbaltay271484.substack.com/p/etika-ako-analog-holografickeho-principu)
 - [Rámec humanities](https://ivanbaltay271484.substack.com/p/ramec-humanities)
-### Články 37–48 (37–48)
+### Články 37–48
 - [Náraz na zložitosť aj v zložitosti](https://ivanbaltay271484.substack.com/p/naraz-na-zlozitost-aj-v-zlozitosti)
 - [Formalizácia etiky ako grupy](https://ivanbaltay271484.substack.com/p/formalizacia-etiky-ako-grupy)
 - [Pasce a Anti-Pasce](https://ivanbaltay271484.substack.com/p/dierovace-a-antidierovace)
@@ -53,14 +52,13 @@
 - [Približovanie STEM do HUM 1](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-9)
 - [Zoomovanie](https://ivanbaltay271484.substack.com/p/spnanie-renyiho-sna-7)
 - [Fixný bod 2](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-5)
-### Články 49–52 (49–52)
+### Články 49–52
 - [Fixný bod](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-4)
 - [Prevodový/prekladový slovník 2](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-3)
 - [Rekurzívne učenie](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-2)
 - [Prevodový/prekladový slovník](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-1)
 
 ## Slovník (38)
-### Najnovšie (1–12)
 - [Mapa](https://ivanbaltay271484.substack.com/p/mapa)
 - [Počúvanie](https://ivanbaltay271484.substack.com/p/pocuvanie)
 - [Fyzikálna poézia 10 - dôležitosť efektívnej vyčísliteľnosti](https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-10-dolezitost-efektivnej)
@@ -73,7 +71,7 @@
 - [Ujasňovanie pojmov 5](https://ivanbaltay271484.substack.com/p/ujasnovanie-pojmov-5)
 - [Ujasňovanie pojmov 4](https://ivanbaltay271484.substack.com/p/ujasnovanie-pojmov-4)
 - [Ujasňovanie pojmov 3](https://ivanbaltay271484.substack.com/p/ujasnovanie-pojmov-3)
-### Články 13–24 (13–24)
+### Články 13–24
 - [Ujasňovanie pojmov 2](https://ivanbaltay271484.substack.com/p/ujasnovanie-pojmov-2)
 - [Ujasňovanie pojmov](https://ivanbaltay271484.substack.com/p/ujasnovanie-pojmov)
 - [Učiť sa výpočtu matematiky každodennosti](https://ivanbaltay271484.substack.com/p/ucit-sa-vypoctu-matematiky-kazdodennosti)
@@ -86,7 +84,7 @@
 - [Hyper-kinetická bezpríbehovosť](https://ivanbaltay271484.substack.com/p/hyper-kineticka-bezpribehovost)
 - [Paralelizmus kolektívnej inteligencie](https://ivanbaltay271484.substack.com/p/parelizmus-kolektivnej-inteligencie)
 - [Achilles a korytnačka](https://ivanbaltay271484.substack.com/p/achilles-a-korytnacka)
-### Články 25–36 (25–36)
+### Články 25–36
 - [Matematický tvar určuje každodennosť](https://ivanbaltay271484.substack.com/p/matematicky-tvar-urcuje-kazdodennost)
 - [Matematický tvar určuje fyziku](https://ivanbaltay271484.substack.com/p/matematicky-tvar-urcuje-fyziku)
 - [Očesateľnosť](https://ivanbaltay271484.substack.com/p/ocesatelnost)
@@ -99,12 +97,11 @@
 - [Káva](https://ivanbaltay271484.substack.com/p/kava)
 - [Dualita](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-29)
 - [Hegelova štvrťkruhová špirála](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-22)
-### Články 37–38 (37–38)
+### Články 37–38
 - [Gradient](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-13)
 - [Myslenie a Objektivita](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-12)
 
 ## Kalibrácia (26)
-### Najnovšie (1–12)
 - [Výsledok nie je porozumenie](https://ivanbaltay271484.substack.com/p/vysledok-nie-je-porozumenie)
 - [Realistický pohľad na hodnotový realizmus](https://ivanbaltay271484.substack.com/p/realisticky-pohlad-na-hodnotovy-realizmus)
 - [Okraj](https://ivanbaltay271484.substack.com/p/okraj)
@@ -117,7 +114,7 @@
 - [Zabudnime na zrak](https://ivanbaltay271484.substack.com/p/zabudnime-na-zrak)
 - [Chýbajúce od-do](https://ivanbaltay271484.substack.com/p/chybajuce-od-do)
 - [Systematická chyba normálnosti](https://ivanbaltay271484.substack.com/p/systematicka-chyba-normalnosti)
-### Články 13–24 (13–24)
+### Články 13–24
 - [Ihla a kopa sena 2 (Stratovosť komprimácie)](https://ivanbaltay271484.substack.com/p/stratovost-komprimacie)
 - [Ihla a kopa sena](https://ivanbaltay271484.substack.com/p/ihla-a-kopa-sena)
 - [Sebadehumanizácia](https://ivanbaltay271484.substack.com/p/sebadehumanizacia)
@@ -130,12 +127,11 @@
 - [Odvážna demokracia](https://ivanbaltay271484.substack.com/p/odvazna-demokracia)
 - [Cutoff 2](https://ivanbaltay271484.substack.com/p/cutoff-2)
 - [3xNie potvrdené 1xÁno](https://ivanbaltay271484.substack.com/p/nie)
-### Články 25–26 (25–26)
+### Články 25–26
 - [Manifest NovéhoKruhu AF: Virtuálny Reichenbach](https://ivanbaltay271484.substack.com/p/manifest-novehokruhu-af-virtualny)
 - [Kalibrácia/Autonómia](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-25)
 
 ## Naučiteľnosť (24)
-### Najnovšie (1–12)
 - [Hádanka 2](https://ivanbaltay271484.substack.com/p/hadanka-2)
 - [Najdlhší problém](https://ivanbaltay271484.substack.com/p/najdlhsi-problem)
 - [Fyzikálna poézia 9 - Fyzikálny EFS manifest](https://ivanbaltay271484.substack.com/p/fyzikalna-poezia-9)
@@ -148,7 +144,7 @@
 - [Preškrtnuté / Crossed out](https://ivanbaltay271484.substack.com/p/preskrtnute)
 - [Príklad tvorby ciťáku](https://ivanbaltay271484.substack.com/p/cucoriedka)
 - [Nechýba AI mandát](https://ivanbaltay271484.substack.com/p/nechyba-ai-mandat)
-### Články 13–24 (13–24)
+### Články 13–24
 - [Tvorivosť](https://ivanbaltay271484.substack.com/p/tvorivost)
 - [Tvorba](https://ivanbaltay271484.substack.com/p/tvorba)
 - [Iba z prirodzeného jazyka sa dokážu deti naučiť jazyk a to je ich štrukturálna prekážka](https://ivanbaltay271484.substack.com/p/iba-z-prirodzeneho-jazyka-sa-dokazu)
@@ -163,7 +159,6 @@
 - [Stimulácia/Motivácia](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-14)
 
 ## Zovšeobecňovanie (24)
-### Najnovšie (1–12)
 - [Pochopiť znamená prekonať](https://ivanbaltay271484.substack.com/p/pochopit-znamena-prekonat)
 - [Stratégia](https://ivanbaltay271484.substack.com/p/strategia)
 - [Dobrá približnosť každodennosti](https://ivanbaltay271484.substack.com/p/citanie-feynmana)
@@ -176,7 +171,7 @@
 - [Prečo? 1](https://ivanbaltay271484.substack.com/p/preco)
 - [Odkiaľ sú bity a symetrie?](https://ivanbaltay271484.substack.com/p/odkial-su-bity-a-symetrie)
 - [Penrose / Wheeler](https://ivanbaltay271484.substack.com/p/penrose-vs-wheeler)
-### Články 13–24 (13–24)
+### Články 13–24
 - [IDM je slúchadlová hudba](https://ivanbaltay271484.substack.com/p/sennheiser-hdb-630)
 - [Najzložitejšia najjednoduchšia hra](https://ivanbaltay271484.substack.com/p/najzlozitejsia-najjednoduchsia-hra)
 - [Slobodná identita človeka](https://ivanbaltay271484.substack.com/p/slobodna-identita-cloveka)
@@ -191,7 +186,6 @@
 - [Limitácie 1 LLM session vo väčšom kontextovom okne](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-28)
 
 ## Testovanie (17)
-### Najnovšie (1–12)
 - [Ako Ľudovít Ódor prekonal Richarda Sulíka (a Ivana Mikloša)](https://ivanbaltay271484.substack.com/p/ako-ludovit-odor-porazil-richarda)
 - [Hádanka](https://ivanbaltay271484.substack.com/p/hadanka)
 - [Neevolvovateľnosť kontextového okna LLMs](https://ivanbaltay271484.substack.com/p/neevolvovatelnost-llms)
@@ -204,7 +198,7 @@
 - [Prepojenie matematiky a každodennosti](https://ivanbaltay271484.substack.com/p/prepojenie-matematiky-a-kazdodennosti)
 - [Pokračovanie je najväčšie víťazstvo](https://ivanbaltay271484.substack.com/p/pokracovanie-je-najvacsie-vitazstvo)
 - [Sci-fi](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-32)
-### Články 13–17 (13–17)
+### Články 13–17
 - [Claude/Gemini 2](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-27)
 - [Claude/Gemini](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-26)
 - [Probably Approximately Correct/Messiaen](https://ivanbaltay271484.substack.com/p/splnanie-renyiho-sna-24)
