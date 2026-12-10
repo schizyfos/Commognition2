@@ -1,6 +1,7 @@
 import csv
 import json
 import os
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -10,6 +11,7 @@ ROOT_POST_URL = f"{SUBSTACK_URL}/p/splnanie-renyiho-sna-0"
 CACHE_FILE = "tree_cache.json"
 CSV_FILE = "posts.csv"
 RSS_PROXY = "https://" + "api.rss2json" + ".com/v1/api.json?rss_url="
+ALLORIGINS_RAW = "https://" + "api.allorigins.win/raw?url="
 
 ALLOWED_SECTIONS = [
     "Prepájanie",
@@ -66,17 +68,20 @@ if os.path.exists(CSV_FILE):
                 if post_date:
                     cache[url]["date"] = post_date
 
-# 1. Pokus: Substack JSON API
-api_ok = False
+ts = int(time.time())
+fetched = False
+
+# 1. Pokus: Substack JSON API cez AllOrigins proxy (vracia presný section_name bez 403)
 try:
+    target_api = urllib.parse.quote(f"{SUBSTACK_URL}/api/v1/posts?limit=25&_={ts}", safe="")
     req = urllib.request.Request(
-        f"{SUBSTACK_URL}/api/v1/posts?limit=50",
-        headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"}
+        f"{ALLORIGINS_RAW}{target_api}",
+        headers={"User-Agent": "Mozilla/5.0"}
     )
-    with urllib.request.urlopen(req, timeout=15) as resp:
+    with urllib.request.urlopen(req, timeout=20) as resp:
         posts = json.loads(resp.read().decode("utf-8"))
         if isinstance(posts, list) and len(posts) > 0:
-            api_ok = True
+            fetched = True
             for p in posts:
                 slug = (p.get("slug") or "").strip()
                 title = (p.get("title") or "").strip()
@@ -89,25 +94,26 @@ try:
                 sec = (p.get("section_name") or "").strip()
                 if sec not in ALLOWED_SECTIONS and url in cache:
                     sec = cache[url].get("section", "OTHER")
-                if sec in ALLOWED_SECTIONS:
-                    cache[url] = {"title": title, "section": sec, "date": pub_date}
+                if sec not in ALLOWED_SECTIONS:
+                    sec = guess_section(title, p.get("subtitle") or "")
+                cache[url] = {"title": title, "section": sec, "date": pub_date}
+            print("AllOrigins API OK, stiahnutých príspevkov:", len(posts))
 except Exception as e:
-    print("Substack API fallback na priamy RSS:", e)
+    print("AllOrigins API fallback:", e)
 
-# 2. Pokus: Priamy XML RSS feed bez cache proxy
-rss_ok = False
-if not api_ok:
+# 2. Pokus: Čerstvý XML RSS feed cez AllOrigins proxy (bez cache rss2json)
+if not fetched:
     try:
+        target_feed = urllib.parse.quote(f"{SUBSTACK_URL}/feed?t={ts}", safe="")
         req = urllib.request.Request(
-            f"{SUBSTACK_URL}/feed",
-            headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+            f"{ALLORIGINS_RAW}{target_feed}",
+            headers={"User-Agent": "Mozilla/5.0"}
         )
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            xml_data = resp.read()
-            root = ET.fromstring(xml_data)
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            root = ET.fromstring(resp.read())
             items = root.findall(".//item")
             if items:
-                rss_ok = True
+                fetched = True
                 for item in items:
                     title = (item.findtext("title") or "").strip()
                     link = (item.findtext("link") or "").strip().split("?")[0]
@@ -120,12 +126,12 @@ if not api_ok:
                         if sec not in ALLOWED_SECTIONS:
                             sec = guess_section(title, desc[:500])
                         cache[link] = {"title": title, "section": sec, "date": pub_date}
-                print("Priamy XML RSS úspešný, položiek:", len(items))
+                print("AllOrigins XML RSS OK, položiek:", len(items))
     except Exception as e:
-        print("Priamy RSS fallback na rss2json:", e)
+        print("AllOrigins XML RSS fallback:", e)
 
 # 3. Pokus: Záložný rss2json proxy
-if not api_ok and not rss_ok:
+if not fetched:
     try:
         req = urllib.request.Request(
             RSS_PROXY + urllib.parse.quote(f"{SUBSTACK_URL}/feed"),
