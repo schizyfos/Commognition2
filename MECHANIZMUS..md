@@ -1,29 +1,8 @@
 Mechanizmus spolupráce: quine.yml, build_tree.py, tree_cache.json, posts.csv, README.md a index.html
 
 Systém funguje ako autonómny, seba-aktualizujúci (Quine) CI/CD pipeline nad GitHub Actions a GitHub Pages:
-'''+--------------------+   +-----------+   +-----------------+
-| Substack API / RSS | + | posts.csv | + | tree_cache.json |
-+--------------------+   +-----------+   +-----------------+
-                                |
-                                v  (spusta quine.yml kazdu hodinu)
-                        +---------------+
-                        | build_tree.py |
-                        +---------------+
-                                |
-                                v  (generuje hierarchiu a chunking)
-                        +---------------+
-                        |   README.md   |
-                        +---------------+
-                                |
-                                v  (kompiluje markmap-cli --offline)
-                        +---------------+
-                        |  index.html   | <-- (injektuje akordeon & auto-fit)
-                        +---------------+
-                                |
-                                v  (git commit & push do main)
-                        +---------------+
-                        | GitHub Pages  |
-                        +---------------+'''
+Zobraziť kód
+Stiahnuť diagram SVG
 
 1. Orchestrátor: .github/workflows/quine.yml
 
@@ -51,13 +30,16 @@ Systém funguje ako autonómny, seba-aktualizujúci (Quine) CI/CD pipeline nad G
 3. Dátové úložiská: tree_cache.json a posts.csv
 
 • posts.csv: Historický export zo Substacku. Slúži ako zdroj presných titulkov a ISO dátumov (post_date) starších príspevkov.
-• tree_cache.json: Perzistentná JSON databáza uchovávajúca mapovanie sekcií naprieč behmi workflowu:{
-"https://ivanbaltay271484.substack.com/p/priklad-clanku": {
-"title": "Názov príspevku",
-"section": "Prepájanie",
-"date": "2026-12-01T10:00:00.000Z"
+• tree_cache.json: Perzistentná JSON databáza uchovávajúca mapovanie sekcií naprieč behmi workflowu:
+json
+{
+  "https://ivanbaltay271484.substack.com/p/priklad-clanku": {
+    "title": "Názov príspevku",
+    "section": "Prepájanie",
+    "date": "2026-12-01T10:00:00.000Z"
+  }
 }
-}
+Kód používajte opatrne.
 
 4. Medzivrstva: README.md
 
