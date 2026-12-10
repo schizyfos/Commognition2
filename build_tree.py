@@ -11,7 +11,7 @@ ROOT_POST_URL = f"{SUBSTACK_URL}/p/splnanie-renyiho-sna-0"
 CACHE_FILE = "tree_cache.json"
 CSV_FILE = "posts.csv"
 RSS_PROXY = "https://" + "api.rss2json" + ".com/v1/api.json?rss_url="
-ALLORIGINS_RAW = "https://" + "api.allorigins.win/raw?url="
+CODETABS_PROXY = "https://" + "https://codetabs.com"
 
 ALLOWED_SECTIONS = [
     "Prepájanie",
@@ -71,11 +71,11 @@ if os.path.exists(CSV_FILE):
 ts = int(time.time())
 fetched = False
 
-# 1. Pokus: Substack JSON API cez AllOrigins proxy (vracia presný section_name bez 403)
+# 1. Pokus: CodeTabs proxy na Substack JSON API (vracia presný section_name bez cache)
 try:
     target_api = urllib.parse.quote(f"{SUBSTACK_URL}/api/v1/posts?limit=25&_={ts}", safe="")
     req = urllib.request.Request(
-        f"{ALLORIGINS_RAW}{target_api}",
+        f"{CODETABS_PROXY}{target_api}",
         headers={"User-Agent": "Mozilla/5.0"}
     )
     with urllib.request.urlopen(req, timeout=20) as resp:
@@ -97,49 +97,22 @@ try:
                 if sec not in ALLOWED_SECTIONS:
                     sec = guess_section(title, p.get("subtitle") or "")
                 cache[url] = {"title": title, "section": sec, "date": pub_date}
-            print("AllOrigins API OK, stiahnutých príspevkov:", len(posts))
+            print("CodeTabs API OK, príspevkov:", len(posts))
 except Exception as e:
-    print("AllOrigins API fallback:", e)
+    print("CodeTabs API fallback:", e)
 
-# 2. Pokus: Čerstvý XML RSS feed cez AllOrigins proxy (bez cache rss2json)
+# 2. Pokus: rss2json s cache-busting parametrom priamo v URL feedu
 if not fetched:
     try:
-        target_feed = urllib.parse.quote(f"{SUBSTACK_URL}/feed?t={ts}", safe="")
+        fresh_feed_url = urllib.parse.quote(f"{SUBSTACK_URL}/feed?nocache={ts}", safe="")
         req = urllib.request.Request(
-            f"{ALLORIGINS_RAW}{target_feed}",
+            f"{RSS_PROXY}{fresh_feed_url}",
             headers={"User-Agent": "Mozilla/5.0"}
         )
         with urllib.request.urlopen(req, timeout=20) as resp:
-            root = ET.fromstring(resp.read())
-            items = root.findall(".//item")
-            if items:
-                fetched = True
-                for item in items:
-                    title = (item.findtext("title") or "").strip()
-                    link = (item.findtext("link") or "").strip().split("?")[0]
-                    pub_date = (item.findtext("pubDate") or "").strip()
-                    desc = (item.findtext("description") or "").strip()
-                    if not title or not link or link == ROOT_POST_URL:
-                        continue
-                    if link not in cache or cache[link].get("title") == "Commognition":
-                        sec = cache.get(link, {}).get("section")
-                        if sec not in ALLOWED_SECTIONS:
-                            sec = guess_section(title, desc[:500])
-                        cache[link] = {"title": title, "section": sec, "date": pub_date}
-                print("AllOrigins XML RSS OK, položiek:", len(items))
-    except Exception as e:
-        print("AllOrigins XML RSS fallback:", e)
-
-# 3. Pokus: Záložný rss2json proxy
-if not fetched:
-    try:
-        req = urllib.request.Request(
-            RSS_PROXY + urllib.parse.quote(f"{SUBSTACK_URL}/feed"),
-            headers={"User-Agent": "Mozilla/5.0"}
-        )
-        with urllib.request.urlopen(req, timeout=15) as resp:
             data = json.loads(resp.read().decode("utf-8"))
             if data.get("status") == "ok":
+                fetched = True
                 for item in data.get("items", []):
                     title = (item.get("title") or "").strip()
                     link = (item.get("link") or "").strip().split("?")[0]
@@ -152,8 +125,9 @@ if not fetched:
                         if sec not in ALLOWED_SECTIONS:
                             sec = guess_section(title, desc[:500])
                         cache[link] = {"title": title, "section": sec, "date": pub_date}
+                print("rss2json fresh OK, položiek:", len(data.get("items", [])))
     except Exception as e:
-        print("RSS proxy info:", e)
+        print("rss2json fresh fallback:", e)
 
 with open(CACHE_FILE, "w", encoding="utf-8") as f:
     json.dump(cache, f, ensure_ascii=False, indent=2)
