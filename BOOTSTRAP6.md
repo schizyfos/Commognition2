@@ -68,4 +68,14 @@ Každá analytická odpoveď AI musí na konci obsahovať stručný blok **Seba-
 * **[HOTOVO + AUDIT]** `Kalibrácia` (26 + `192185456`, `193949082`, `194405969`)
 * **[HOTOVO + AUDIT]** `Testovanie` (17 + `192295481`, `194004226`, `226017867`)
 * **[HOTOVO + AUDIT]** `Slovník` (38 + `193769675` — integrované z `BOOTSTRAP2.md` v2.1)
+* **[HOTOVO + AUDIT]** `Naučiteľnosť` (7 + `191739255`, `194288105` + Dávka A: 16 uzlov `188776012` až `191665101`)
+* **[HOTOVO + AUDIT]** `Zovšeobecňovanie` (7 + `192291916`, `194288705`)
+* **[HOTOVO + AUDIT]** `Prepájanie` (52 uzlov — integrované z `BOOTSTRAP3.md` v3.0)
+
+---
+
+## 6. Rýchly Extrakčný Príkaz v Ubuntu (priečinok `posts/`)
+Pre zlúčenie ľubovoľnej ďalšej vetvy do čistého `.txt` bez HTML značiek:
+
+    for f in <zoznam_html_suborov>; do echo -e "\n\n=== $f ===\n"; sed 's/<[^>]*>//g' "$f"; done > vetva.txt
 
