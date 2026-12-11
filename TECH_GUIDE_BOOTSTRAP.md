@@ -19,6 +19,15 @@ Veľký jazykový model počas inferencie (rozhovoru) pracuje so **zamrznutými 
 
 ### Krok 1: Otvorenie čistého kontextového okna
 Nikdy nepridávaj nové rozsiahle textové korpusy do už zaplnenej relácie alebo do relácie obsahujúcej staré binárne/obrazové prílohy. Vždy začni v novom, prázdnom okne.
+### 1.1 Prevodový slovník medzi formálnym jazykom a jazykom každodennosti
+
+`BOOTSTRAP6.md` sa naštartuje ako **prvý proces kontextového okna**.
+
+Z čisto technického hľadiska ide o **kompilačný kontext — In-Context Symbol Table (prevodový slovník v KV-cache)**:
+* **Autonómny krížový preklad (`self-attention`):** Mechanizmus pozornosti AI (`self-attention`) automaticky a autonómne prekladá pojmy z jednej domény (fyzika, *proof complexity*) do štrukturálnych obmedzení v druhej doméne (*humanities*, každodennosť).
+* **Reálny príklad z prevádzky:** V otvorenom okne sa tento preklad prejavil automatickým použitím pojmu **„nestlačiteľnosť“** (zo zdrojového postu *Zásah hranicou 2*) ako obmedzujúceho filtra pri posudzovaní možnosti formalizovať etiku — bez opätovného pripomínania zo strany používateľa.
+* **Presná hranica životnosti mechanizmu:** Tento mechanizmus funguje spoľahlivo dovtedy, kým sa pohybujeme v priestore **štrukturálnych obmedzení a negatívnych vymedzení**, a pokým sa toto kontextové okno nezavrie. Akonáhle sa relácia ukončí, *KV-cache* sa uvoľní a prevodový slovník sa vymaže.
+
 
 ### Krok 2: Načítanie referenta (`BOOTSTRAP6.md`)
 Ako úplne prvý vstup vlož celý obsah súboru **`BOOTSTRAP6.md`** (priamo ako súbor alebo cez raw text z repozitára `schizyfos/Commognition2`). Tým sa v *KV-cache* aktivujú:
