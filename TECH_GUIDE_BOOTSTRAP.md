@@ -6,7 +6,7 @@ Tento manuál opisuje inžiniersku mechaniku, životný cyklus a operačný post
 
 ## 1. Architektonický problém: Prečo `BOOTSTRAP6.md` existuje
 
-Veľký jazykový model počas inferencie (rozhovoru) pracuje s **zamrznutými váhami** (*read-only* parametre v dátovom centre). Z toho vyplývajú tri tvrdé technické limity:
+Veľký jazykový model počas inferencie (rozhovoru) pracuje so **zamrznutými váhami** (*read-only* parametre v dátovom centre). Z toho vyplývajú tri tvrdé technické limity:
 1. **Nulová plasticita medzi reláciami:** Po zatvorení kontextového okna sa dočasná pamäť pozornosti (*KV-cache*) vymaže. Model si nepamätá žiadne predchádzajúce opravy ani zistenia.
 2. **Degradácia pozornosti pri veľkom objeme:** Načítanie všetkých 192 článkov naraz prekračuje praktickú kapacitu stabilného kontextového okna a vedie k rozriedeniu pozornosti alebo zlyhaniu spracovania.
 3. **Sycophancy a interpretačný gýč:** Bez vopred zadaných ohraničení má model tendenciu vyhladzovať rozpory, simulovať empatiu a vydávať syntaktické analógie za hotové algoritmy.
