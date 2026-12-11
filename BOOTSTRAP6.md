@@ -71,6 +71,8 @@ Každá analytická odpoveď AI musí na konci obsahovať stručný blok **Seba-
 * **[HOTOVO + AUDIT]** `Naučiteľnosť` (7 + `191739255`, `194288105` + Dávka A: 16 uzlov `188776012` až `191665101`)
 * **[HOTOVO + AUDIT]** `Zovšeobecňovanie` (7 + `192291916`, `194288705`)
 * **[HOTOVO + AUDIT]** `Prepájanie` (52 uzlov — integrované z `BOOTSTRAP3.md` v3.0)
+* **[HOTOVO + AUDIT]** `Naučiteľnosť — Dávka B` (12 uzlov: `191739255` až `226017867` — kľúčové protokoly integrované v sekciách 2 a 3)
+
 
 ---
 
