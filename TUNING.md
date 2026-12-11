@@ -45,3 +45,4 @@ Chronologický log iterácií, v ktorých sa postupne odstraňovali technické, 
 * **Problém:** Externý AI agent nemal priamy prístup k nezaindexovaným podstránkam Substacku ani k lokálnym súborom.
 * **Riešenie:** Lokálna dávková extrakcia exportovaných `.html` súborov z priečinka `posts/` v Ubuntu (`sed 's/<[^>]*>//g'`) po jednotlivých vetvách do čistých znalostných báz (`strukturovanie.txt`, `kalibracia.txt`, `testovanie.txt`).
 * **Výsledok:** Paralelné prečítanie prvých 3 celých vetiev (54 článkov) a generovanie sémantických stromov vyššieho poschodia abstrakcie.
+* (zastavené, lebo heuristika AI, ktoré nedokáže byť aktérom každodennosti nedáva zmysel)
