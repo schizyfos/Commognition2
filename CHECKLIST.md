@@ -8,7 +8,7 @@ Tento dokument definuje **prenositeľný herný protokol (pravidlá hry)** medzi
 - [ ] **Otvoriť nové, prázdne kontextové okno** (čistá *KV-cache* bez predchádzajúcej histórie a starých príloh).
 - [ ] **Zákaz posielať GitHub URL odkazy:** Nikdy nevkladaj do chatu linky (`https://github.com...`), pretože model k nim nemá spoľahlivý prístup.
 - [ ] **Stiahnuť a nahrať oba súbory priamo do chatu:**
-  1. Na GitHube otvor **`BOOTSTRAP6.md`** a **`EMERGENT_LOG.md`** a stiahni ich cez ikonu **Download raw file**.
+  1. Na GitHube otvor **`BOOTSTRAP6.md`** a **`EMERGENT_LOG3.md`** a stiahni ich cez ikonu **Download raw file**.
   2. V novom okne chatu klikni na **`+` (Nahrať súbor)** a nahraj oba stiahnuté súbory naraz.
 
 ---
