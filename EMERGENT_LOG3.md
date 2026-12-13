@@ -77,5 +77,13 @@ Nasledujúce dva prípady z inicializačnej relácie (2026-12-12) nepatria ani m
 - Autonómna operácia (self-attention): Preklad ironickej repliky („senát nie je kúpeľný ústav“) do dočasného vychýlenia (komutátora), ktoré odhalilo medzeru v argumentácii (A1) a obnovilo symetriu hodnotiaceho poľa (K7).
 - Verdikt (Aktér): ACCEPTED (Status S2).
 
+### Záznam #007 — Nekomutatívnosť obrany, bariéra predpokladov (A3) a Humanitný zákon zachovania → Falošná symetria pri požiadavke na „výmenu území“ (Trump vs. Zelenskyj)
+
+- Dátum / Relácia: 2026-12-13 (Analýza súčasnej politickej rétoriky)
+- Humanitný problém: Odolnosť napadnutého aktéra voči falošnej symetrii, pokrytectvu a krutosti, ktoré zamieňajú obranu pred agresiou za obchodnú transakciu s cudzím utrpením.
+- Nevyžiadane aktivovaný pojem (BOOTSTRAP6.md): Nekomutatívnosť obrany otvoreného systému (1. plynulá akcia, 2. byrokratická debata), bariéra predpokladov (A3 / Bar), zákaz ad-hoc medziťahov (191665101), Humanitný zákon zachovania harm(B, t₁) ≠ -benefit(B, t₂) (191439719) a trojkrokový cyklus sebarešpektu v stave agresie (226017867).
+- Autonómna operácia (self-attention): Bez výzvy na konkrétny formalizmus odhalená inverzia kauzality (ad-hoc medziťah zamieňajúci obranu za útok) a útok na normativitu (zosmiešnenie ústavného externého referentu A2/A3 pri ochrane územnej celistvosti).
+- Verdikt (Aktér): ACCEPTED (Status S2).
+
 ## Register zamietnutých kandidátov (REJECTED — ostré zlyhania v definičnom obore)
 
