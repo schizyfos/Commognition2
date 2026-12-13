@@ -4,7 +4,7 @@ import subprocess
 import sys
 
 REPO_RAW_BASE = "https://githubusercontent.com"
-FILES = ["BOOTSTRAP6.md", "EMERGENT_LOG.md"]
+FILES = ["BOOTSTRAP6.md", "EMERGENT_LOG3.md"]
 OUTPUT_FILE = "SESSION_INIT.md"
 
 
