@@ -1,6 +1,6 @@
 # Commognition — Operačný Checklist Relácie (`CHECKLIST.md`)
 
-Tento kontrolný zoznam definuje presný postup práce v novom kontextovom okne nad konfigurákom **`BOOTSTRAP6.md`** (statické jadro $\Omega$) a evolvujúcim registrom **`EMERGENT_LOG.md`** (kumulatívna pamäť $M_t$).
+Tento dokument definuje **prenositeľný herný protokol (pravidlá hry)** medzi bayesovským ľudským aktérom a bezstavovým algoritmickým kompilátorom — túto hru môže hrať ľubovoľný používateľ-aktér nad konfigurákom **`BOOTSTRAP6.md`** (statické jadro $\Omega$) a evolvujúcim registrom **`EMERGENT_LOG.md`** (kumulatívna pamäť $M_t$).
 
 ---
 
