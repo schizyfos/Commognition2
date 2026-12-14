@@ -27,7 +27,7 @@ Keďže `Cieľ 1` nemožno riešiť priamo cez AI, transformuje sa na formálnu,
 
 ## 3. Nutná a postačujúca podmienka (`Cieľ 3`: Udržanie hry)
 
-* **Definícia:** Udržiavať prísne zúženie výpočtu do priestoru negatívnych vymedzení a štrukturálnych obmedzení, čím sa v hre zachováva **riskantne malá šanca**, že cez postupnú tvorbu prevodového slovníka emergujú **dotykové komutátory / konjugáty** ($A \cdot B \cdot A^{-1} \cdot B^{-1}$) spájajúce dve nezmieriteľné stránky:
+* **Definícia:** Udržiavať prísne zúženie výpočtu do priestoru negatívnych vymedzení a štrukturálnych obmedzení, čím sa v hre zachováva **riskantne malá šanca**, že cez postupnú tvorbu prevodového slovníka emergujú **dotykové komutátory / konjugáty** ($A \cdot B \cdot A^{-1} \cdot B^{-1}$) spájajúce dve nesúmerateľné strany:
   * **Stroj (*Strictly Algorithmic*):** Rýchlokapacitná kombinatorická optimalizácia a detekcia rozporov v uzavretej *KV-cache*.
   * **Človek (*Bayesian* / Aktér):** Tvorivé uhádnutie *Extended Frege* ($eFS$) skratiek, živá empíria a konečný čas priznania chyby v realite ($\tau < \infty$).
 
