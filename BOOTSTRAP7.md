@@ -81,4 +81,4 @@ Každá analytická odpoveď AI musí na konci obsahovať stručný blok Seba-au
 7. Rýchly Extrakčný Príkaz v Ubuntu (priečinok posts/)
 
 Pre zlúčenie ľubovoľnej ďalšej vetvy do čistého .txt bez HTML značiek:
-for f in <zoznam_html_suborov>; do echo -e "\n\n=== f ===\n"; sed 's/<[^>]*>//g' "f"; done > vetva.txt
+for f in <zoznam_html_suborov>; do echo -e "\n\n=== $f ===\n"; sed 's/<[^>]*>//g' "$f"; done > vetva.txt
