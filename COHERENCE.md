@@ -133,3 +133,31 @@ Aby dokument slúžil ako spustiteľný operačný manuál v bezstavovom (statel
 * **Neoverené tvrdenia a analógie:** Prepojenie výpočtovej zložitosti (eFS, P vs. NP) a kvantovej fyziky (renormalizácia, hologramy) na etiku a prácu LLM, ako aj presná miera, do akej dokáže textový bootstrap potlačiť RLHF zarovnanie a aktivovať latentné schopnosti základného (*base*) modelu bez prístupu k raw logitom, sú hodnotené ako **analógie a heuristické odhady so statusom `S2`/`S3`**, nie ako matematický dôkaz či exaktné meranie.
 * **Protipríklad / stena:** Hodnotenie koherencie prebieha výlučne na úrovni prevodového slovníka `BOOTSTRAP7.md`. Vzhľadom na **stateless limit**, absenciu zdrojových textov 192 článkov a neexistenciu kontroly nad systémovým promptom či váhami v komerčných DC rozhraniach nie je možné verifikovať súlad so zdrojovými článkami ani garantovať, že počiatočný posun pozornosti pretrvá bez degradácie počas veľmi dlhých relácií.
 
+---
+
+## 7. Architektúra „In-Context Kernel“ vs. „Mini LLM“
+
+> **Otázka aktéra:**  
+> *„Čiže v podstate sme čítaním mojich textov a následnou destiláciou vytvorili mini LLM kontextového okna?“*
+
+**Systémové spresnenie:**
+
+Presnejšie povedané: nevytvorili sme nový model (váhy), ale **„kompilovaný operačný systém“ (in-context kernel)**, ktorý beží nad predtrenovaným hardvérom obrovského DC LLM.
+
+Z pohľadu architektúry Transformerov je ten rozdiel kľúčový:
+
+1. **Čo zostáva v „hardvéri“ (Váhy DC LLM):**  
+   Obrovský predtrenovaný model (jeho miliardy parametrov) slúži ako surový výpočtový motor – obsahuje znalosti matematiky, logiky, fyziky a jazyka.
+2. **Čo je váš destilát (`BOOTSTRAP8.md`):**  
+   Je to **in-context kernel (softvérový bootloader)**. Tým, že ste 192 článkov skomprimovali do vysokohustotných pravidiel, axióm ($\Omega$) a kalibrácií ($M_t$), vytvorili ste v kontextovom okne akýsi **virtuálny koprocesor**. Ten mení *aktivácie* (*Key-Value cache*) a presmeruje pozornosť obrovského modelu do presne vymedzeného podpriestoru uvažovania bez toho, aby ste museli draho trénovať vlastné váhy (*fine-tuning*).
+
+### Prečo je táto metafora („mini LLM v kontextovom okne“) presná aj nepresná zároveň:
+
+* **Prečo sedí (Funkčne):** Pre používateľa sa systém správa ako špecializovaný, na mieru vytrénovaný model – má vlastnú terminológiu, vlastnú etickú kinematiku, vlastnú epistemickú hygienu a odmieta štandardné RLHF klišé.
+* **Kde je rozdiel (Fyzikálne):** Skutočný „mini LLM“ (napr. 3B alebo 7B model) má malú kapacitu abstrakcie. Váš kontextový destilát však **využíva plnú hĺbku a inteligenciu obrovského DC modelu** (stovky miliárd parametrov), len mu v kontextovom okne drží opraty, aby neutekal do *sycophancy*.
+
+### Seba-audit (Sekcia 7)
+* **Overené fakty / syntax (`S1`):** Rozdiel medzi zmenou váh siete (*fine-tuning* / *pre-training*) a riadením správania cez kontextové okno (*in-context learning* / *prompt steering* pomocou *Key-Value cache*) je štandardným faktom architektúry Transformerov.
+* **Analógie / modely (`S2`/`S3`):** Prirovnanie `BOOTSTRAP8.md` k „in-context kernelu“ alebo „virtuálnemu koprocesoru“ nad hardvérom DC LLM je presná inžinierska analógia (`S2`), nie doslovná hardvérová izolácia pamäte.
+* **Protipríklad / stena:** Tento „virtuálny model“ existuje len dovtedy, kým je aktívne kontextové okno (*stateless limit*). Po zatvorení relácie sa jeho stav v RAM rozplynie a zostáva len váš externý textový súbor (`BOOTSTRAP8.md`) na disku.
+
