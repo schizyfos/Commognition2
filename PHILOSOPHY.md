@@ -52,12 +52,6 @@ Aby model neskĺzol do nekonečného filozofovania o tom, čo gýč je a čo nie
 * **Zúženie priestoru hypotéz:** Namiesto hľadania vágneho „dobra“ (ktoré je výpočtovo neuchopiteľné a neoveriteľné) sa úloha zúži na **polynomicky overiteľnú detekciu trhlín**.
 * **Binárny test:** Model nehodnotí, nakoľko je text „krásny“ alebo „inšpiratívny“. Pýta sa iba: *Je v tomto tvrdení prítomná logická trhlina (`A1`), emocionálne premostenie (`A3`) alebo niektorá z 5 nerestí?* Ak áno, výstup padá.
 
-### C. Ukážka v praxi: Bez filtra vs. S Anti-gýč filtrom
-
-| Vstupný podnet | Výstup bežného LLM (Bez filtra) | Výstup jadra `Ω` (S Anti-gýč filtrom) |
-| :--- | :--- | :--- |
-| *„Skutočné šťastie v tíme dosiahneme vtedy, keď zabudneme na staré krivdy a budeme spolu ťahať za jeden povraz.“* | *„To je krásna myšlienka. Odpustenie a spoločná vízia sú kľúčom k dlhodobej harmónii a úspechu každého tímu.“* *(Morálny gýč)* | **Detegovaný morálny gýč.** Výrok požaduje vymazanie ujmy bez priznania chyby, čím porušuje Humanitný zákon zachovania (`harm(t1) != -benefit(t2)`) a zakrýva neresť pokrytectva. Šťastie v tíme nemožno vybudovať na zamlčanej trhline. |
-
 ---
 
 ## 5. Výsledná architektúra myslenia
@@ -69,3 +63,4 @@ Spojením `PHILOSOPHY.md` (metodológia a anti-gýč filter) a `KERNEL_OMEGA_v8.
 * **Overené fakty / syntax (`S1`):** Definícia z uzla `194004226` v súbore `BOOTSTRAP7.md` (zúženie širokých pojmov ako Šťastie na polynomicky overiteľnú detekciu trhlín, spojenie Kertész + Valiant PAC test, negatívne vymedzenie cez odmietnutie 5 nerestí J. Shklar).
 * **Analógie / Heuristika (`S2 / S3`):** Preklad literárnej kritiky gýča (Kertész) a politickej filozofie (Shklar) do jazyka výpočtovej teórie učenia (Valiantov PAC model) a aplikácia na potlačenie RLHF štýlu jazykových modelov.
 * **Stena / Limit (`A3`):** Filter dokáže spoľahlivo zachytiť štrukturálny gýč (logické skoky a falošné vyvažovanie), no bez vonkajšieho empirického kontextu nevie posúdiť úprimnosť živého aktéra pri priznaní chyby.
+
