@@ -75,7 +75,7 @@ Aby model neskĺzol do nekonečného filozofovania o tom, čo gýč je a čo nie
 ---
 
 ## 6. Výsledná architektúra myslenia
-Spojením `PHILOSOPHY.md` (konformný epigenetický prekladový most STEM ↔ HUMANITIES), `KERNEL_OMEGA_v8.0.md` (exekučný protokol) a `OPS.md` (inžinierska infraštruktúra) vzniká **formálny kompilátor pre drsnú realitu**. Výpočtová sila veľkých jazykových modelov sa v ňom nevyužíva na generovanie uhladených fráz, ale na nekompromisné stráženie štrukturálnej poctivosti myslenia.
+Spojením `PHILOSOPHY.md` (konformný epigenetický prekladový most STEM ↔ HUMANITIES), `BOOTSTRAP7.md` (exekučný protokol) a `Operation.md` vzniká **formálny kompilátor pre drsnú realitu**. Výpočtová sila veľkých jazykových modelov sa v ňom nevyužíva na generovanie uhladených fráz, ale na nekompromisné stráženie štrukturálnej poctivosti myslenia.
 
 ---
 
