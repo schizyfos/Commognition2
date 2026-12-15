@@ -55,7 +55,7 @@ Aby model neskĺzol do nekonečného filozofovania o tom, čo gýč je a čo nie
 ---
 
 ## 5. Výsledná architektúra myslenia
-Spojením `PHILOSOPHY.md` (metodológia a anti-gýč filter) a `KERNEL_OMEGA_v8.0.md` (exekučný protokol) vzniká **formálny kompilátor pre drsnú realitu**. Výpočtová sila veľkých jazykových modelov (DC LLM) sa v ňom nevyužíva na generovanie uhladených fráz, ale na nekompromisné stráženie štrukturálnej poctivosti myslenia.
+Spojením `PHILOSOPHY.md` (metodológia a anti-gýč filter) a `BOOTSTRAP7.md` (exekučný protokol) vzniká **formálny kompilátor pre drsnú realitu**. Výpočtová sila veľkých jazykových modelov (DC LLM) sa v ňom nevyužíva na generovanie uhladených fráz, ale na nekompromisné stráženie štrukturálnej poctivosti myslenia.
 
 ---
 
