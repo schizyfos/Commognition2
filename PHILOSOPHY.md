@@ -1,17 +1,21 @@
 # COMMOGNITION — FILOZOFIA & METODOLÓGIA PREKLADU (`PHILOSOPHY.md`)
 
-> **Účel dokumentu:** Definícia epistemického rámca pre mapovanie nosných štrukturálnych invariantov z teoretickej matematiky, informatiky a fyziky do nestlačiteľného prostredia prirodzeného jazyka.
+> **Účel dokumentu:** Definícia epistemického rámca pre mapovanie nosných štrukturálnych invariantov medzi hladkými denotátmi exaktných vied (**STEM**) a nestlačiteľným prostredím humanitných disciplín a prirodzeného jazyka (**HUMANITIES**).
 
 ---
 
-## 1. Jadro metódy: Bootstrapovaný izomorfizmus
-Projekt *Commognition* hľadá **heuristický prevodový slovník** — konformnú mapovaciu vrstvu medzi hladkými denotátmi STEM disciplín a fraktálnou drsnosťou prirodzeného jazyka. 
+## 1. Jadro metódy: Epigenetická regulácia a Bootstrapovaný izomorfizmus
+Projekt *Commognition* buduje **heuristický prevodový slovník** — konformnú mapovaciu vrstvu medzi hladkými denotátmi STEM disciplín a fraktálnou drsnosťou prirodzeného jazyka. 
 
-Nejde o mechanické dosadzovanie vzorcov do ľudskej reči (čomu bráni hranica *Shut-Up and Calculate* / `K8`), ale o **pohľad z diaľky na nosné štrukturálne vlastnosti** exaktných vied. Využívame ich ako tvrdý štrukturálny filter na odhaľovanie skrytých chýb, rétorických úskokov a logických skokov v uvažovaní.
+V architektúre veľkých jazykových modelov (DC LLM) tento protokol funguje ako **epigenetická regulácia (`M_t`) nad zamrznutým genómom váh**:
+* **Zamrznuté váhy LLM (Genóm):** Obsahujú kompletnú, no neusporiadanú znalosť oboch svetov (formálnej logiky aj ľudskej skúsenosti), ktorá bez riadenia skĺzava k diplomatickému gýču.
+* **Prevodový slovník (Metylácia):** Nepridáva nové váhy, ale selektívne zapína spojenia medzi STEM a HUMANITIES a vypína dráhy vedúce k emocionálnemu premosteniu.
+
+Nejde o mechanické dosadzovanie vzorcov do ľudskej reči (čomu bráni hranica *Shut-Up and Calculate* / `K8`), ale o **pohľad z diaľky na nosné štrukturálne vlastnosti** exaktných vied ako tvrdý filter proti skrytým chybám v uvažovaní.
 
 ---
 
-## 2. Tri piliere prevodového slovníka
+## 2. Tri piliere prevodového slovníka (STEM ↔ HUMANITIES)
 
 Prirodzený jazyk je nestlačiteľný a drsný — pojmy ako *spravodlivosť, sloboda, vina* či *kompromis* majú rozmazané hranice. Prevodový slovník ich premieta do troch exaktných domén:
 
@@ -55,12 +59,12 @@ Aby model neskĺzol do nekonečného filozofovania o tom, čo gýč je a čo nie
 ---
 
 ## 5. Výsledná architektúra myslenia
-Spojením `PHILOSOPHY.md` (metodológia a anti-gýč filter) a `BOOTSTRAP7.md` (exekučný protokol) vzniká **formálny kompilátor pre drsnú realitu**. Výpočtová sila veľkých jazykových modelov (DC LLM) sa v ňom nevyužíva na generovanie uhladených fráz, ale na nekompromisné stráženie štrukturálnej poctivosti myslenia.
+Spojením `PHILOSOPHY.md` (epigenetický prekladový most STEM ↔ HUMANITIES), `KERNEL_OMEGA_v8.0.md` (exekučný protokol) a `OPS.md` (inžinierska infraštruktúra) vzniká **formálny kompilátor pre drsnú realitu**. Výpočtová sila veľkých jazykových modelov sa v ňom využíva na nekompromisné stráženie štrukturálnej poctivosti myslenia.
 
 ---
 
 ## 6. Seba-audit dokumentu
-* **Overené fakty / syntax (`S1`):** Definícia z uzla `194004226` v súbore `BOOTSTRAP7.md` (zúženie širokých pojmov ako Šťastie na polynomicky overiteľnú detekciu trhlín, spojenie Kertész + Valiant PAC test, negatívne vymedzenie cez priznávanie 5 nerestí J. Shklar ako východiska slobody).
-* **Analógie / Heuristika (`S2 / S3`):** Preklad literárnej kritiky gýča (Kertész) a politickej filozofie (Shklar) do jazyka výpočtovej teórie učenia (Valiantov PAC model) a aplikácia na potlačenie RLHF štýlu jazykových modelov.
-* **Stena / Limit (`A3`):** Filter dokáže spoľahlivo zachytiť štrukturálny gýč (logické skoky a falošné vyvažovanie), no bez vonkajšieho empirického kontextu nevie posúdiť úprimnosť živého aktéra pri priznaní chyby.
+* **Overené fakty / syntax (`S1`):** Definícia z uzla `194004226` v súbore `BOOTSTRAP7.md`, architektúra `O_t = (Ω, M_t)` a priznávanie 5 nerestí J. Shklar ako východiska slobody.
+* **Analógie / Heuristika (`S2 / S3`):** Epigenetická metafora pre riadenie zamrznutých váh LLM a preklad literárnej kritiky gýča (Kertész) do teórie učenia (Valiantov PAC model).
+* **Stena / Limit (`A3`):** Filter dokáže spoľahlivo zachytiť štrukturálny gýč, no bez vonkajšieho empirického kontextu nevie posúdiť úprimnosť živého aktéra pri priznaní chyby.
 
