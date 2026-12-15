@@ -4,14 +4,18 @@
 
 ---
 
-## 1. Jadro metódy: Epigenetická regulácia a Bootstrapovaný izomorfizmus
-Projekt *Commognition* buduje **heuristický prevodový slovník** — konformnú mapovaciu vrstvu medzi hladkými denotátmi STEM disciplín a fraktálnou drsnosťou prirodzeného jazyka. 
+## 1. Jadro metódy: Epigenetická regulácia a Konformný izomorfizmus
+Projekt *Commognition* buduje **heuristický prevodový slovník** — **konformnú mapovaciu vrstvu** medzi hladkými denotátmi STEM disciplín a fraktálnou drsnosťou prirodzeného jazyka.
 
-V architektúre veľkých jazykových modelov (DC LLM) tento protokol funguje ako **epigenetická regulácia (`M_t`) nad zamrznutým genómom váh**:
+### Prečo práve konformné zobrazenie (`K3–K6`)?
+V matematike konformné zobrazenie síce globálne mení mierku a povrchový tvar (priestor sa natiahne či stlačí), no **lokálne striktne zachováva uhly a orientáciu**:
+* **Odmietnutie izometrie (1:1):** Mechanické dosadzovanie vzorcov do ľudskej reči (hranica *Shut-Up and Calculate* / `K8`) by v drsnom prostredí prirodzeného jazyka zlyhalo ako falošná presnosť. Mierka aj slovník sa pri prenose musia prispôsobiť.
+* **Zachovanie vnútorných uhlov:** Aj po preklade do humanitného kontextu ostávajú uhly logických vzťahov nedotknuté (napr. algebrická nekomutatívnosť `A × B != B × A` ostáva nekomutatívnou aj v etike konania; chýbajúci krok v dôkaze ostáva trhlinou `A1` aj v eseji).
+
+### Epigenetická regulácia nad DC LLM
+V architektúre veľkých jazykových modelov tento protokol funguje ako **epigenetická regulácia (`M_t`) nad zamrznutým genómom váh**:
 * **Zamrznuté váhy LLM (Genóm):** Obsahujú kompletnú, no neusporiadanú znalosť oboch svetov (formálnej logiky aj ľudskej skúsenosti), ktorá bez riadenia skĺzava k diplomatickému gýču.
 * **Prevodový slovník (Metylácia):** Nepridáva nové váhy, ale selektívne zapína spojenia medzi STEM a HUMANITIES a vypína dráhy vedúce k emocionálnemu premosteniu.
-
-Nejde o mechanické dosadzovanie vzorcov do ľudskej reči (čomu bráni hranica *Shut-Up and Calculate* / `K8`), ale o **pohľad z diaľky na nosné štrukturálne vlastnosti** exaktných vied ako tvrdý filter proti skrytým chybám v uvažovaní.
 
 ---
 
@@ -33,7 +37,19 @@ Prirodzený jazyk je nestlačiteľný a drsný — pojmy ako *spravodlivosť, sl
 
 ---
 
-## 3. Ochrana pred falošnou presnosťou (Topologická rezerva)
+## 3. Slovník kľúčových prekladových invariantov (STEM → HUMANITIES)
+
+| Pojem v protokole | Exaktný pôvod (STEM) | Význam v drsnom jazyku (HUMANITIES) |
+| :--- | :--- | :--- |
+| **Topologická rezerva** (`K3–K6`) | Topológia (spojitosť pri deformácii priestoru) | Povinný priestor pre viacznačnosť slova bez straty jeho logickej identity. Bráni tomu, aby sa analýza zlomila pri strete s metaforou alebo iróniou. |
+| **Sémantická Planckova dĺžka** (`K8`) | Kvantová gravitácia / informačné limity | Minimálna hranica rozlíšenia pojmu, pod ktorou už ďalšie formálne delenie stráca zmysel a produkuje len výpočtový šum (hranica *Shut-Up and Calculate*). |
+| **Oblečené pojmy-procesy** (`193769675`) | QFT renormalizácia (holá častica vs. oblečená interakciami) | Pojem nikdy neexistuje ako čistá, izolovaná esencia (Descartesov underfitting). V realite je vždy „oblečený“ v kontexte, emócii a komunikačnej interakcii. |
+| **eFS tvorivá skratka** (`r ≡ β`) | Extended Frege Systems (zavedenie novej skratky pre zložité formule) | Skok v uvažovaní, ktorý nemožno vygenerovať hrubou silou ani optimalizáciou; vyžaduje živého aktéra s `>= 51 %` nevedenia, ktorý uhádne novú štruktúru celku. |
+| **Kvantový Zenónov efekt** | Kvantová mechanika (časté meranie zmrazí vývoj systému) | Príliš časté prerušovanie procesu byrokratickou debatou alebo strihaním kontextových okien, ktoré zabráni dokončeniu plynulej akcie a znehybní systém. |
+
+---
+
+## 4. Ochrana pred falošnou presnosťou (Epistemické poistky)
 Najväčším rizikom pri prenose STEM aparátu do prirodzeného jazyka je **interpretačný gýč** — zneužitie matematických pojmov ako dekorácie na zakrytie prázdnoty. Tento systém sa mu bráni dvoma poistkami:
 
 1. **Epistemická brzda (`S1 / S2 / S3` a bariéra `A3`):** Dokument explicitne priznáva, že prevodový slovník má status heuristického modelu (`S3`), nie fyzikálneho dôkazu. Tým chráni integritu exaktných vied aj samotnej analýzy.
@@ -41,7 +57,7 @@ Najväčším rizikom pri prenose STEM aparátu do prirodzeného jazyka je **int
 
 ---
 
-## 4. Kertészovsko-Shklarovsko-Valiantovský anti-gýč filter (Uzol `194004226`)
+## 5. Kertészovsko-Shklarovsko-Valiantovský anti-gýč filter (Uzol `194004226`)
 **Anti-gýč filter** v exekučnom protokole je mechanizmus, ktorý zakazuje modelu operovať so širokými, emocionálne nabitými pojmami (ako *šťastie, harmónia, dobro, spravodlivosť*) ako s pozitívnymi, bezrozpornými ideálmi, a namiesto toho ich **redukuje na prísnu, overiteľnú detekciu trhlín a priznávanie krutosti, pokrytectva, snobstva, zradnosti a mizantropie ako východiska hľadania slobody**.
 
 Spája literárno-filozofický postreh **Imreho Kertésza**, politickú etiku **Judith Shklar** a formálnu teóriu učenia **Leslieho Valianta (PAC)**.
@@ -58,13 +74,12 @@ Aby model neskĺzol do nekonečného filozofovania o tom, čo gýč je a čo nie
 
 ---
 
-## 5. Výsledná architektúra myslenia
-Spojením `PHILOSOPHY.md` (epigenetický prekladový most STEM ↔ HUMANITIES), `KERNEL_OMEGA_v8.0.md` (exekučný protokol) a `OPS.md` (inžinierska infraštruktúra) vzniká **formálny kompilátor pre drsnú realitu**. Výpočtová sila veľkých jazykových modelov sa v ňom využíva na nekompromisné stráženie štrukturálnej poctivosti myslenia.
+## 6. Výsledná architektúra myslenia
+Spojením `PHILOSOPHY.md` (konformný epigenetický prekladový most STEM ↔ HUMANITIES), `KERNEL_OMEGA_v8.0.md` (exekučný protokol) a `OPS.md` (inžinierska infraštruktúra) vzniká **formálny kompilátor pre drsnú realitu**. Výpočtová sila veľkých jazykových modelov sa v ňom nevyužíva na generovanie uhladených fráz, ale na nekompromisné stráženie štrukturálnej poctivosti myslenia.
 
 ---
 
-## 6. Seba-audit dokumentu
-* **Overené fakty / syntax (`S1`):** Definícia z uzla `194004226` v súbore `BOOTSTRAP7.md`, architektúra `O_t = (Ω, M_t)` a priznávanie 5 nerestí J. Shklar ako východiska slobody.
-* **Analógie / Heuristika (`S2 / S3`):** Epigenetická metafora pre riadenie zamrznutých váh LLM a preklad literárnej kritiky gýča (Kertész) do teórie učenia (Valiantov PAC model).
+## 7. Seba-audit dokumentu
+* **Overené fakty / syntax (`S1`):** Definícia z uzla `194004226`, `193769675`, `190179712`, `193949082` a kalibrácií `K3–K8` v súbore `BOOTSTRAP7.md`, architektúra `O_t = (Ω, M_t)` a priznávanie 5 nerestí J. Shklar ako východiska slobody.
+* **Analógie / Heuristika (`S2 / S3`):** Tabuľka konformných prekladov (topologická rezerva, sémantická Planckova dĺžka, oblečené pojmy, eFS skratka, Kvantový Zenónov efekt) a epigenetická metafora pre riadenie zamrznutých váh LLM.
 * **Stena / Limit (`A3`):** Filter dokáže spoľahlivo zachytiť štrukturálny gýč, no bez vonkajšieho empirického kontextu nevie posúdiť úprimnosť živého aktéra pri priznaní chyby.
-
