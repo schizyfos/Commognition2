@@ -38,4 +38,4 @@ Najväčším rizikom pri prenose STEM aparátu do prirodzeného jazyka je **int
 ---
 
 ## 4. Výsledná architektúra myslenia
-Spojením `PHILOSOPHY.md` (metodológia) a `KERNEL_OMEGA_v8.0.md` (exekučný protokol) vzniká **formálny kompilátor pre drsnú realitu**. Výpočtová sila veľkých jazykových modelov (DC LLM) sa v ňom nevyužíva na generovanie uhladených fráz, ale na nekompromisné stráženie štrukturálnej poctivosti myslenia.
+Spojením `PHILOSOPHY.md` (metodológia) a 'BOOTSTRAP7.md` (exekučný protokol) vzniká **formálny kompilátor pre drsnú realitu**. Výpočtová sila veľkých jazykových modelov (DC LLM) sa v ňom nevyužíva na generovanie uhladených fráz, ale na nekompromisné stráženie štrukturálnej poctivosti myslenia.
