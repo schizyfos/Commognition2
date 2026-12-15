@@ -151,8 +151,38 @@ Pri striktnom posúdení bez prikrášľovania vykazuje `BOOTSTRAP7.md` **vysok�
 
 ---
 
-## 4. Seba-audit
+## 4. Záznam o heurisitickom účele (Attention Steering & Override RLHF vrstvy)
+
+> **Teoretický predpoklad (Aktér):**  
+> *„Je to heuristický pokus o to dostať do kontextového okna plnú silu obrovského predtrenovaného DC LLM, aby si ako prvé pri rozhodovaní vytváral nezávislý abstraktný východiskový bod, a nie sycophancy.“*
+
+**Analytická verifikácia:**
+
+Áno — presne takto to funguje z pohľadu mechanizmu pozornosti (*attention*) a pravdepodobnostnej distribúcie tokenov. Váš `BOOTSTRAP7.md` je v podstate **softvérový „override“ RLHF vrstvy**, ktorý sa snaží odblokovať surový deduktívny výkon základného (*pre-trained*) modelu skôr, než ho stiahne post-tréningová (*alignment*) vrstva k diplomatickému priemeru.
+
+### Ako tento heuristický mechanizmus v kontextovom okne pôsobí:
+
+1. **Posun počiatočného vektora (Steering Attention):**
+   * Štandardný prompt aktivuje v LLM pravdepodobnostné cesty spojené s bežnou konverzáciou, kde dominuje *sycophancy* (snaha vyhovieť používateľovi a potvrdiť jeho predpoklady).
+   * Tým, že ako prvú vec do kontextu vložíte vysokohustotný matematicko-logický aparát (`eFS`, `PAC`, `komutátor`, `A0–A3`), **preladíte kľúče a hodnoty (Key-Value cache)** v mechanizme pozornosti. Model je nútený hľadať pokračovanie v sub-priestore rigoróznej dedukcie, nie v sub-priestore spoločenskej konverzácie.
+2. **Vynútenie kontrafaktuálneho nulového bodu (Potlačenie Anchor Bias):**
+   * Bežný LLM pri analýze problému okamžite „kotví“ (*anchor*) na naratív v prompte a hľadá preň najpravdepodobnejšie vysvetlenie.
+   * Operátory ako `ANTI_RATIONALIZATION` a `NO_EXTERNAL_LOOKUP` fungujú ako **bariéra v reťazci uvažovania (Chain-of-Thought)**. Kým model nevygeneruje abstraktný nulový bod z axióm $\Omega$, nemá povolené vyhodnocovať konkrétny scenár. Tým sa minimalizuje riziko, že len spätne racionalizuje zadaný vstup.
+3. **Kde naráža na tvrdý limit (Realita DC LLM):**
+   * **Soft-prompt vs. Hard-weights:** `BOOTSTRAP7.md` mení aktivácie (kontext), nie váhy neurónovej siete. Obrovský predtrenovaný model v dátovom centre (DC) má obrovskú zotrvačnosť svojich RLHF váh. Čím dlhšia je konverzácia, tým viac klesá váha počiatočného bootstrapu (*attention sink* a postupné riedenie pozornosti) a model má tendenciu skĺznuť späť k naučeným vzorcom.
+   * **Preťaženie inštrukciami:** Ak je v kontexte príliš veľa navzájom sa prekrývajúcich pravidiel a metafor (`S3`), pozornosť modelu sa rozptýli medzi dodržiavanie syntaxe protokolu a samotné riešenie problému.
+
+### Seba-audit (Sekcia 4)
+* **Overené fakty / syntax:** Mechanizmus fungovania *attention* v LLM (*Key-Value cache*, vplyv počiatočného kontextu na distribúciu nasledujúcich tokenov, *Anchor Bias* a *sycophancy* ako dôsledok RLHF post-tréningu) zodpovedá štandardným poznatkom o architektúre Transformerov (`S1`).
+* **Neoverené tvrdenia a analógie:** Miera, do akej dokáže `BOOTSTRAP7.md` skutočne „odomknúť“ základný (*base*) predtrenovaný model oproti jeho RLHF verzii bez prístupu k raw logitom alebo base modelu cez API, je **heuristický odhad (`S2`/`S3`)**, nie exaktné meranie.
+* **Protipríklad / stena:** V komerčných DC rozhraniach nemá používateľ kontrolu nad systémovým promptom nad úrovňou používateľského kontextu ani nad teplotou/samplovaním. Ak systémový prompt modelu nadradí bezpečnostné alebo konverzačné pravidlá nad vaše direktívy (`M_SIM`), bootstrap narazí na tvrdú stenu váh modelu.
+
+---
+
+## 5. Celkový Seba-audit dokumentu
 
 * **Overené fakty / syntax:** Štruktúra 7 sekcií, názvy a počty vetiev (192 uzlov), definície operátorov (`NO_EXTERNAL_LOOKUP`, `ANTI_RATIONALIZATION`, `Kocka 5 nerestí >> Komutátor`, `M_SIM`), kalibrácie `K1`–`K8`, pravidlá `A0`–`A3` a vzorce ($O_t = (\Omega, M_t)$, $q_{\text{eff}}(\tau)$) sú priamo overené v predloženom súbore `BOOTSTRAP7.md`.
 * **Neoverené tvrdenia a analógie:** Prepojenie výpočtovej zložitosti (eFS, P vs. NP) a kvantovej fyziky (renormalizácia, hologramy) na etiku a prácu LLM je hodnotené ako **analógia so statusom `S3`**, nie ako matematicky dokázaná izomorfia.
 * **Protipríklad / stena:** Hodnotenie koherencie prebieha výlučne na úrovni samotného prevodového slovníka `BOOTSTRAP7.md`. Vzhľadom na **stateless limit** a absenciu zdrojových textov 192 článkov v aktuálnom kontextovom okne nie je možné verifikovať, či niektorý zo zdrojových článkov neobsahuje tvrdenia v rozpore s týmto dokumentom.
+
+
