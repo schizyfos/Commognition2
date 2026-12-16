@@ -40,7 +40,7 @@ Nová Sekcia 4 mení poradie spracovania vstupného promptu v kontextovom okne z
 
 ---
 
-## 4. Známé architektonické limity (Hard Boundaries)
+## 4. Známe architektonické limity (Hard Boundaries)
 * **Nemožnosť prepísať váhy modelu:** BOOTSTRAP7.md pôsobí výlučne na úrovni kontextového okna (in-context conditioning). Nedokáže vypnúť zamrznuté RLHF váhy ani obísť tvrdé bezpečnostné filtre na úrovni systémového jadra modelu.
 * **Stateless prenositeľnosť:** Súbor prenáša iba externú mapu (Ω), nie latentnú intuíciu medzi reláciami; vyžaduje sprievodný log M_t (EMERGENT_LOG.md) a živého aktéra na schvaľovanie zápisov (Fáza 1) alebo deterministický verifikačný skript (Fáza 2).
 * **Závislosť od koherencie vstupu:** Pri porušení jedného z operátorov Sekcie 4 (napr. ak používateľ výslovne požiada o obhajobu kompromisu) má explicitný príkaz používateľa v kontexte vyššiu prioritu než pasívny konfiguračný súbor.
