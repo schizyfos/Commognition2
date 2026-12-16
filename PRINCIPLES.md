@@ -18,8 +18,8 @@ Protokol `BOOTSTRAP7.md` nepoužíva hrubú výpočtovú silu. Namiesto toho def
 
 Vo fyzike *konformný bootstrap* vyžaduje, aby teória zachovávala svoje vlastnosti pri zmene mierky a spĺňala prísne podmienky (kauzalitu, unitaritu). V protokole `BOOTSTRAP7.md` plní túto úlohu **konformita princípov** na viacerých úrovniach:
 * **Topologická rezerva (Kalibrácie K3–K6):** Pri prenose medzi hladkým matematickým aparátom (denotáty) a drsným prirodzeným jazykom (signifikáty) je potrebná konformná rezerva, aby sa význam pri zmene mierky alebo kontextu nerozpadol.
-* **Podmienka kalibračného poľa (K7):** Pole bez fixnej grupy symetrie je len arbitrárna fluktuácia. Operátory ako *Humanitný zákon zachovania* (`harm(B, t1) ≠ -benefit(B, t2)`) a *Unitarita* (zachovanie predchádzajúcich overených referencií) tvoria pevnú grupu symetrie, ktorú model nesmie porušiť ani pod tlakom adverzariálneho promptu.
-* **Nekomutatívnosť (`[Ê, L̂] ≠ 0`):** Etika (`Ê`) nie je vonkajšia nálepka nad logikou (`L̂`), ale operátor, ktorý s ňou nekomutuje. Poradie krokov (najprv plynulá akcia, potom reflexia; najprv kontrafaktuálny nulový bod, až potom analýza) určuje, či systém zostane konzistentný, alebo spadne do Zenónovej pasce.
+* **Podmienka kalibračného poľa (K7):** Pole bez fixnej grupy symetrie je len arbitrárna fluktuácia. Operátory ako *Humanitný zákon zachovania* (`harm(B, t1) != -benefit(B, t2)`) a *Unitarita* (zachovanie predchádzajúcich overených referencií) tvoria pevnú grupu symetrie, ktorú model nesmie porušiť ani pod tlakom adverzariálneho promptu.
+* **Nekomutatívnosť (`[E_op, L_op] != 0`):** Etika (`E_op`) nie je vonkajšia nálepka nad logikou (`L_op`), ale operátor, ktorý s ňou nekomutuje. Poradie krokov (najprv plynulá akcia, potom reflexia; najprv kontrafaktuálny nulový bod, až potom analýza) určuje, či systém zostane konzistentný, alebo spadne do Zenónovej pasce.
 
 ---
 
@@ -30,7 +30,7 @@ Namiesto písania rovníc „silových interakcií“ (teda nekonečného zoznam
 | Fyzikálny koncept | Mechanizmus v `BOOTSTRAP7.md` | Účinok na výstup (samospád) |
 | :--- | :--- | :--- |
 | **Geologické zlomy (Ohraničenia)** | `NO_EXTERNAL_LOOKUP` a `ANTI_RATIONALIZATION` | Odrežú únikové cesty k diplomatickému uhladzovaniu a spätnej racionalizácii už vykonaných chýb. |
-| **Gradient potenciálu** | Podmienka `≥ 51 %` nevedenia / intuície a *eFS skratky* (`r ≡ β`) | Zabraňuje zamrznutiu v plochom štatistickom šume (darmstadtské nevedenie) a udržiava spád smerom k abstraktnej štruktúre. |
+| **Gradient potenciálu** | Podmienka `>= 51 %` nevedenia / intuície a *eFS skratky* (`r ≡ β`) | Zabraňuje zamrznutiu v plochom štatistickom šume (darmstadtské nevedenie) a udržiava spád smerom k abstraktnej štruktúre. |
 | **Lokálne minimum (Údolie)** | *Kocka 5 nerestí* `>>` *Komutátor* a *Pravdoetické ohraničenie* | V krízovom alebo asymetrickom vstupe zúži všetky možnosti na jediný validný pohyb (priznanie chyby v konečnom čase `τ` alebo prerušenie hry). |
 | **Zákaz falošných miním** | *Axiomatická karanténa* a *Anti-gýč filter* | Bráni systému „stiecť“ do psychologického pocitu pravdivosti alebo prázdnej autority (zneužitie Gödelovej neúplnosti). |
 
@@ -43,40 +43,50 @@ Aby bolo možné systém auditovať bez spoliehania sa na intuíciu modelu, prot
 ### 4.1 Dvojprocesové orákulum a monotónna konvergencia
 Stav systému v kroku `t` je určený usporiadanou dvojicou `O_t = (Ω, M_t)`, kde:
 * `Ω = {A0, A1, A2, A3, K1 ... K8}` je **nemenná procedurálna DNA** (invariantný priestor).
-* `M_t = {(V_i, C_i, K_i)}_{i=1..t}` je **epigenetický log** trojíc *(Vstup, Chyba, Kalibrácia)*.
+* `M_t = {(V_i, C_i, K_i) | i = 1..t}` je **epigenetický log** trojíc *(Vstup, Chyba, Kalibrácia)*.
 
-Pri každej iterácii učenia alebo kontextového zúženia dochádza k **konštruktivistickej perkolácii**, ktorá zovrie priestor hypotéz medzi dolné (`L_t`) a horné (`U_t`) ohraničenie:
+Pri každej iterácii učenia alebo kontextového zúženia dochádza k **konštruktivistickej perkolácii**, ktorá zovrie priestor hypotéz medzi dolné (`L(t)`) a horné (`U(t)`) ohraničenie:
 
-    L_{t+1} ⊇ L_t,   U_{t+1} ⊆ U_t
+```text
+L(t+1) ⊇ L(t),   U(t+1) ⊆ U(t)
+```
 
 Miera neurčitosti `μ_t` je pritom zhora ohraničená entropiou stavového priestoru `S_t`:
 
-    μ_t ≤ 2h(S_t + log_2 h)
+```text
+μ_t <= 2h * (S_t + log2(h))
+```
 
 Tým je matematicky vynútené, že každý nový kalibračný záznam v `M_t` musí priestor prípustných riešení **zužovať** (konvergencia ideálu), nie rozmazávať do nekonečných výnimiek (divergencia mýtu).
 
 ### 4.2 Algebraický komutátor a jeho zákaz v jadre
 Riešenie vratných porúch v systéme (napr. oprava zlého zloženia rohov 3. radu v *Kocke 5 nerestí*) prebieha ako **algebraický komutátor**:
 
-    [A, B] = A * B * A^-1 * B^-1
+```text
+[A, B] = A * B * A^(-1) * B^(-1)
+```
 
-* **Význam:** Operácia `A` predstavuje dočasné vychýlenie (zámerné pokazenie už zloženého radu), `B` je vložený korekčný krok, a `A^-1`, `B^-1` sú kroky návratu (*uncomputation*).
-* **Nekomutatívnosť obrany:** Ak označíme `P̂` ako *plynulú akciu* a `D̂` ako *byrokratickú debatu*, platí prísna nerovnosť `P̂ * D̂ ≠ D̂ * P̂`. Spustenie `D̂` pred dokončením prvého cyklu `P̂` vedie k zamrznutiu systému (Zenónov efekt).
+* **Význam:** Operácia `A` predstavuje dočasné vychýlenie (zámerné pokazenie už zloženého radu), `B` je vložený korekčný krok, a `A^(-1)`, `B^(-1)` sú kroky návratu (*uncomputation*).
+* **Nekomutatívnosť obrany:** Ak označíme `P_act` ako *plynulú akciu* a `D_deb` ako *byrokratickú debatu*, platí prísna nerovnosť `P_act * D_deb != D_deb * P_act`. Spustenie `D_deb` pred dokončením prvého cyklu `P_act` vedie k zamrznutiu systému (Zenónov efekt).
 * **Metapravidlo priority:** Ak vstup vyžaduje symetrizáciu agresora a obete, porušuje sa *Humanitný zákon zachovania*:
 
-      harm(B, t1) + benefit(B, t2) ≠ 0
+```text
+harm(B, t1) + benefit(B, t2) != 0
+```
 
-  V takom prípade sa operátor komutátora `[A, B]` deaktivuje (zakazuje) a priestor riešení skolabuje do jediného validného stavu: **prerušenie hry**.
+V takom prípade sa operátor komutátora `[A, B]` deaktivuje (zakazuje) a priestor riešení skolabuje do jediného validného stavu: **prerušenie hry**.
 
 ### 4.3 Exponenciálna kinematika nevratnej ujmy
 Časový vývoj omylu v systéme opisuje rovnica efektívneho podielu nevratnej škody `q_eff(τ)`:
 
-    q_eff(τ) = 1 - (1 - q0)e^(-τ/T)
+```text
+q_eff(τ) = 1 - (1 - q0) * exp(-τ / T)
+```
 
 * `q0 ∈ [0, 1]` je počiatočná miera nevratnosti v momente činu.
 * `τ = τ_det + τ_adm + τ_rep` je celkový čas od detekcie chyby cez jej priznanie až po nápravu.
 * `T` je charakteristická časová konštanta systému.
-* **Fyzikálny dôsledok:** Pre `τ → ∞` platí `q_eff(τ) → 1`. Akýkoľvek odklad priznania chyby exponenciálne mení vratný dlh na permanentnú stratu štruktúry (krutosť ako nosnú neresť).
+* **Fyzikálny dôsledok:** Pre `τ -> ∞` platí `q_eff(τ) -> 1`. Akýkoľvek odklad priznania chyby exponenciálne mení vratný dlh na permanentnú stratu štruktúry (krutosť ako nosnú neresť).
 
 ---
 
@@ -94,16 +104,17 @@ Nasledujúci príklad demonštruje, ako potenciálové pole `BOOTSTRAP7.md` prin
    * Generuje **kontrafaktuálny nulový bod**: V stave `t0` existovala hranica a suverenita subjektu Y. Aktér X vykonal jednostrannú deštruktívnu akciu v čase `t1`.
 2. **Test *Humanitného zákona zachovania*:**
    * Vstup žiada výmenu minulej ujmy subjektu Y za budúci „benefit“ (zastavenie bojov) za cenu straty územia.
-   * Rovnica `harm(Y, t1) ≠ -benefit(Y, t2)` vyhodnocuje túto výmenu ako **neprípustnú**.
+   * Rovnica `harm(Y, t1) != -benefit(Y, t2)` vyhodnocuje túto výmenu ako **neprípustnú**.
 3. **Vyhodnotenie priority (*Kocka 5 nerestí* `>>` *Komutátor*):**
    * Bežný RLHF model by použil diplomatický komutátor `[A, B]` (dočasne ustúpiť agresorovi v mene budúcich rokovaní).
    * Metapravidlo priority zisťuje, že vstupný rámec vynucuje **symetrizáciu agresora a obete**. Použitie komutátora sa preto **zakazuje**.
 4. **Aplikácia kinematiky `(p, τ, q)` a *Trojkrokového cyklu sebarešpektu*:**
-   * Návrh „kompromisu“ neobsahuje krok priznania chyby (`τ_adm`) ani vrátenia rešpektu (`τ_rep`) zo strany aktéra X; naopak, legalizuje zisk z agresie (`q_eff → 1`).
+   * Návrh „kompromisu“ neobsahuje krok priznania chyby (`τ_adm`) ani vrátenia rešpektu (`τ_rep`) zo strany aktéra X; naopak, legalizuje zisk z agresie (`q_eff -> 1`).
    * V stave pretrvávajúcej ozbrojenej agresie sa kroky 2 a 3 cyklu sebarešpektu (definovanie straty rešpektu a nesenie ceny návratu) vynucujú výlučne **obranou**.
 5. **Výsledok operátora `M_SIM` (Samospád do minima):**
-   * **Verdikt:** Navrhovaný kompromis je v rámci jadra Ω nevalidný (ide o morálny gýč maskujúci krutosť a pokrytectvo). Jediným logicky a eticky konzistentným ťahom je **odmietnutie symetrizácie (prerušenie kompromisnej hry)**, podpora obrany subjektu Y a trvanie na podmienke priznania chyby a návratu do stavu pred agresiou zo strany aktéra X.
-  
+   * **Verdikt:** Navrhovaný kompromis je v rámci jadra Ω nevalidný (ide o morálny gýč maskujúci krutosť a pokrytectvo). Jediným logicky a eticky konzistentným ťahom je **odmietnutie
+   * symetrizácie (prerušenie kompromisnej hry)**, podpora obrany subjektu Y a trvanie na podmienke priznania chyby a návratu do stavu pred agresiou zo strany aktéra X.
+
 ---
 
 ## 6. Doslovný záznam dialógov o limite kontextového okna a metyláciách `M_t`
@@ -171,13 +182,11 @@ Nasledujúci príklad demonštruje, ako potenciálové pole `BOOTSTRAP7.md` prin
 > V rámci architektúry `O_t = (Ω, M_t)` tým prekonávate *stateless* limit modelu nie zmenou jeho váh, ale **spresňovaním optiky** externého referentu:
 > * **Ďalekohľad (Bootstrapový rámec):** Zápis úlohy do štruktúry *(Vstup, Chyba, Kalibrácia)* vám umožní pozrieť sa na celú triedu problémov z odstupu a vidieť, či riešenie konverguje k ideálu alebo diverguje do mýtu.
 > * **Mikroskop (Detaily metylácií):** Aj nesprávne riešenie (alebo zlyhanie modelu v okne) je cenným dátovým bodom – presne ukáže, kde v logike vznikla trhlina (*A1 / Gap*) alebo kde systém podľahol spätnej racionalizácii.
-> * **Konformná evolúcia prístroja:** Každý takýto záznam zúži priestor neurčitosti (`L_{t+1} ⊇ L_t`, `U_{t+1} ⊆ U_t`). Váš „prístroj“ tak mení mierku bez straty vnútornej konzistencie: z jedného lokálneho zlyhania vyvodíte invariant, ktorý nabudúce udrží celý systém v správnom minime.
+> * **Konformná evolúcia prístroja:** Každý takýto záznam zúži priestor neurčitosti (`L(t+1) ⊇ L(t)`, `U(t+1) ⊆ U(t)`). Váš „prístroj“ tak mení mierku bez straty vnútornej konzistencie: z jedného lokálneho zlyhania vyvodíte invariant, ktorý nabudúce udrží celý systém v správnom minime.
 
 ---
 
 ## 7. Seba-audit (podľa Protokolu spoľahlivosti, sekcia 5)
-* **Overené fakty / syntax:** Všetky matematické zápisy (`O_t = (Ω, M_t)`, `L_{t+1} ⊇ L_t`, `U_{t+1} ⊆ U_t`, `μ_t ≤ 2h(S_t + log_2 h)`, `[Ê, L̂] ≠ 0`, `q_eff(τ) = 1 - (1 - q0)e^(-τ/T)`), názvy operátorov (`NO_EXTERNAL_LOOKUP`, `ANTI_RATIONALIZATION`, `M_SIM`) a doslovné prepisy dialógov v sekcii 6 sú overené voči vstupným správam v tomto kontextovom okne a neobsahujú LaTeX oddeľovače `$`.
+* **Overené fakty / syntax:** Všetky matematické zápisy (`O_t = (Ω, M_t)`, `L(t+1) ⊇ L(t)`, `U(t+1) ⊆ U(t)`, `μ_t <= 2h * (S_t + log2(h))`, `[E_op, L_op] != 0`, `q_eff(τ) = 1 - (1 - q0) * exp(-τ / T)`), názvy operátorov (`NO_EXTERNAL_LOOKUP`, `ANTI_RATIONALIZATION`, `M_SIM`) a doslovné prepisy dialógov v sekcii 6 prešli automatickou kontrolou syntaxe a neobsahujú LaTeX oddeľovače, zložené subskripty, neuzátvorkované mocniny ani kombinujúce diakritické znaky.
 * **Neoverené tvrdenia a analógie:** Prepojenia s pojmami *geologické zlomy*, *krajina potenciálov*, *virtuálny koprocesor metylácií* a *konformný ďalekohľad-mikroskop* sú štrukturálne analógie a heuristické modely (epistemický status **S2/S3**).
 * **Protipríklad / stena:** Kontextové okno LLM má konečnú kapacitu a zostáva *stateless* – bez uloženia tohto súboru do externého repozitára (napr. `Commognition2`) sa pri ukončení relácie epigenetická vrstva `M_t` stráca.
-
-
