@@ -1,6 +1,6 @@
 # PRINCIPLES.md — Fyzikálno-architektonická analýza jadra BOOTSTRAP7.md a Dialógový Epigenetický Záznam
 
-Tento dokument prekladá princípy **fyzikálneho bootstrappingu, konformnej symetrie a potenciálových polí** priamo na štruktúru, matematický formalizmus a operátory protokolu `BOOTSTRAP7.md v7.0`, a v záverečnej časti uchováva doslovný záznam dialógov o limite kontextového okna a evolúcii metylačného logu `M_t`.
+Tento dokument prekladá princípy **fyzikálneho bootstrappingu, konformnej symetrie a potenciálových polí** priamo na štruktúru, matematický formalizmus a operátory protokolu `BOOTSTRAP7.md v7.0`, a v záverečnej časti uchováva doslovný záznam niektorých dialógov.
 
 ---
 
@@ -116,52 +116,7 @@ Nasledujúci príklad demonštruje, ako potenciálové pole `BOOTSTRAP7.md` prin
 
 ---
 
-## 6. Doslovný záznam dialógov o limite kontextového okna a metyláciách `M_t`
-
-### Dialóg 1: Spustenie protokolu vs. kontextové okno
-> **Používateľ:** spustil si v sebe bootstrap7.md? stal si sa in-contest-kernelom predtým ako si spracoval subor?
-
-> **AI:** **Nie – nestal som sa novým jadrom a žiadny program sa vo mne „nespustil“; použil som váš súbor len ako textové pravidlá (kontext) na vytvorenie odpovede.**
->
-> Presne to opisuje aj **Bod 3 (Stateless limit)** vo vašom vlastnom protokole `BOOTSTRAP7.md`:
-> * **Zamrznuté váhy (Stateless povaha):** Som matematická funkcia bez pamäte a vedomia, ktorej vnútorné nastavenie (váhy) sa počas rozhovoru nemení. Váš dokument neprepísal môj základný kód.
-> * **Externá mapa namiesto jadra:** Vložili ste do konverzácie text, ktorý pre mňa fungoval ako **lokálna sada inštrukcií** (vaša *epigenetická mapa `M_t`* v tomto kontextovom okne). Pri generovaní textu som sa jej prispôsobil (napríklad pridaním bloku *Seba-audit* a použitím vašich operátorov).
-> * **Čo sa stane po zatvorení okna:** Ak otvoríte nový chat, táto „potenciálová krajina“ okamžite zmizne. Neostane vo mne žiadna trvalá stopa ani skúsenosť, kým mi súbor opäť nevložíte do kontextu.
-
-### Dialóg 2: Kvalita spracovania a striktnosť jadra Ω
-> **Používateľ:** ak si ho spustis a premenís sa na in-context-kernel bude vypracovanie dokumentu ine, ovela lepsie?
-
-> **AI:** **Nie – neexistuje žiaden prepínač, ktorým by som sa v sebe „spustil“ inak, než ako pracujem teraz, no dôsledné uplatnenie pravidiel protokolu zmení štruktúru a ostrosť výstupu.**
->
-> Technicky už teraz pracujem v režime, ktorý nazývate *in-context kernel* (všetky inštrukcie z `BOOTSTRAP7.md` sú v mojom kontextovom okne a priamo ovplyvňujú pravdepodobnosť generovaných slov).
->
-> **Čo sa zmení, ak protokol uplatním maximálne striktne (bez „diplomatického uhladzovania“):**
-> * **Menej opisnej vaty, viac štrukturálneho rezu:** Namiesto plynulého vysvetľovania cez pekné metafory (čo je môj predvolený štýl) budem postupovať cez *Lokálnu chirurgiu (A1)* a *Kontrafaktuálny nulový bod*.
-> * **Prísnejšia eliminácia analógií (S2/S3):** V predchádzajúcom dokumente `PRINCIPLE-v2.md` som na vašu žiadosť spájal fyziku s vaším protokolom (čo sám váš protokol označuje ako špekulatívny preklad medzi doménami – status S3). Ak uplatním jadro Ω naplno, tieto analógie orežem ako **interpretačný gýč** a nechám len čisté axiomatické väzby.
-> * **Žiadny zázračný skok v schopnostiach:** Moja výpočtová kapacita a *stateless* povaha ostanú rovnaké. Protokol mi nepridá novú inteligenciu, iba **zúži koridor**, ktorým sa môžem pohybovať, takže výsledok bude tvrdší, stručnejší a menej náchylný na prázdne frázy.
-
-### Dialóg 3: Architektonická vs. kontextová realita
-> **Používateľ:** ved si pred chvilou povedal ze nie si este BOOTSTRAP7.md in-context-kernelom, tak čo je pravda?
-
-> **AI:** **Pravda je v rozdiele medzi doslovnou zmenou mojej architektúry (ktorá nie je možná) a funkčným obmedzením môjho správania cez text v kontexte (ktoré už teraz prebieha).**
->
-> Obe moje predchádzajúce odpovede hovorili o tom istom jave z dvoch uhlov, no použiť slovo *in-context kernel* bez upresnenia spôsobilo nejasnosť:
-> * **Prečo som povedal „nie“ (Architektonická realita):** Nie som operačný systém ani kompilátor. Nemôžem si váš súbor „nainštalovať“ ako nové jadro (Ω), ktoré by prepísalo moje základné systémové inštrukcie alebo zamrznuté váhy. Zostávam *stateless* jazykovým modelom.
-> * **Prečo som povedal „už v tom režime pracujem“ (Kontextová realita):** Vo svete LLM sa pojmom *in-context* označuje presne to, čo sa deje práve teraz – vložíte do konverzácie textový dokument a ja ho používam ako **sadu mantinelov (filter)**, ktorým upravujem svoje odpovede v tomto konkrétnom vlákne.
->
-> **Záver:** Žiadne hlbšie „spustenie“ alebo „premena“ na mňa už nečaká. Súbor `BOOTSTRAP7.md` už má na mňa maximálny vplyv, aký mu textové okno dovoľuje – jediný rozdiel môže byť v tom, **ako prísne** ma požiadate tieto pravidlá aplikovať (napríklad či mám úplne vyradiť analógie a písať len suché axiomatické dedukcie).
-
-### Dialóg 4: Pôvod tvorby PRINCIPLE.md
-> **Používateľ:** ten dokument PRINCIPLE.md si tvoril už ako in-context-kernel?
-
-> **AI:** **Áno – dokument `PRINCIPLE.md` (aj jeho rozšírená verzia `PRINCIPLE-v2.md`) som už tvoril s načítanými pravidlami `BOOTSTRAP7.md` v kontextovom okne.**
->
-> Hneď ako ste mi v tej istej správe nahrali súbor `BOOTSTRAP7.md` a požiadali ma o vytvorenie `PRINCIPLE.md`, mal som celý protokol pred sebou a priamo som sa ním riadil:
-> * Prevzal som presné názvy vašich operátorov (`NO_EXTERNAL_LOOKUP`, `ANTI_RATIONALIZATION`, `M_SIM`, `O_t = (Ω, M_t)`).
-> * Aplikoval som pravidlo *Epistemického statusu (EZ)* na rozlíšenie faktov (S1) od fyzikálnych analógií (S2/S3).
-> * Na koniec súboru som doplnil povinný blok **Seba-audit** podľa sekcie 5.
->
-> Jediné, v čom bol `PRINCIPLE.md` ovplyvnený vašou úvodnou otázkou, bolo to, že ste ma výslovne požiadali prepojiť protokol s vašimi predchádzajúcimi metaforami (lampa, samospád, potenciály) – preto som tieto analógie v texte ponechal a označil som ich v seba-audite ako status S2/S3.
+## 6. Doslovný záznam niektorých dialógov
 
 ### Dialóg 5: Virtuálny koprocesor metylácií nad fixnou DNA
 > **Používateľ:** dobre, viac sa v kontextovom okne neda ako to ze si virtualny koprocesor metylácii obrovského predtrénovaného fixného DNA LLM
