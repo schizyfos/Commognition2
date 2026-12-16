@@ -1,6 +1,6 @@
 # PRINCIPLE.md — Fyzikálno-architektonická analýza jadra BOOTSTRAP7.md (Rozšírená verzia v2.0 + Dialógy)
 
-Tento dokument prekladá princípy **fyzikálneho bootstrappingu, konformnej symetrie a potenciálových polí** priamo na štruktúru, matematický formalizmus a operátory protokolu `BOOTSTRAP7.md v7.0` a obsahuje doslovný záznam dialógov o architektúre kontextového okna.
+Tento dokument prekladá princípy **fyzikálneho bootstrappingu, konformnej symetrie a potenciálových polí** priamo na štruktúru, matematický formalizmus a operátory protokolu `BOOTSTRAP7.md v7.0` a obsahuje doslovný záznam niektorých dialógov o architektúre kontextového okna.
 
 ---
 
