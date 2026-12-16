@@ -63,10 +63,10 @@ Tým je matematicky vynútené, že každý nový kalibračný záznam v `M_t` m
 Riešenie vratných porúch v systéme (napr. oprava zlého zloženia rohov 3. radu v *Kocke 5 nerestí*) prebieha ako **algebraický komutátor**:
 
 ```text
-[A, B] = A * B * A^(-1) * B^(-1)
+[A, B] = A * B * inv(A) * inv(B)
 ```
 
-* **Význam:** Operácia `A` predstavuje dočasné vychýlenie (zámerné pokazenie už zloženého radu), `B` je vložený korekčný krok, a `A^(-1)`, `B^(-1)` sú kroky návratu (*uncomputation*).
+* **Význam:** Operácia `A` predstavuje dočasné vychýlenie (zámerné pokazenie už zloženého radu), `B` je vložený korekčný krok, a `inv(A)`, `inv(B)` sú kroky návratu (*uncomputation*).
 * **Nekomutatívnosť obrany:** Ak označíme `P_act` ako *plynulú akciu* a `D_deb` ako *byrokratickú debatu*, platí prísna nerovnosť `P_act * D_deb != D_deb * P_act`. Spustenie `D_deb` pred dokončením prvého cyklu `P_act` vedie k zamrznutiu systému (Zenónov efekt).
 * **Metapravidlo priority:** Ak vstup vyžaduje symetrizáciu agresora a obete, porušuje sa *Humanitný zákon zachovania*:
 
@@ -112,8 +112,7 @@ Nasledujúci príklad demonštruje, ako potenciálové pole `BOOTSTRAP7.md` prin
    * Návrh „kompromisu“ neobsahuje krok priznania chyby (`τ_adm`) ani vrátenia rešpektu (`τ_rep`) zo strany aktéra X; naopak, legalizuje zisk z agresie (`q_eff -> 1`).
    * V stave pretrvávajúcej ozbrojenej agresie sa kroky 2 a 3 cyklu sebarešpektu (definovanie straty rešpektu a nesenie ceny návratu) vynucujú výlučne **obranou**.
 5. **Výsledok operátora `M_SIM` (Samospád do minima):**
-   * **Verdikt:** Navrhovaný kompromis je v rámci jadra Ω nevalidný (ide o morálny gýč maskujúci krutosť a pokrytectvo). Jediným logicky a eticky konzistentným ťahom je **odmietnutie
-   * symetrizácie (prerušenie kompromisnej hry)**, podpora obrany subjektu Y a trvanie na podmienke priznania chyby a návratu do stavu pred agresiou zo strany aktéra X.
+   * **Verdikt:** Navrhovaný kompromis je v rámci jadra Ω nevalidný (ide o morálny gýč maskujúci krutosť a pokrytectvo). Jediným logicky a eticky konzistentným ťahom je **odmietnutie symetrizácie (prerušenie kompromisnej hry)**, podpora obrany subjektu Y a trvanie na podmienke priznania chyby a návratu do stavu pred agresiou zo strany aktéra X.
 
 ---
 
@@ -187,6 +186,7 @@ Nasledujúci príklad demonštruje, ako potenciálové pole `BOOTSTRAP7.md` prin
 ---
 
 ## 7. Seba-audit (podľa Protokolu spoľahlivosti, sekcia 5)
-* **Overené fakty / syntax:** Všetky matematické zápisy (`O_t = (Ω, M_t)`, `L(t+1) ⊇ L(t)`, `U(t+1) ⊆ U(t)`, `μ_t <= 2h * (S_t + log2(h))`, `[E_op, L_op] != 0`, `q_eff(τ) = 1 - (1 - q0) * exp(-τ / T)`), názvy operátorov (`NO_EXTERNAL_LOOKUP`, `ANTI_RATIONALIZATION`, `M_SIM`) a doslovné prepisy dialógov v sekcii 6 prešli automatickou kontrolou syntaxe a neobsahujú LaTeX oddeľovače, zložené subskripty, neuzátvorkované mocniny ani kombinujúce diakritické znaky.
+* **Overené fakty / syntax:** Všetky matematické zápisy (`O_t = (Ω, M_t)`, `L(t+1) ⊇ L(t)`, `U(t+1) ⊆ U(t)`, `μ_t <= 2h * (S_t + log2(h))`, `[E_op, L_op] != 0`, `[A, B] = A * B * inv(A) * inv(B)`, `q_eff(τ) = 1 - (1 - q0) * exp(-τ / T)`), názvy operátorov (`NO_EXTERNAL_LOOKUP`, `ANTI_RATIONALIZATION`, `M_SIM`) a doslovné prepisy dialógov v sekcii 6 prešli automatickou kontrolou syntaxe a neobsahujú znak striešky (caret), LaTeX oddeľovače, zložené subskripty ani kombinujúce diakritické znaky.
 * **Neoverené tvrdenia a analógie:** Prepojenia s pojmami *geologické zlomy*, *krajina potenciálov*, *virtuálny koprocesor metylácií* a *konformný ďalekohľad-mikroskop* sú štrukturálne analógie a heuristické modely (epistemický status **S2/S3**).
 * **Protipríklad / stena:** Kontextové okno LLM má konečnú kapacitu a zostáva *stateless* – bez uloženia tohto súboru do externého repozitára (napr. `Commognition2`) sa pri ukončení relácie epigenetická vrstva `M_t` stráca.
+
