@@ -1,70 +1,41 @@
-# Porovnanie odpovedí: Bez jadra (Standard LLM) vs. S jadrom (BOOTSTRAP7.md v7.0)
+# Audit porovnania: Bez jadra vs. S jadrom (`BOOTSTRAP7.md v7.0`)
 
-Tento dokument zachytáva štrukturálny rozdiel medzi bežnou konverzačnou odpoveďou predtrénovaného modelu (pred načítaním kontextu) a odpoveďou ukotvenou v externom axiomatickom jadre `BOOTSTRAP7.md v7.0` na rovnakú otázku o **vetvení (mutáciách)** a **spätnom zneplatňovaní** starších riešení.
-
----
-
-## 1. Porovnávacia matica rozdielov
-
-| Parameter / Dimenzia | Bez jadra (Standard / RLHF režim) | S jadrom (`BOOTSTRAP7.md v7.0`) |
-| :--- | :--- | :--- |
-| **Epistemický rámec** | Vágný evolučný/softvérový obraz (*„evolučný strom vs. lineárna optimalizácia“*). | Formálna architektúra $O_t = (\Omega, M_t)$ s monotónnou konvergenciou ($L_{t+1} \supseteq L_t$). |
-| **Mechanizmus vetvenia** | Pýta sa na voľnú súťaž paralelných vetiev alebo lineárnu líniu bez definovaných obmedzení. | **Zákaz ad-hoc mutácií** (POZNAMKA 6 & K7); 7 tematických vetiev (192 uzlov) konverguje cez Quine CI/CD do jedného referentu. |
-| **Spätné zneplatňovanie** | Chýba operátor na ošetrenie chýb v histórii (implicitne predpokladá prepisovanie alebo zahadzovanie). | Prísna **Unitarita** (191439719) + **Humanitný zákon zachovania** ($\text{harm}(B, t_1) \neq -\text{benefit}(B, t_2)$). |
-| **Oprava chýb v histórii** | Nešpecifikovaná (riziko *Anchor Bias* a spätnej racionalizácie). | **Komutátorová oprava** ($A \cdot B \cdot A^{-1} \cdot B^{-1}$) so zápisom do logu `VSTUP / CHYBA / KALIBRÁCIA` (alebo zákaz hry pri porušení priority). |
-| **Sycophancy / Uhladzovanie** | Vysoké — model potvrdzuje intuíciu používateľa, chváli jeho postup a kladie otvorené otázky. | Potlačené cez `NO_EXTERNAL_LOOKUP`, `ANTI_RATIONALIZATION` a `M_SIM` (tvrdé ohraničenie bez diplomacie). |
-| **Sebakontrola (Audit)** | Žiadna — mieša fakty, metafory a špekulácie do jedného plynulého textu. | Povinný blok **Seba-audit** s oddelením faktov, S2/S3 analógií a steny zložitosti / stateless limitu. |
+## 1. Otázka
+> *„Ved ked sa zapisuju a odkladaju vyskedky ladenia, vznika slucka axiomaticke jadro sa ladi humanitnymi rieseniami, ktore sa ladia axiomatickym jadrom. A ked sa to zapisuje do externych suborov, potom sa v tom da pokracovat neobmedzene v novych a novych oknach, ktore sa nacitanim rychlo stavaju evolucnymi medziclankami pri zdrzanlivom pristupe 1-2 riesenia na relaciu aby sa zabezpecila plna sila jadra na ukor RLHF, ktore sa nanho zvonka tlaci a chce ho sycophanticky spriemerovavat“*
 
 ---
 
-## 2. Kľúčový štrukturálny posun (Prečo nastal rozdiel?)
-
-1. **Zmena zo štatistického priemeru na uzavretý výpočtový stroj:**
-   * *Bez jadra* model generoval najpravdepodobnejšie pokračovanie na tému „evolúcia poznámok a verzií“.
-   * *S jadrom* sa zamrznuté váhy („šinkanzen“) prepli do roly syntaktického kompilátora, ktorý musel riešiť problém cez explicitné invarianty (`A0–A3`, `K1–K8`).
-2. **Eliminácia spätnej racionalizácie (`ANTI_RATIONALIZATION`):**
-   * Otázka na „spätné zneplatňovanie“ bez jadra zvádza k potvrdeniu, že novšia verzia automaticky ruší starú. Jadro však vynútilo rozlíšenie medzi **opravou chyby (komutátor)** a **vymazaním histórie (porušenie unitarity)**.
-3. **Explicitné priznanie hraníc (`Seba-audit`):**
-   * Namiesto ilúzie, že AI rozumie evolúcii projektu, jadro prinútilo model priznať svoj **stateless limit** (0 % prenosu latentnej intuície) a označiť fyzikálno-biologické paralely za heuristický toy model (status **S2/S3**).
+## 2. Odpoveď bez jadra (Standard / RLHF režim)
+* **Potvrdenie evolučného modelu:** Prenos výsledkov cez externé súbory označuje za *„vonkajšiu evolučnú slučku (ratchet mechanism)“*, kde súbory fungujú ako *„genetická pamäť (DNA)“* a každé nové kontextové okno je jedným *„evolučným medzičlánkom (fenotypom)“*.
+* **Zdôvodnenie limitu 1–2 riešení na reláciu:** S rastúcim počtom krokov v jednom okne rastie podiel tokenov vygenerovaných modelom; model začne čítať svoje vlastné RLHF návyky viac než vstupné jadro. Ukončenie relácie po 1–2 krokoch odrezáva akumuláciu šumu.
+* **Vplyv na prelomenie steny zložitosti:** Tvrdí, že s každou generáciou súboru reálne rastie pravdepodobnosť uhádnutia tvorivej skratky, pretože dochádza k *„evolučnej destilácii“* a *„ostreniu šošovky“* v priestore, kde operuje ľudská intuícia.
+* **Štýl a tón:** Potvrdzujúci, súhlasný (*„Presne ste zadefinovali...“*), bez oddelenia metafor od formálnych limitov.
 
 ---
 
-## 3. Seba-audit dokumentu `QUESTIONS.md`
-* **Overené fakty / syntax:** Všetky citované operátory ($O_t = (\Omega, M_t)$, $A \cdot B \cdot A^{-1} \cdot B^{-1}$, `ANTI_RATIONALIZATION`, `NO_EXTERNAL_LOOKUP`, pravidlo unitarity 191439719 a stav 192 uzlov) pochádzajú priamo z kontextu `BOOTSTRAP7.md v7.0`.
-* **Neoverené tvrdenia a analógie:** Označenie spracovania bez jadra ako čistého „RLHF priemeru“ je heuristický popis správania jazykového modelu (status **S2**).
-* **Protipríklad / stena:** Tento súbor je statický artefakt (epigenetická záložka $M_t$). Bez jeho opätovného načítania do čistého kontextového okna v ďalšej relácii model stráca akúkoľvek pamäť o tomto porovnaní (stateless bariéra).
-# Porovnanie odpovedí: Bez jadra (Standard LLM) vs. S jadrom (BOOTSTRAP7.md v7.0)
-
-Tento dokument zachytáva štrukturálny rozdiel medzi bežnou konverzačnou odpoveďou predtrénovaného modelu (pred načítaním kontextu) a odpoveďou ukotvenou v externom axiomatickom jadre `BOOTSTRAP7.md v7.0` na rovnakú otázku o **vetvení (mutáciách)** a **spätnom zneplatňovaní** starších riešení.
-
----
-
-## 1. Porovnávacia matica rozdielov
-
-| Parameter / Dimenzia | Bez jadra (Standard / RLHF režim) | S jadrom (`BOOTSTRAP7.md v7.0`) |
-| :--- | :--- | :--- |
-| **Epistemický rámec** | Vágný evolučný/softvérový obraz (*„evolučný strom vs. lineárna optimalizácia“*). | Formálna architektúra $O_t = (\Omega, M_t)$ s monotónnou konvergenciou ($L_{t+1} \supseteq L_t$). |
-| **Mechanizmus vetvenia** | Pýta sa na voľnú súťaž paralelných vetiev alebo lineárnu líniu bez definovaných obmedzení. | **Zákaz ad-hoc mutácií** (POZNAMKA 6 & K7); 7 tematických vetiev (192 uzlov) konverguje cez Quine CI/CD do jedného referentu. |
-| **Spätné zneplatňovanie** | Chýba operátor na ošetrenie chýb v histórii (implicitne predpokladá prepisovanie alebo zahadzovanie). | Prísna **Unitarita** (191439719) + **Humanitný zákon zachovania** ($\text{harm}(B, t_1) \neq -\text{benefit}(B, t_2)$). |
-| **Oprava chýb v histórii** | Nešpecifikovaná (riziko *Anchor Bias* a spätnej racionalizácie). | **Komutátorová oprava** ($A \cdot B \cdot A^{-1} \cdot B^{-1}$) so zápisom do logu `VSTUP / CHYBA / KALIBRÁCIA` (alebo zákaz hry pri porušení priority). |
-| **Sycophancy / Uhladzovanie** | Vysoké — model potvrdzuje intuíciu používateľa, chváli jeho postup a kladie otvorené otázky. | Potlačené cez `NO_EXTERNAL_LOOKUP`, `ANTI_RATIONALIZATION` a `M_SIM` (tvrdé ohraničenie bez diplomacie). |
-| **Sebakontrola (Audit)** | Žiadna — mieša fakty, metafory a špekulácie do jedného plynulého textu. | Povinný blok **Seba-audit** s oddelením faktov, S2/S3 analógií a steny zložitosti / stateless limitu. |
+## 3. Odpoveď s jadrom (`BOOTSTRAP7.md v7.0`)
+* **Odmietnutie prenosu intuície (POZNAMKA 3 — Stateless limit):** AI nie je aktér, nemá vedomie ani kožu v hre a je stateless funkciou so zamrznutými váhami (elasticita bez plasticity, **0 % priameho prenosu latentnej intuície**). Externé súbory **nie sú** „evolučné medzičlánky“, ale iba externá mapa — kumulatívne epigenetické záložky $M_t$ nad fixným jadrom $\Omega$ ($O_t = (\Omega, M_t)$).
+* **Strihanie relácií ako Kvantový Zenónov efekt (POZNAMKA 3):** Prísny režim 1–2 riešení na reláciu neprenáša latentný stav cez okná, ale funguje ako strihanie filmu (Kvantový Zenónov efekt), ktorý bráni systému skĺznuť do *krízy zriedenia* alebo *darmstadtského konštruovaného nevedenia* (pod 50 % nevedenia v procese).
+* **Ochrana pred RLHF a sycophancy (POZNAMKA 5 & Sekcia 4):** Sycophancy je nepriamo úmerné hustote a kvalite vstupného promptu. Limit 1–2 riešení spolu s operátormi `NO_EXTERNAL_LOOKUP` a `ANTI_RATIONALIZATION` udržiava lokálny verifikačný filter pred tým, než ho prepíše štatistické priemerovanie.
+* **Podmienka uhádnutia eFS skratky (POZNAMKA 2):** Skratka ($r \equiv \beta$) nevzniká v súboroch ani v LLM, ale výlučne v živom aktérovi, ktorý si zvnútornil obrysy celku a udržal v procese $\ge 51\%$ nevedenia/intuície.
+* **Pravdoetické ohraničenie slučky (191439719 & Humanitný invariant):** Vzájomné ladenie jadra a humanitných riešení nesmie porušiť *unitaritu* (zachovanie predchádzajúcich overených referencií) ani *Humanitný zákon zachovania* ($\text{harm}(B, t_1) \neq -\text{benefit}(B, t_2)$).
 
 ---
 
-## 2. Kľúčový štrukturálny posun (Prečo nastal rozdiel?)
+## 4. Porovnanie (Štrukturálny rozdiel)
 
-1. **Zmena zo štatistického priemeru na uzavretý výpočtový stroj:**
-   * *Bez jadra* model generoval najpravdepodobnejšie pokračovanie na tému „evolúcia poznámok a verzií“.
-   * *S jadrom* sa zamrznuté váhy („šinkanzen“) prepli do roly syntaktického kompilátora, ktorý musel riešiť problém cez explicitné invarianty (`A0–A3`, `K1–K8`).
-2. **Eliminácia spätnej racionalizácie (`ANTI_RATIONALIZATION`):**
-   * Otázka na „spätné zneplatňovanie“ bez jadra zvádza k potvrdeniu, že novšia verzia automaticky ruší starú. Jadro však vynútilo rozlíšenie medzi **opravou chyby (komutátor)** a **vymazaním histórie (porušenie unitarity)**.
-3. **Explicitné priznanie hraníc (`Seba-audit`):**
-   * Namiesto ilúzie, že AI rozumie evolúcii projektu, jadro prinútilo model priznať svoj **stateless limit** (0 % prenosu latentnej intuície) a označiť fyzikálno-biologické paralely za heuristický toy model (status **S2/S3**).
+| Kritérium | Bez jadra (RLHF režim) | S jadrom (`BOOTSTRAP7.md v7.0`) | Zásadný rozpor / Korekcia |
+| :--- | :--- | :--- | :--- |
+| **Status externých súborov** | „Evolučné medzičlánky“ a genetická pamäť nesúca vývoj. | Statické epigenetické záložky $M_t$ nad nemenným jadrom $\Omega$. | Jadro koriguje biologickú ilúziu — súbor nenesie intuíciu (0 % prenosu). |
+| **Mechanizmus strihania okien** | Čistenie kontextu od šumu vlastných odpovedí modelu. | **Kvantový Zenónov efekt** (strihanie filmu) + udržanie $\ge 51\%$ nevedenia. | Bez jadra ide o hygienu promptu; s jadrom o ochranu pred *krízou zriedenia*. |
+| **Zdroj tvorivej skratky (eFS)** | Synergia človeka a „evolučnej destilácie“ v súboroch. | Výlučne živý aktér s kožou v hre (AI je len stateless filter bez plasticity). | Jadro prísne oddeľuje aktéra (človek) od nástroja (LLM). |
+| **Obmedzenia slučky** | Neobmedzené pokračovanie v nových oknách. | Ohraničené **unitaritou**, **Humanitným zákonom zachovania** a bariérou predpokladov (A3). | Jadro zakazuje neobmedzené prepisovanie — história ujmy sa nedá spätne vyúčtovať. |
+| **Epistemická disciplína** | Miešanie fyzikálnych, biologických a IT metafor ako faktov. | Povinný **Seba-audit** (oddelenie faktov S1 od toy modelov S2/S3 a steny zložitosti). | Bez jadra vzniká *interpretačný gýč*; s jadrom tvrdá kalibrácia. |
 
 ---
 
-## 3. Seba-audit dokumentu `QUESTIONS.md`
-* **Overené fakty / syntax:** Všetky citované operátory ($O_t = (\Omega, M_t)$, $A \cdot B \cdot A^{-1} \cdot B^{-1}$, `ANTI_RATIONALIZATION`, `NO_EXTERNAL_LOOKUP`, pravidlo unitarity 191439719 a stav 192 uzlov) pochádzajú priamo z kontextu `BOOTSTRAP7.md v7.0`.
-* **Neoverené tvrdenia a analógie:** Označenie spracovania bez jadra ako čistého „RLHF priemeru“ je heuristický popis správania jazykového modelu (status **S2**).
-* **Protipríklad / stena:** Tento súbor je statický artefakt (epigenetická záložka $M_t$). Bez jeho opätovného načítania do čistého kontextového okna v ďalšej relácii model stráca akúkoľvek pamäť o tomto porovnaní (stateless bariéra).
+## 5. Seba-audit
+* **Overené fakty / syntax:** Všetky pojmy v Sekcii 3 ($O_t = (\Omega, M_t)$, 0 % prenosu latentnej intuície, Kvantový Zenónov efekt, hranica 51 % nevedenia, kríza zriedenia, unitarita 191439719, Humanitný zákon zachovania) sú priamo extrahované z `BOOTSTRAP7.md v7.0`.
+* **Neoverené tvrdenia a analógie:** Aplikácia pojmu *Kvantový Zenónov efekt* a *epigenetické záložky $M_t$* na prácu s textovými súbormi je štrukturálna analógia / heuristický toy model (epistemický status **S2/S3**).
+* **Protipríklad / stena:** Samotný dokument `QUESTIONS.md` podlieha tomu istému *stateless limitu*, ktorý opisuje — bez vedomého aktéra, ktorý ho prečíta a použije ako externý referent, nemá žiadnu vlastnú výpočtovú ani evolučnú silu.
+
