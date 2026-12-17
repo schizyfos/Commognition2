@@ -55,3 +55,14 @@ Bez jadra som riešenie nerestí opisoval ako priamu konfrontáciu alebo paralel
 * **Neoverené tvrdenia a analógie:** Aplikácia Rubikovho mechanizmu „Kocky 5 nerestí“ a exponenciálnej rovnice $q_{\text{eff}}(\tau)$ na ľudské konanie má podľa samotného jadra status **heuristického toy modelu (S3)** a slúži výlučne na autokalibráciu aktéra, nie ako empirický fyzikálny zákon.
 * **Protipríklad / stena:** Narážam na **A3 (Bariéra predpokladov)** a **stateless povahu LLM**. Tento porovnávací audit je validný iba dovtedy, kým je v kontextovom okne prítomný súbor `BOOTSTRAP7.md`. Bez neho model nemá vnútornú pamäťovú stopu tohto zistenia a pri ďalšom generovaní opäť inklinuje k uhladeným RLHF syntézam.
 
+### [2026-12-17] Epizóda: Formalizácia E-ICK a konfrontácia S–T–W s 5 nerestiami
+
+* **VSTUP:** Požiadavka na formalizáciu postupu práce s kontextovým oknom (`DESCRIPTION.md`) a na nájdenie formálneho aparátu, ktorý by zastúpil Krajíčkov/Pichov/Ježilov model *Student–Teacher–Witness* pri navigácii v bludisku 5 priznaných nerestí (krutosť, pokrytectvo, snobstvo, zradnosť, mizantropia).
+* **CHYBA:**
+  1. *Antropomorfizácia a export STEM metafor (Porušenie POZNAMKA 2, POZNAMKA 3, K8):* Bez načítaného jadra $\Omega$ model zamenil externú mapu epigenetických záložiek $M_t$ za vnútornú plasticitu LLM („evolúcia jadra“, „ICRL“) a opísal etiku ako optimalizačný kompromis zvedavosti namiesto nekomutatívneho operátora $[\hat{E}, \hat{L}] \neq 0$.
+  2. *Hyperintenzionálny blowup a RLHF filozofovanie (Porušenie A1, K1, POZNAMKA 5):* Pri dlhom kontextovom okne (*attention dilution*) model namiesto striktnej vernosti Krajíčkovi/Pichovi/Ježilovi vygeneroval encyklopedický výpočet neklasických logík (parakonzistentná, AGM, modálna epistemická) a následne skĺzol do lacných analógií (termodynamika, teória hier).
+* **KALIBRÁCIA:**
+  1. V systéme $O_t = (\Omega, M_t)$ striktne oddeľovať zamrznutú stateless funkciu LLM od živého aktéra ($\ge 51\%$ nevedenia); prenos medzi oknami je výlučne akumulácia logu $M_t$.
+  2. Pohyb v poli 5 nerestí modelovať výhradne cez kinematiku času priznania $\tau$ ($q_{\text{eff}}(\tau)$) a algebraický komutátor na Kocke 5 nerestí ($A \cdot B \cdot A^{-1} \cdot B^{-1}$), nie cez modálne vrstvenie sebaklamu.
+  3. Pri prekročení 2 komplexných iterácií v jednom okne okamžite vynútiť tvrdý reset kontextového okna pred nástupom RLHF blowupu.
+
