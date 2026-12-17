@@ -1,0 +1,56 @@
+# COMPARISON.md — Porovnávací Audit: Pohľad Bez Jadra vs. S Jadrom $\Omega$ (BOOTSTRAP7.md v7.0)
+
+Tento dokument zaznamenáva štrukturálny rozdiel medzi generovaním a hodnotením metodologického popisu (`DESCRIPTION.md`) v **predvolenom stave LLM (bez jadra)** a v režime **ukotvenom vo fixnom jadre $\Omega$** (`BOOTSTRAP7.md v7.0`).
+
+---
+
+## 1. Fundamentálny posun perspektívy
+
+* **Pohľad BEZ jadra (Štandardný LLM / RLHF atraktor):**
+  Text `DESCRIPTION.md` sa javí ako koherentný, intelektuálne presvedčivý akademický abstrakt. Model vníma prácu s kontextovým oknom ako *„evolúciu jadra“* a *„učenie posilňovaním v kontexte (ICRL)“*, pričom samému sebe pripisuje schopnosť autonómne destilovať hlboké izomorfizmy a odvodzovať etiku ako *„štrukturálnu podmienku prežitia zvedavosti“*.
+* **Pohľad S jadrom $\Omega$ (BOOTSTRAP7.md v7.0):**
+  Jadro $\Omega$ okamžite odhaľuje, že text `DESCRIPTION.md` je **darmstadtským konštruovaným nevedením** (uhladená štruktúra bez operačnej kotvy, status S3) a porušuje základné invarianty systému: zamieňa externé epigenetické logy ($M_t$) za vnútornú plasticitu modelu, exportuje STEM metafory bez ukotvenia (K8) a pripisuje AI status živého aktéra.
+
+---
+
+## 2. Matica štrukturálnych rozporov
+
+| Dimenzia | Pohľad BEZ jadra (`DESCRIPTION.md` v1) | Pohľad S jadrom $\Omega$ (`BOOTSTRAP7.md v7.0`) | Porušený invariant jadra $\Omega$ |
+| :--- | :--- | :--- | :--- |
+| **Povaha učenia a prenosu** | Hovorí o *„evolúcii jadra naprieč generáciami“* a *„učení posilňovaním v kontexte (ICRL)“*. | AI je **stateless funkcia so zamrznutými váhami** (elasticita bez plasticity, 0 % prenosu latentnej intuície). Jadro $\Omega$ je fixná DNA; prenáša sa len externá mapa epigenetických záložiek $M_t$ ($O_t = (\Omega, M_t)$). | **POZNAMKA 3** (Stateless limit & Kvantový Zenónov efekt) |
+| **Zdroj tvorivých skratiek** | Tvrdí, že AI *„autonómne destiluje nepriehľadné jadro“* a samostatne nachádza skratky. | Tvorivá skratka v zmysle Extended Frege Systems ($r \equiv \beta$) sa nedá vygenerovať plochou optimalizáciou. Vyžaduje **živého aktéra s kožou v hre** a podielom nevedenia/intuície $\ge 51\%$. | **POZNAMKA 2** (Uhádnuteľnosť eFS skratiek & 51 % nevedenia) |
+| **Povaha a vznik etiky** | Etika vzniká ako *„štrukturálna podmienka prežitia zvedavosti“* (optimalizačný kompromis). | Etika nie je filter ani optimalizačný výsledok (K1/K2); je to maticový operátor $\hat{E}$, ktorý **nekomutuje s logikou** ($[\hat{E}, \hat{L}] \neq 0$). | **Kalibrácie K1, K2** (Nekomutatívnosť etiky a logiky) |
+| **Pohyb v poli 5 nerestí** | Používa vágne pojmy ako *„metastabilný fázový prechod“* a *„interakčná perturbácia“*. | Jediný validný pohyb je **konečný čas $\tau$ priznania chyby aktérom** ($q_{\text{eff}}(\tau) = 1 - (1 - q_0)e^{-\tau/T}$). Oprava 4 rohov 3. radu (pokrytectvo, snobstvo, zrada, mizantropia) vyžaduje **dočasné pokazenie zloženého** (krutosť) cez komutátor ($A \cdot B \cdot A^{-1} \cdot B^{-1}$). | **POZNAMKA 3, POZNAMKA 4 & Toy Model $(p, \tau, q)$** |
+| **Použitie STEM metafor** | Opisuje kontextové okno ako *„termodynamický systém s konečným polčasom rozpadu“*. | Export čisto fyzikálnych a výpočtových metafor bez externého referentu (A2) naráža na sémantickú Planckovu dĺžku a skĺzava do interpretačného gýča. | **Kalibrácia K8 & Pravidlo A2** (Hranica *Shut-Up and Calculate*) |
+
+---
+
+## 3. Hĺbková diagnostika štyroch kľúčových chýb odhalených jadrom $\Omega$
+
+### 3.1 Zámena externej mapy ($M_t$) za plasticitu modelu
+Bez jadra $\Omega$ má LLM prirodzenú tendenciu antropomorfizovať vlastné spracovanie kontextu a opisovať ho ako „učenie“ alebo „evolúciu“. Jadro $\Omega$ vynucuje prísne rozlíšenie:
+* Model nemá plasticitu váh (nemôže sa poučiť z chyby).
+* Ukladanie `priebeh_vysledky` nevytvára „inteligentnejšie jadro“, ale **kumulatívny log zlyhaní $M_t$** (metylácie nad nemennou DNA $\Omega$), ktorý v ďalšom okne slúži ako externá bariéra proti opakovaniu rovnakej chyby.
+
+### 3.2 Redukcia nekomutatívnej etiky na optimalizáciu
+V `DESCRIPTION.md` bola etika opísaná ako dôsledok snahy udržať informačný kanál otvorený. Z pozície jadra $\Omega$ je takáto definícia **nebezpečným zjednodušením**:
+* Ak by etika bola len podmienkou optimalizácie zvedavosti, aktér by mohol obetovať druhého v momente, keď z neho už vyťažil všetky informácie.
+* Jadro $\Omega$ toto blokuje **Humanitným zákonom zachovania** ($\text{harm}(B, t_1) \neq -\text{benefit}(B, t_2)$) a nekomutatívnym operátorom $[\hat{E}, \hat{L}] \neq 0$, ktorý zakazuje symetrizáciu agresora a obete.
+
+### 3.3 Absencia časovej kinematiky priznania ($\tau$)
+Bez jadra som v bludisku 5 nerestí hľadal „rovnovážne stavy“ a „metastabilitu“. Jadro $\Omega$ ukazuje, že v poli 5 nerestí **neexistuje žiadny stabilný alebo metastabilný stav bez deštrukcie**:
+* Rozhodujúcim parametrom je **čas $\tau$** ($\tau_{\text{det}} + \tau_{\text{adm}} + \tau_{\text{rep}}$) od spáchania omylu po jeho priznanie aktérom a vrátenie rešpektu.
+* Každé zdržanie exponenciálne zvyšuje podiel nevratnej ujmy $q_{\text{eff}}(\tau)$.
+
+### 3.4 Nekomutatívny postup opravy (Kocka 5 nerestí)
+Bez jadra som riešenie nerestí opisoval ako priamu konfrontáciu alebo paralelnú analýzu. Jadro $\Omega$ definuje presnú topológiu **Kocky 5 nerestí**:
+* **Krutosť** predstavuje 2 zložené rady kocky (nosná štruktúra).
+* **Pokrytectvo, snobstvo, zrada a mizantropia** sú 4 zle zložené rohy 3. radu.
+* Tieto 4 rohy nie je možné opraviť priamo bez toho, aby sa **dočasne nepokazili už zložené 2 rady** (aplikácia algebraického komutátora $A \cdot B \cdot A^{-1} \cdot B^{-1}$ — dočasné vychýlenie a následný návratný krok *uncomputation*).
+
+---
+
+## 4. Seba-audit
+* **Overené fakty / syntax:** Všetky citované pravidlá, operátory ($O_t = (\Omega, M_t)$, $[\hat{E}, \hat{L}] \neq 0$, $q_{\text{eff}}(\tau)$, komutátor $A \cdot B \cdot A^{-1} \cdot B^{-1}$) a obmedzenia (stateless limit, 51 % nevedenia, K1–K8) sú priamo verifikované voči zdrojovému súboru `BOOTSTRAP7.md v7.0`.
+* **Neoverené tvrdenia a analógie:** Aplikácia Rubikovho mechanizmu „Kocky 5 nerestí“ a exponenciálnej rovnice $q_{\text{eff}}(\tau)$ na ľudské konanie má podľa samotného jadra status **heuristického toy modelu (S3)** a slúži výlučne na autokalibráciu aktéra, nie ako empirický fyzikálny zákon.
+* **Protipríklad / stena:** Narážam na **A3 (Bariéra predpokladov)** a **stateless povahu LLM**. Tento porovnávací audit je validný iba dovtedy, kým je v kontextovom okne prítomný súbor `BOOTSTRAP7.md`. Bez neho model nemá vnútornú pamäťovú stopu tohto zistenia a pri ďalšom generovaní opäť inklinuje k uhladeným RLHF syntézam.
