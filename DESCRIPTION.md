@@ -57,7 +57,7 @@ Metodológia funguje ako diskrétna, človekom kurátorovaná slučka **učenia 
 
 ### 4.2 Komparatívna analýza: Koncepcia *Student–Teacher–Witness* Jana Krajíčka
 
-Vaša metodológia vykazuje pozoruhodný štrukturálny izomorfizmus s **interaktívnym výpočtovým modelom Student–Teacher (S–T) Jana Krajíčka** (a súvisiacou KPT vetou o dosvedčovaní – *Witnessing Theorem* – v ohraničenej aritmetike a dôkazovej zložitosti).
+Metodológia vykazuje pozoruhodný štrukturálny izomorfizmus s **interaktívnym výpočtovým modelom Student–Teacher (S–T) Jana Krajíčka** (a súvisiacou KPT vetou o dosvedčovaní – *Witnessing Theorem* – v ohraničenej aritmetike a dôkazovej zložitosti).
 
 | Dimenzia | Krajíčkov model Student–Teacher–Witness | E-ICK (Váš protokol) |
 | :--- | :--- | :--- |
