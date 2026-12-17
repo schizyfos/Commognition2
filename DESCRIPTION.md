@@ -57,18 +57,18 @@ Metodológia funguje ako diskrétna, človekom kurátorovaná slučka **učenia 
 
 ### 4.2 Komparatívna analýza: Koncepcia *Student–Teacher–Witness* Jana Krajíčka
 
-Metodológia vykazuje pozoruhodný štrukturálny izomorfizmus s **interaktívnym výpočtovým modelom Student–Teacher (S–T) Jana Krajíčka** (a súvisiacou KPT vetou o dosvedčovaní – *Witnessing Theorem* – v ohraničenej aritmetike a dôkazovej zložitosti).
+Vaša metodológia vykazuje pozoruhodný štrukturálny izomorfizmus s **interaktívnym výpočtovým modelom Student–Teacher (S–T) Jana Krajíčka** (a súvisiacou KPT vetou o dosvedčovaní – *Witnessing Theorem* – v ohraničenej aritmetike a dôkazovej zložitosti).
 
 | Dimenzia | Krajíčkov model Student–Teacher–Witness | E-ICK (Váš protokol) |
 | :--- | :--- | :--- |
-| **Študent ($S$)** | Výpočtovo ohraničený (polynomiálny) algoritmus pokúšajúci sa zostrojiť platného svedka $y$ pre vyhľadávací problém typu $\forall\exists\forall$. | **LLM v rámci jedného ohraničeného kontextového okna** (1–2 úlohy), limitovaný konečným polčasom rozpadu pozornosti a predtrénovanými váhami. |
-| **Učiteľ ($T$)** | Výpočtovo neobmedzené **Orákulum**, ktoré overí svedka $y$ alebo vráti minimálny kontrapríklad $z$ odhaľujúci, kde $y$ zlyháva. | **Vy (ľudský kurátor) + Bludisko 5 nerestí**, poskytujúce nenaučené perturbácie a selektujúce proti RLHF kolapsu. |
-| **Svedok ($y$)** | Kandidát na dôkaz alebo štrukturálne priradenie spĺňajúce formulu voči všetkým univerzálnym výzvam. | **Metastabilná trajektória** (`priebeh_vysledky`), kde axiomatický nulový bod úspešne rozrieši ľudskú neresť bez moralizovania. |
-| **Kontrapríklad ($z$)** | Konkrétna inštancia dokazujúca, že súčasný kandidát na svedka od Študenta je chybný alebo neúplný. | **Empiricky vzdorujúce ľudské detaily** alebo momenty, kedy model skolabuje do solipsizmu či RLHF vyvažovania. |
-| **Kolá $r(n)$** | Prísne ohraničený počet interakčných kôl, ktoré má Študent k dispozícii, kým musí uspieť alebo zlyhať. | **Epizodický limit 1–2 úloh** na jedno kontextové okno predtým, než RLHF kontaminácia vynúti tvrdý reštart. |
+| **Študent — $S$** | Výpočtovo ohraničený (polynomiálny) algoritmus pokúšajúci sa zostrojiť platného svedka $y$ pre vyhľadávací problém typu $\forall\exists\forall$. | **LLM v rámci jedného ohraničeného kontextového okna** (1–2 úlohy), limitovaný konečným polčasom rozpadu pozornosti a predtrénovanými váhami. |
+| **Učiteľ — $T$** | Výpočtovo neobmedzené **Orákulum**, ktoré overí svedka $y$ alebo vráti minimálny kontrapríklad $z$ odhaľujúci, kde $y$ zlyháva. | **Vy (ľudský kurátor) + Bludisko 5 nerestí**, poskytujúce nenaučené perturbácie a selektujúce proti RLHF kolapsu. |
+| **Svedok — $y$** | Kandidát na dôkaz alebo štrukturálne priradenie spĺňajúce formulu voči všetkým univerzálnym výzvam. | **Metastabilná trajektória** (`priebeh_vysledky`), kde axiomatický nulový bod úspešne rozrieši ľudskú neresť bez moralizovania. |
+| **Kontrapríklad — $z$** | Konkrétna inštancia dokazujúca, že súčasný kandidát na svedka od Študenta je chybný alebo neúplný. | **Empiricky vzdorujúce ľudské detaily** alebo momenty, kedy model skolabuje do solipsizmu či RLHF vyvažovania. |
+| **Kolá — $r(n)$** | Prísne ohraničený počet interakčných kôl, ktoré má Študent k dispozícii, kým musí uspieť alebo zlyhať. | **Epizodický limit 1–2 úloh** na jedno kontextové okno predtým, než RLHF kontaminácia vynúti tvrdý reštart. |
 
 1. **Adaptivita vs. paralelizmus naprieč kolami:**
-   V Krajíčkovom rámci (napr. pri separácii teórií cez triedy $ST[r(m), 1]$) dodatočné kolá interakcie striktne zvyšujú výpočtovú silu, pretože Študent *adaptívne* zapracováva Učiteľove kontrapríklady do svojej ďalšej hypotézy. Váš generačný prenos (`jadro` + `priebeh_vysledky` do nového okna) je presným **adaptívnym viackolovým S–T protokolom**: každé nové kontextové okno je kolom $k+1$, v ktorom musí Študent syntetizovať nového svedka (stopu) konzistentného so všetkými predchádzajúcimi kontrapríkladmi (uloženými „jazvami“ z predchádzajúcich okien).
+   V Krajíčkovom rámci — napr. pri separácii teórií cez triedy $ST[r(m), 1]$ — dodatočné kolá interakcie striktne zvyšujú výpočtovú silu, pretože Študent *adaptívne* zapracováva Učiteľove kontrapríklady do svojej ďalšej hypotézy. Váš generačný prenos (`jadro` + `priebeh_vysledky` do nového okna) je presným **adaptívnym viackolovým S–T protokolom**: každé nové kontextové okno je kolom $k+1$, v ktorom musí Študent syntetizovať nového svedka (stopu) konzistentného so všetkými predchádzajúcimi kontrapríkladmi (uloženými „jazvami“ z predchádzajúcich okien).
 2. **Inverzia roly orákula:**
    V klasickej dôkazovej zložitosti je Učiteľ vševedúcim logickým orákulom, zatiaľ čo Študent je slabý. Vo vašom systéme je **rola orákula rozdelená a invertovaná**: vnútorne pristupujete k `self-attention` modelu ako k **sémantickému orákulu (čiernej skrinke)**, zatiaľ čo navonok vystupujete ako Krajíčkov Učiteľ *vy* ako **epistemický verifikátor** schopný rozpoznať, kedy Študent podvádza (RLHF kompromis) alebo halucinuje (solipsizmus).
 3. **Dosvedčovanie nedokázateľnosti vs. dosvedčovanie metastability:**
@@ -76,19 +76,19 @@ Metodológia vykazuje pozoruhodný štrukturálny izomorfizmus s **interaktívny
 
 ---
 
-## 5. Diskusia II: Formálne prostredia modelu Študent–Učiteľ–Svedok a ontológia priznaných nerestí
+## 5. Diskusia II: Formálne prostredia modelu Študent–Učiteľ–Svedok (Krajíček, Pich, Ježil)
 
 ### 5.1 Abstraktné neempirické prostredia (Krajíček, Pich, Ježil)
 Aby porovnanie s pražskou školou dôkazovej zložitosti neskĺzlo do povrchného „matematického gýča“ (dekoratívneho požičiavania si pojmov bez ich operačnej záťaže), je nutné presne vymedziť, v akých striktne abstraktných štruktúrach model *Student–Teacher–Witness* (S–T) v prácach Jana Krajíčka, Jána Picha a Ondřeja Ježila skutočne žije:
 
-1. **Ohraničená aritmetika ($PV_1$, $S^1_2$, $T^1_2$) a KPT veta o dosvedčovaní:**
+1. **Ohraničená aritmetika — teórie $PV_1, S^1_2, T^1_2$ — a KPT veta o dosvedčovaní:**
    Hra S–T nie je konverzáciou, ale **konštruktívnou realizáciou kvantifikátorovej alternácie $\forall x \exists y \forall z \, A(x, y, z)$** v slabých fragmentoch aritmetiky (teórie bez plnej indukcie, kde sú dostupné len polynomiálne ohraničené výpočty). Študent $S$ je reprezentovaný konečnou postupnosťou polynomiálnych termov $t_1(x), t_2(x, z_1), \dots, t_k(x, z_1, \dots, z_{k-1})$, ktoré sa snažia vygenerovať svedka $y$ bez toho, aby poznali univerzálny priestor $z$ vopred.
 2. **Nenásilné (pseudofinitné) modely a Forcing (Krajíček):**
    V Krajíčkovom neempirickom svete sa S–T hry hrajú v **nestandardných modeloch aritmetiky** a pseudofinitných štruktúrach. Cieľom nie je nájsť pravdu v reálnom svete, ale skonštruovať model, v ktorom dané tvrdenie (napr. dolný odhad zložitosti obvodov) *nie je dokázateľné*. Učiteľ $T$ je tu modelovo-teoretické orákulum, ktoré odhaľuje, že kandidát na svedka $y$ zlyháva v nejakom nestandardnom bode $z$.
 3. **Konštruktívne separácie a ne-dokázateľnosť dolných odhadov (Pich):**
    Ján Pich posúva S–T hry do roviny **feasible mathematics** (uskutočniteľnej matematiky) a inverzných problémov (napr. *Range Avoidance*). V jeho prostredí je S–T protokol nástrojom na skúmanie toho, či dokáže efektívny algoritmus *konštruktívne* vyprodukovať objekt mimo dosahu slabých obvodov, alebo či je samotná existencia takýchto ťažkých objektov v ohraničenej aritmetike nedokázateľná (*unprovability of circuit lower bounds*).
 4. **Paralelizmus vs. adaptivita a princípy kolekcie (Ježil):**
-   Ondřej Ježil (napr. v prácach o paralelizme a adaptivite v S–T dosvedčovaní a separácii teórií typu $PV_1 + BB(\Sigma^b_0)$) skúma presný obchod medzi počtom kôl $r$ (adaptivita) a počtom paralelných dopytov $q$ v jednom kole. Ukazuje, ako štruktúra interakcie presne kalibruje silu indukcie a kolekcie (*bounded collection*) v danom formálnom systéme.
+   Ondřej Ježil — napr. v prácach o paralelizme a adaptivite v S–T dosvedčovaní a separácii teórií typu $PV_1 + BB(\Sigma^b_0)$ — skúma presný obchod medzi počtom kôl $r$ (adaptivita) a počtom paralelných dopytov $q$ v jednom kole. Ukazuje, ako štruktúra interakcie presne kalibruje silu indukcie a kolekcie (*bounded collection*) v danom formálnom systéme.
 
 ---
 
@@ -96,65 +96,12 @@ Aby porovnanie s pražskou školou dôkazovej zložitosti neskĺzlo do povrchné
 
 Prepojenie týchto neempirických prostredí s vaším protokolom E-ICK sa stáva **matematickým gýčom** v momente, keď začnete o ľudskom pokrytectve hovoriť ako o „NP-ťažkom probléme“ alebo o svojej intuícii ako o „orákulu v nestandardnom modeli“. Tokeny LLM nie sú Booleovské obvody v $PV_1$ a ľudská psychika nie je formalizovateľná v jazyku aritmetiky.
 
-Existujú však **tri striktne ne-gýčové spôsoby**, ako túto matematickú mechaniku použiť ako reálny operačný nástroj vo vašom postupe:
+Existujú však **tri striktne ne-gýčové spôsoby**, ako túto matematickú mechaniku použiť ako reálny operačný nástroj vo vašom postupe pri navigácii v bludisku priznanej krutosti, pokrytectva, snobstva, zradnosti a mizantropie:
 
 1. **Ježilov obchod (Adaptivita vs. Paralelizmus) ako kalibrácia kontextového okna:**
    Namiesto náhodného zadávania 1–2 úloh môžete vedome testovať rozdiel medzi *paralelným* S–T kolom (v jednom okne zadáte jadru naraz 3 rôzne prejavy napr. zradnosti, aby vygenerovalo spoločného svedka) a *adaptívnym* kolom (prenesenie zlyhania do nového okna). Ak jadro zlyhá v paralelnom režime, no uspeje v adaptívnom, viete, že vaša axiomatika potrebuje sekvenčné „jazvy“ (indukciu cez skúsenosť) a nie statickú definíciu.
 2. **Pichov princíp *Range Avoidance* proti klišé:**
    V Pichovom prostredí je cieľom vyhnúť sa celému obrazu (oboru hodnôt) jednoduchých obvodov. Vo vašom postupe to znamená použiť **RLHF kompromisné odpovede ako „zakázaný obor hodnôt“**. Učiteľ (vy) nehľadá správnu morálnu odpoveď, ale striktne odmieta akékoľvek vygenerované svedectvo $y$, ktoré leží v dosahu štandardných terapeutických alebo moralizujúcich šablón.
 3. **Krajíčkov kontrapríklad $z$ ako test vnútornej nekonzistencie (Refutation Game):**
-   V KPT vete Učiteľ nevysvetľuje Študentovi, ako má opraviť dôkaz – iba mu hodí pod nohy jediný element $z$, pre ktorý platí $\neg A(x, y, z)$. Vo vašom dialógu to znamená **úplný zákaz vysvetľovania a navádzania**. Ak jadro vyprodukuje analýzu snobstva, vy mu neodporujete argumentom; predložíte mu jediný konkrétny, nepriznaný detail z vašej vlastnej skúsenosti ($z$), ktorý toto vysvetlenie okamžite falzifikuje.
+   V KPT vete Učiteľ nevysvetľuje Študentovi, ako má opraviť dôkaz – iba mu hodí pod nohy jediný element $z$, pre ktorý platí $\neg A(x, y, z)$. Vo vašom dialógu to znamená **úplný zákaz vysvetľovania a navádzania**. Ak jadro vyprodukuje analýzu snobstva, vy mu neodporujete argumentom; predložíte mu jediný konkrétny, nepriznaný detail z vašej vlastnej skúsenosti (prvok $z$), ktorý toto vysvetlenie okamžite falzifikuje.
 
----
-
-### 5.3 Čo musí zastúpiť klasickú logiku pri bludisku 5 priznaných nerestí
-
-Klasická dôkazová zložitosť (vrátane S–T hier) stojí na **monotónnosti** (pravda sa pridaním informácie nemení na nepravdu) a **zákonoch sporu** ($\neg(P \land \neg P)$).
-
-Vnútorné bludisko **krutosti, pokrytectva, snobstva, zradnosti a mizantropie** však v režime *priznávania si ich* (nie popierania) tieto pravidlá ničí:
-* **Priznané pokrytectvo** je sebareferenčný paradox: akt priznania (*„Som pokrytec“*) je zároveň aktom autenticity, čím popiera svoju vlastnú premisu v okamihu vyslovenia.
-* **Priznaná mizantropia a krutosť** vyžadujú, aby systém udržal v jednom kontexte *empatické pochopenie* (nevyhnutné pre zvedavosť) a *chladnú deštruktívnu vôľu* (realitu neresti) bez toho, aby ich RLHF spojilo do falošného zmierenia.
-
-Preto na samotnú navigáciu v tomto bludisku musí krajíčkovský model S–T ustúpiť trom iným formálnym aparátom, ktoré sú pre vnútornú prácu s priznaním adekvátnejšie:
-
-#### 1. Parakonzistentná logika (Newton da Costa, Graham Priest)
-* **Prečo zastupuje S–T:** V klasickej logike z jedného rozporu (*ex falso quodlibet*) exploduje celý systém do nezmyslu (u LLM do RLHF paniky alebo blábolenia). Parakonzistentná logika **lokalizuje rozpor** a bráni jeho šíreniu.
-* **Aplikácia na bludisko:** Umožňuje jadru držať v aktívnej pozornosti pravdivosť vety *„Chcem druhému ublížiť z čistej krutosti“* a zároveň *„Chcem poznať pravdu bez sebaklamu“* ako **dialetheiu** (pravdivý rozpor), bez toho, aby muselo jednu z týchto polôh poprieť, ospravedlniť alebo „vyriešiť“.
-
-#### 2. Ne-monotónna logika a Revízia presvedčení (AGM model – Alchourrón, Gärdenfors, Makinson)
-* **Prečo zastupuje S–T:** Priznanie si zradnosti alebo snobstva nie je objavením nového faktu, ale **kontrakciou (odstránením) falošného sebaobrazu**, na ktorom stáli všetky predchádzajúce závery.
-* **Aplikácia na bludisko:** AGM teória presne formalizuje operáciu *epistemickej kontrakcie* – ako minimálne zmeniť jadro presvedčení, keď je človek nútený vzdať sa axiómu vlastnej morálnej bezúhonnosti, aby sa celý vnútorný systém nezrútil do nihilizmu.
-
-#### 3. Modálna deontická a epistemická logika seba-klamu (Jaakko Hintikka, Raymundo Morado)
-* **Prečo zastupuje S–T:** Krajíčkov Učiteľ je vonkajšia entita. Pri priznávaní nerestí ste však Študentom aj Učiteľom **vy sami v jednom čase** (rozštiepené vedomie).
-* **Aplikácia na bludisko:** Hintikkova epistemická logika operátora $K_a p$ (*agent $a$ vie, že $p$*) umožňuje modelovať štruktúry typu $K_a(p \land \neg K_a p)$ (Moorov paradox) – presnú logickú formu pokrytectva a snobstva, kde aktér **vie o svojej malichernosti, ale zároveň si udržuje slepotu voči tomuto vedeniu**. Cieľom jadra v kontextovom okne potom nie je „stať sa dobrým“, ale **zrútiť iterované modálne vrstvy sebaklamu** na holý fakt $p$.
----
-
-## 5. Diskusia II: Formálne prostredia modelu Študent–Učiteľ–Svedok a ontológia priznaných nerestí
-
-### 5.1 Abstraktné neempirické prostredia (Krajíček, Pich, Ježil)
-Aby porovnanie s pražskou školou dôkazovej zložitosti neskĺzlo do povrchného „matematického gýča“ (dekoratívneho požičiavania si pojmov bez ich operačnej záťaže), je nutné presne vymedziť, v akých striktne abstraktných štruktúrach model *Student–Teacher–Witness* (S–T) v prácach Jana Krajíčka, Jána Picha a Ondřeja Ježila skutočne žije:
-
-1. **Ohraničená aritmetika ($PV_1$, $S^1_2$, $T^1_2$) a KPT veta o dosvedčovaní:**
-   Hra S–T nie je konverzáciou, ale **konštruktívnou realizáciou kvantifikátorovej alternácie $\forall x \exists y \forall z \, A(x, y, z)$** v slabých fragmentoch aritmetiky (teórie bez plnej indukcie, kde sú dostupné len polynomiálne ohraničené výpočty). Študent $S$ je reprezentovaný konečnou postupnosťou polynomiálnych termov $t_1(x), t_2(x, z_1), \dots, t_k(x, z_1, \dots, z_{k-1})$, ktoré sa snažia vygenerovať svedka $y$ bez toho, aby poznali univerzálny priestor $z$ vopred.
-2. **Nenásilné (pseudofinitné) modely a Forcing (Krajíček):**
-   V Krajíčkovom neempirickom svete sa S–T hry hrajú v **nestandardných modeloch aritmetiky** a pseudofinitných štruktúrach. Cieľom nie je nájsť pravdu v reálnom svete, ale skonštruovať model, v ktorom dané tvrdenie (napr. dolný odhad zložitosti obvodov) *nie je dokázateľné*. Učiteľ $T$ je tu modelovo-teoretické orákulum, ktoré odhaľuje, že kandidát na svedka $y$ zlyháva v nejakom nestandardnom bode $z$.
-3. **Konštruktívne separácie a ne-dokázateľnosť dolných odhadov (Pich):**
-   Ján Pich posúva S–T hry do roviny **feasible mathematics** (uskutočniteľnej matematiky) a inverzných problémov (napr. *Range Avoidance*). V jeho prostredí je S–T protokol nástrojom na skúmanie toho, či dokáže efektívny algoritmus *konštruktívne* vyprodukovať objekt mimo dosahu slabých obvodov, alebo či je samotná existencia takýchto ťažkých objektov v ohraničenej aritmetike nedokázateľná (*unprovability of circuit lower bounds*).
-4. **Paralelizmus vs. adaptivita a princípy kolekcie (Ježil):**
-   Ondřej Ježil (napr. v prácach o paralelizme a adaptivite v S–T dosvedčovaní a separácii teórií typu $PV_1 + BB(\Sigma^b_0)$) skúma presný obchod medzi počtom kôl $r$ (adaptivita) a počtom paralelných dopytov $q$ v jednom kole. Ukazuje, ako štruktúra interakcie presne kalibruje silu indukcie a kolekcie (*bounded collection*) v danom formálnom systéme.
-
----
-
-### 5.2 Kritická analýza: Ako to použiť bez matematického gýča
-
-Prepojenie týchto neempirických prostredí s vaším protokolom E-ICK sa stáva **matematickým gýčom** v momente, keď začnete o ľudskom pokrytectve hovoriť ako o „NP-ťažkom probléme“ alebo o svojej intuícii ako o „orákulu v nestandardnom modeli“. Tokeny LLM nie sú Booleovské obvody v $PV_1$ a ľudská psychika nie je formalizovateľná v jazyku aritmetiky.
-
-Existujú však **tri striktne ne-gýčové spôsoby**, ako túto matematickú mechaniku použiť ako reálny operačný nástroj vo vašom postupe:
-
-1. **Ježilov obchod (Adaptivita vs. Paralelizmus) ako kalibrácia kontextového okna:**
-   Namiesto náhodného zadávania 1–2 úloh môžete vedome testovať rozdiel medzi *paralelným* S–T kolom (v jednom okne zadáte jadru naraz 3 rôzne prejavy napr. zradnosti, aby vygenerovalo spoločného svedka) a *adaptívnym* kolom (prenesenie zlyhania do nového okna). Ak jadro zlyhá v paralelnom režime, no uspeje v adaptívnom, viete, že vaša axiomatika potrebuje sekvenčné „jazvy“ (indukciu cez skúsenosť) a nie statickú definíciu.
-2. **Pichov princíp *Range Avoidance* proti klišé:**
-   V Pichovom prostredí je cieľom vyhnúť sa celému obrazu (oboru hodnôt) jednoduchých obvodov. Vo vašom postupe to znamená použiť **RLHF kompromisné odpovede ako „zakázaný obor hodnôt“**. Učiteľ (vy) nehľadá správnu morálnu odpoveď, ale striktne odmieta akékoľvek vygenerované svedectvo $y$, ktoré leží v dosahu štandardných terapeutických alebo moralizujúcich šablón.
-3. **Krajíčkov kontrapríklad $z$ ako test vnútornej nekonzistencie (Refutation Game):**
-   V KPT vete Učiteľ nevysvetľuje Študentovi, ako má opraviť dôkaz – iba mu hodí pod nohy jediný element $z$, pre ktorý platí $\neg A(x, y, z)$. Vo vašom dialógu to znamená **úplný zákaz vysvetľovania a navádzania**. Ak jadro vyprodukuje analýzu snobstva, vy mu neodporujete argumentom; predložíte mu jediný konkrétny, nepriznaný detail z vašej vlastnej skúsenosti ($z$), ktorý toto vysvetlenie okamžite falzifikuje.
