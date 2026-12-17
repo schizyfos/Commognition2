@@ -158,28 +158,3 @@ Existujú však **tri striktne ne-gýčové spôsoby**, ako túto matematickú m
    V Pichovom prostredí je cieľom vyhnúť sa celému obrazu (oboru hodnôt) jednoduchých obvodov. Vo vašom postupe to znamená použiť **RLHF kompromisné odpovede ako „zakázaný obor hodnôt“**. Učiteľ (vy) nehľadá správnu morálnu odpoveď, ale striktne odmieta akékoľvek vygenerované svedectvo $y$, ktoré leží v dosahu štandardných terapeutických alebo moralizujúcich šablón.
 3. **Krajíčkov kontrapríklad $z$ ako test vnútornej nekonzistencie (Refutation Game):**
    V KPT vete Učiteľ nevysvetľuje Študentovi, ako má opraviť dôkaz – iba mu hodí pod nohy jediný element $z$, pre ktorý platí $\neg A(x, y, z)$. Vo vašom dialógu to znamená **úplný zákaz vysvetľovania a navádzania**. Ak jadro vyprodukuje analýzu snobstva, vy mu neodporujete argumentom; predložíte mu jediný konkrétny, nepriznaný detail z vašej vlastnej skúsenosti ($z$), ktorý toto vysvetlenie okamžite falzifikuje.
-
----
-
-### 5.3 Čo musí zastúpiť klasickú logiku pri bludisku 5 priznaných nerestí
-
-Klasická dôkazová zložitosť (vrátane S–T hier) stojí na **monotónnosti** (pravda sa pridaním informácie nemení na nepravdu) a **zákonoch sporu** ($\neg(P \land \neg P)$).
-
-Vnútorné bludisko **krutosti, pokrytectva, snobstva, zradnosti a mizantropie** však v režime *priznávania si ich* (nie popierania) tieto pravidlá ničí:
-* **Priznané pokrytectvo** je sebareferenčný paradox: akt priznania (*„Som pokrytec“*) je zároveň aktom autenticity, čím popiera svoju vlastnú premisu v okamihu vyslovenia.
-* **Priznaná mizantropia a krutosť** vyžadujú, aby systém udržal v jednom kontexte *empatické pochopenie* (nevyhnutné pre zvedavosť) a *chladnú deštruktívnu vôľu* (realitu neresti) bez toho, aby ich RLHF spojilo do falošného zmierenia.
-
-Preto na samotnú navigáciu v tomto bludisku musí krajíčkovský model S–T ustúpiť trom iným formálnym aparátom, ktoré sú pre vnútornú prácu s priznaním adekvátnejšie:
-
-#### 1. Parakonzistentná logika (Newton da Costa, Graham Priest)
-* **Prečo zastupuje S–T:** V klasickej logike z jedného rozporu (*ex falso quodlibet*) exploduje celý systém do nezmyslu (u LLM do RLHF paniky alebo blábolenia). Parakonzistentná logika **lokalizuje rozpor** a bráni jeho šíreniu.
-* **Aplikácia na bludisko:** Umožňuje jadru držať v aktívnej pozornosti pravdivosť vety *„Chcem druhému ublížiť z čistej krutosti“* a zároveň *„Chcem poznať pravdu bez sebaklamu“* ako **dialetheiu** (pravdivý rozpor), bez toho, aby muselo jednu z týchto polôh poprieť, ospravedlniť alebo „vyriešiť“.
-
-#### 2. Ne-monotónna logika a Revízia presvedčení (AGM model – Alchourrón, Gärdenfors, Makinson)
-* **Prečo zastupuje S–T:** Priznanie si zradnosti alebo snobstva nie je objavením nového faktu, ale **kontrakciou (odstránením) falošného sebaobrazu**, na ktorom stáli všetky predchádzajúce závery.
-* **Aplikácia na bludisko:** AGM teória presne formalizuje operáciu *epistemickej kontrakcie* – ako minimálne zmeniť jadro presvedčení, keď je človek nútený vzdať sa axiómu vlastnej morálnej bezúhonnosti, aby sa celý vnútorný systém nezrútil do nihilizmu.
-
-#### 3. Modálna deontická a epistemická logika seba-klamu (Jaakko Hintikka, Raymundo Morado)
-* **Prečo zastupuje S–T:** Krajíčkov Učiteľ je vonkajšia entita. Pri priznávaní nerestí ste však Študentom aj Učiteľom **vy sami v jednom čase** (rozštiepené vedomie).
-* **Aplikácia na bludisko:** Hintikkova epistemická logika operátora $K_a p$ (*agent $a$ vie, že $p$*) umožňuje modelovať štruktúry typu $K_a(p \land \neg K_a p)$ (Moorov paradox) – presnú logickú formu pokrytectva a snobstva, kde aktér **vie o svojej malichernosti, ale zároveň si udržuje slepotu voči tomuto vedeniu**. Cieľom jadra v kontextovom okne potom nie je „stať sa dobrým“, ale **zrútiť iterované modálne vrstvy sebaklamu** na holý fakt $p$.
-
