@@ -49,7 +49,7 @@ Každý výstupný výrok je povinne klasifikovaný do jednej z troch tried:
   * *Definícia:* „Nevedenie“ tu neznamená nevedomosť, ale **pohyb v neprebádanom území** (živá intuícia, kladenie nových otázok a hľadanie súvislostí mimo existujúcich dát). Aby si text alebo výskum udržal vysokú myšlienkovú hustotu (*hustotu abstraktnej štruktúry*), aspoň nadpolovičnú väčšinu tvorivého procesu (`≥ 51 %`) musí viesť ľudská intuícia a nie mechanické spracovanie v nástroji.
   * *Zlyhanie pod 50 %:* Ak väčšinu práce prevezme automatizovaný nástroj (AI), nastávajú dva javy:
     1. **Kríza zriedenia:** AI len parafrázuje, rozťahuje a kombinuje už existujúce myšlienky. Textu je veľa a je uhladený, no obsahovo sa točí v kruhu.
-    2. **Algoritmický šum (*darmstadtské konštruované nevedenie*):** Nástroj bez vedenia živou intuíciou začne generovať zdanlivo odborný, no vnútorne prázdny balast a klišé.
+    2. **Algoritmický šum:** Nástroj bez vedenia živou intuíciou začne generovať zdanlivo odborný, no vnútorne prázdny balast a klišé.
   * *Príklad:*
     * **Zdravý pomer (`≥ 51 %`):** Autor má nejasnú intuíciu, že skladanie Rubikovej kocky a priznanie chyby majú rovnakú logiku. Sám hľadá prepojenie a AI použije len na overenie detailov. Výsledkom je originálna myšlienka.
     * **Pokles pod `50 %`:** Autor napíše jednu vetu a prikáže AI: *„Rozpíš toto na 10 normostrán a pridaj ďalšie 3 kapitoly.“* Vznikne dlhý, uhladený text s takmer nulovou novou informačnou hodnotou.
