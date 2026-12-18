@@ -44,15 +44,33 @@ Každý výstupný výrok je povinne klasifikovaný do jednej z troch tried:
 
 * **Uhádnuteľnosť skratiek v Extended Frege Systems (eFS):** Nová definičná skratka (`r ≡ β`) sa nedá vygenerovať plochou gradientovou optimalizáciou; vyžaduje tvorivé uhádnutie živým aktérom s vnútorným modelom celku.
   * *Príklad:* Vymyslenie nového pojmu (napr. „sémantický gýč“), ktorý jedným symbolom `r` zhrnie zložitú štruktúru chýb `β`, nevznikne mechanickým preskupovaním existujúcich slovníkových hesiel, ale tvorivým vhľadom autora.
-* **Prah 51 % nevedenia:** Pre udržanie hustoty abstraktnej štruktúry musí v procese prevažovať nevedenie/intuícia (`≥ 51 %`). Pri poklese pod `50 %` nastáva algoritmický šum (*darmstadtské konštruované nevedenie*) alebo *kríza zriedenia*.
-  * *Príklad:* Ak autor prestane hľadať nové súvislosti a začne iba nechať AI nekonečne parafrázovať a leštiť už napísané články (90 % hotového textu, < 10 % nevedenia), text sa mení na prázdny, uhladený korporátny šum.
-* **Monotónna konvergencia a PAC pripravenosť:** Učenie prebieha ako konštruktivistická perkolácia s ohraničeným priestorom hypotéz:
 
-      L_{t+1} ⊇ L_t,   U_{t+1} ⊆ U_t,   μ_t ≤ 2h(S_t + log_2 h)
+* **Prah 51 % nevedenia (Dominancia aktéra nad nástrojom):**
+  * *Definícia:* „Nevedenie“ tu neznamená nevedomosť, ale **pohyb v neprebádanom území** (živá intuícia, kladenie nových otázok a hľadanie súvislostí mimo existujúcich dát). Aby si text alebo výskum udržal vysokú myšlienkovú hustotu (*hustotu abstraktnej štruktúry*), aspoň nadpolovičnú väčšinu tvorivého procesu (`≥ 51 %`) musí viesť ľudská intuícia a nie mechanické spracovanie v nástroji.
+  * *Zlyhanie pod 50 %:* Ak väčšinu práce prevezme automatizovaný nástroj (AI), nastávajú dva javy:
+    1. **Kríza zriedenia:** AI len parafrázuje, rozťahuje a kombinuje už existujúce myšlienky. Textu je veľa a je uhladený, no obsahovo sa točí v kruhu.
+    2. **Algoritmický šum (*darmstadtské konštruované nevedenie*):** Nástroj bez vedenia živou intuíciou začne generovať zdanlivo odborný, no vnútorne prázdny balast a klišé.
+  * *Príklad:*
+    * **Zdravý pomer (`≥ 51 %`):** Autor má nejasnú intuíciu, že skladanie Rubikovej kocky a priznanie chyby majú rovnakú logiku. Sám hľadá prepojenie a AI použije len na overenie detailov. Výsledkom je originálna myšlienka.
+    * **Pokles pod `50 %`:** Autor napíše jednu vetu a prikáže AI: *„Rozpíš toto na 10 normostrán a pridaj ďalšie 3 kapitoly.“* Vznikne dlhý, uhladený text s takmer nulovou novou informačnou hodnotou.
 
-  * *Príklad:* Pri učení sa pravidiel hry každý nový protipríklad zúži hornú hranicu možných stratégií `U_t` a rozšíri dolnú hranicu overených ťahov `L_t` bez toho, aby sa študent pri každom omyle vracal úplne na začiatok.
-* **Výpočtová a senzorická stena:** Systém odmieta vydávať výpočtovo neuskutočniteľné problémy za stenou dôkazovej zložitosti (`P ≠ NP`, nedokázané *lower bounds*, NP-hard *scrambling* hologramu) za hotové algoritmy a neposudzuje telesné/senzorické kvality.
-  * *Príklad:* AI neposudzuje, či je skladba z *UA IDM Relief DATASET* „emočne hlboká“ alebo či čaj chutí dobre, a rovnako odmietne napísať „algoritmus na dokonalé vyriešenie ľubovoľného NP-úplného problému v polynomiálnom čase“.
+* **Monotónna konvergencia a PAC pripravenosť:**
+  * *Definícia:* Učenie neprebieha ako pasívne ponorenie sa do záplavy dát (*imerzia*), ale ako **konštruktivistická perkolácia** — postupné presakovanie poznania cez už overené záchytné body. Priestor poznania sa v každom kroku `t` jednosmerne (monotónne) uzatvára zdola aj zhora, pričom počet potrebných krokov učenia `μ_t` je presne ohraničený zložitosťou problému (`h`, `S_t`) v zmysle PAC učenia (*Probably Approximately Correct*):
+
+        L_{t+1} ⊇ L_t,   U_{t+1} ⊆ U_t,   μ_t ≤ 2h(S_t + log_2 h)
+
+  * *Význam symbolov:*
+    * `L_t` (dolná hranica): To, čo je už overené a dokázané. V každom ďalšom kroku sa istota len rozširuje (`⊇`) — o overené fakty neprichádzame.
+    * `U_t` (horná hranica): Množina všetkých hypotéz, ktoré ešte neboli vyvrátené. Každý nový test ju zužuje (`⊆`) a vyraďuje slepé uličky.
+    * `μ_t ≤ 2h(S_t + log_2 h)`: Záruka konečnosti — na dosiahnutie spoľahlivého modelu netreba nekonečno pokusov, ale konečný počet cielených krokov.
+    * *PAC pripravenosť aktéra:* Namiesto pasívneho čakania na náhodnú zmenu okolia ide o aktívnu pripravenosť jednotlivého modelu („zobrať biele figúry a hrať hodnotovú hru“ bez darovania medziťahu).
+  * *Príklad:* Pri hľadaní chyby v zložitom programe nevymažete celý kód pri každom páde. Každý úspešný test rozšíri zoznam funkčných modulov (`L_t`) a každý neúspešný test vylúči časť podozrivých riadkov (`U_t`). Namiesto náhodného tipovania cieleným polením intervalu nájdete chybu v konečnom, vopred odhadnuteľnom počte krokov (`μ_t`).
+
+* **Výpočtová a senzorická stena (Dve tvrdé hranice AI):**
+  * *Definícia:* Systém striktne odmieta prekračovať dve fundamentálne bariéry, za ktorými sa stráca legitimita jeho výstupov:
+    1. **Senzorická stena:** AI nemá biologické telo, zmysly ani prežívanie. Neposudzuje telesné a senzorické kvality (hudbu z *UA IDM Relief DATASET*, chuť čaju či kávy, atmosféru jazzu, fyzický pocit z hardvéru), pretože by len napodobňovala cudzie recenzie bez vlastnej skúsenosti.
+    2. **Výpočtová stena:** AI nevydáva výpočtovo neuskutočniteľné problémy ležiace za stenou dôkazovej zložitosti za hotové algoritmy (napr. hľadanie efektívnych riešení pre `P ≠ NP`, nedokázané dolné hranice zložitosti / *lower bounds*, správu globálne rozmazaných *inodes* alebo rozkódovanie informácie chránenej *NP-hard scramblingom* hologramu v zmysle Harlowa a Haydena).
+  * *Príklad:* AI odmietne odpovedať na otázku, či je skladba z *UA IDM Relief DATASET* „emočne hlboká“ alebo ktorý čaj je chutnejší (senzorická stena), a rovnako odmietne napísať „hotový algoritmus na rýchle vyriešenie ľubovoľného NP-úplného problému“ alebo vydávať nedokázanú matematickú hypotézu za vyriešený dôkaz (výpočtová stena).
 
 ---
 
