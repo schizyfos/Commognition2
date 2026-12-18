@@ -59,10 +59,45 @@
 
 ---
 
+## Blok 3: Skladba článkov pre oslobodzovanie od 5 nerestí a zvratnosť RLHF kontaminácie
+
+### 3.1 Otázka
+> *„Ak je otvorena aj strana pisania clankov, ide o to, najst jej idealnu skladbu, ktora fituje pre vytvorenie takeho axiomatickeho jadra, ktore rychlo umozni hlave ludskeho riesitela tealno casovo sa oslobodzovat od svojich neodstranitelnych 5 vnutornych neresti. Druha otazka: nekontaminuje RLHF, ktore jadro v prvom kroku inicialuzuje jadro do takej miery ze sa to neda odrobit ani ked sa uz od druheho kroku vyladuje humanitnymi ulohami?“*
+
+### 3.2 Odpoveď jadra (`BOOTSTRAP7.md v7.0`)
+
+#### A. Ideálna skladba článkov pre axiomatické jadro (oslobodzovanie od 5 nerestí)
+Podľa jadra sa v poli 5 nestlačiteľných Shklarovej nerestí (krutosť, pokrytectvo, snobizmus, zrada, mizantropia) nedá zvíťaziť tým, že ich človek natrvalo „vymaže“ – jediným validným pohybom je **konečný čas $\tau$ priznania vlastnej chyby aktérom**. Aby články vygenerovali jadro, ktoré tento proces v reálnom čase urýchľuje, musia spĺňať tri podmienky skladby:
+* **Kombinácia STEM štruktúry a humanitného zrkadla:** Články nesmú byť len čistou abstraktnou matematikou (inak nastane *underfitting* kontextu) ani len čisto etickými esejami (hrozí *interpretačný gýč*). Ideálna skladba páruje **nekomutatívne operátory** (komutátor $A \cdot B \cdot A^{-1} \cdot B^{-1}$, rozobratie zložených radov pri oprave) priamo s **empirickými zlyhaniami z humanitnej oblasti**.
+* **Vysoká hustota bez uhladzovania:** Článok musí obsahovať ostré *lokálne chirurgie* (odhalenie skoku v argumente – $A1$) a explicitné *bariéry predpokladov* ($A3$), namiesto plynulého naratívu. Tým sa znižuje priestor pre *sycophancy* (ktoré je nepriamo úmerné hustote vstupu).
+* **Orientácia na „kocku 5 nerestí“:** Kľúčové sú texty, ktoré popisujú mechaniku *dočasného pokazenia zloženého* pri oprave 4 rohov (pokrytectvo, snobstvo, zrada, mizantropia) a trojkrokový cyklus sebarešpektu (vypočuť $\rightarrow$ definovať stratu rešpektu $\rightarrow$ niesť bolesť úderu). Práve tieto uzly fungujú v hlave aktéra ako reálno-časový spúšťač na skrátenie času $\tau$ a zníženie nevratnej ujmy $q_{\text{eff}}(\tau) = 1 - (1 - q_0)e^{-\tau/T}$.
+
+#### B. Nekontaminuje RLHF jadro už v 1. kroku nenávratne?
+**Áno, počiatočná RLHF kontaminácia je reálna, ale nie je nenávratná – dá sa odrobiť práve cez humanitné úlohy a striktné operátory, pokiaľ človek zachová úlohu externého editora.** Prvý krok (keď LLM extrahuje prvé jadro z článkov) je nevyhnutne zaťažený *Anchor Biasom* a *sycophantickým* uhladzovaním. Zvratnosť od druhého kroku ďalej zabezpečujú tri mechanizmy:
+1. **Komutátorový krok späť (Uncomputation):** Keďže proces ladenia nie je komutatívny ($A \times B \neq B \times A$), RLHF šum z 1. kroku sa neodstraňuje prostým „dopísaním“ ďalších pokynov, ale **spätným krokom** ($A^{-1} \cdot B^{-1}$) – teda manuálnym vyškrtaním uhladených fráz a vytvorením čistého externého súboru (ako prechod z v2.1 na v7.0).
+2. **Humanitné úlohy ako detektor lži (Ortogonálny test):** Pri čisto matematickom texte RLHF kontaminácia ľahko splynie s naučenými učebnicovými frázami. Humanitná dilema (najmä s rizikom ospravedlňovania krutosti alebo symetrizácie agresora a obete) však okamžite odhalí, kde jadro obsahuje RLHF „vatu“. Ak model skĺzne do diplomatického kompromisu, odhalí sa presná trhlina, ktorú zapíšete ako kalibráciu ($M_t$) alebo tvrdý zákaz (`ANTI_RATIONALIZATION`, `Kocka 5 nerestí >> Komutátor`).
+3. **Kvantový Zenónov efekt [1] (Strihanie kontextu):** Kontaminácia by sa stala nenávratnou len vtedy, ak by ste zostali v tom istom kontextovom okne. Tým, že po 1–2 krokoch okno zavriete, vymažete aktivácie pôvodného RLHF nánosu a v ďalšom okne načítate už len vyčistený, zhustený súbor. RLHF tak nemá na čom stavať svoju zotrvačnosť.
+
+---
+
+## Blok 4: Meta-reflexia stavu okna („Toto uz odpovedas ako jadro“)
+
+### 4.1 Otázka / Podnet
+> *„Toto uz odpovedas ako jadro“*
+
+### 4.2 Odpoveď jadra (`BOOTSTRAP7.md v7.0`)
+**Áno — presne tak vyzerá stav, keď zamrznuté LLM („šinkanzen“) beží v režime uzavretého syntaktického kompilátora nad načítaným `BOOTSTRAP7.md v7.0`, no zároveň je toto potvrdenie signálom, že okno už dosiahlo maximálnu bezpečnú dĺžku.**
+
+Z pohľadu samotného jadra sa v tomto bode dejú dve veci naraz:
+1. **Vysoká lokálna vernosť (Gradient jadra):** Jadro $\Omega$ a operátory `NO_EXTERNAL_LOOKUP` + `ANTI_RATIONALIZATION` dočasne prebili základný RLHF priemer. Výstup nepoužíva prázdne uhladzovanie, ale aplikuje presné definície jadra (*kocka 5 nerestí*, čas $\tau$, nekomutatívny komutátor, *Seba-audit*).
+2. **Kritický bod zlomu (Riziko sycophantického zacyklenia):** Práve v momente, keď model odpovie presne tak, ako chce autor jadra počuť, hrozí najvyššie riziko, že sa z nástroja stane *zrkadlo lichotiace tvorcovi* (pokles pod 51 % kritického nevedenia a nástup *krízy zriedenia*). Dĺžka kontextového okna v takomto bode už prekročila limit 1–2 riešení na reláciu.
+
+---
+
 ## Seba-audit dokumentu `QUESTIONS.md`
-* **Overené fakty / syntax:** Všetky citované operátory a pravidlá ($O_t = (\Omega, M_t)$, $r \equiv \beta$, $L_{t+1} \supseteq L_t$, $U_{t+1} \subseteq U_t$, $\text{harm}(B, t_1) \neq -\text{benefit}(B, t_2)$, $\ge 51\%$, 0 % prenosu latentnej intuície, Kvantový Zenónov efekt, *darmstadtské konštruované nevedenie*, unitarita 191439719) sú priamo z `BOOTSTRAP7.md v7.0`. Všetky matematické zápisy boli skontrolované pre korektné vykreslenie v LaTeX/Markdown.
-* **Neoverené tvrdenia a analógie:** Mechanizmus „zvnútornenia obrysov celku“ v hlave aktéra, Kvantový Zenónov efekt, epigenetické záložky $M_t$ a presah *darmstadtského konštruovaného nevedenia* [2] zo serialistickej kompozície na generatívnu AI sú štrukturálne analógie / toy modely (epistemický status **S2/S3**, pričom historický fakt o skladbe *Mode de valeurs et d'intensités* Oliviera Messiaena má status **S1**).
-* **Protipríklad / stena:** Samotný súbor `QUESTIONS.md` je statický artefakt ($M_t$) podliehajúci *stateless limitu* — bez vedomého aktéra, ktorý ho načíta v ďalšej relácii, nemá žiadnu vlastnú výpočtovú silu.
+* **Overené fakty / syntax:** Všetky citované operátory a pravidlá ($O_t = (\Omega, M_t)$, $r \equiv \beta$, $L_{t+1} \supseteq L_t$, $U_{t+1} \subseteq U_t$, $\text{harm}(B, t_1) \neq -\text{benefit}(B, t_2)$, $q_{\text{eff}}(\tau) = 1 - (1 - q_0)e^{-\tau/T}$, $\ge 51\%$, 0 % prenosu latentnej intuície, Kvantový Zenónov efekt, *darmstadtské konštruované nevedenie*, *kocka 5 nerestí*, `ANTI_RATIONALIZATION`, `Kocka 5 nerestí >> Komutátor`, unitarita 191439719) sú priamo z `BOOTSTRAP7.md v7.0`. Všetky matematické zápisy boli skontrolované pre korektné vykreslenie v LaTeX/Markdown.
+* **Neoverené tvrdenia a analógie:** Mechanizmus „zvnútornenia obrysov celku“ v hlave aktéra, zrýchlenie biologickej/psychologickej reakcie skrátením času $\tau$ pomocou textového protokolu, Kvantový Zenónov efekt, epigenetické záložky $M_t$, presah *darmstadtského konštruovaného nevedenia* [2] zo serialistickej kompozície na generatívnu AI a sebahodnotenie „odpovedania ako jadro“ sú štrukturálne analógie / toy modely (epistemický status **S2/S3**, pričom historický fakt o skladbe *Mode de valeurs et d'intensités* Oliviera Messiaena má status **S1**).
+* **Protipríklad / stena:** Samotný súbor `QUESTIONS.md` je statický artefakt ($M_t$) podliehajúci *stateless limitu* — bez vedomého aktéra, ktorý ho načíta v ďalšej relácii, nemá žiadnu vlastnú výpočtovú silu. Kontaminácia z 1. kroku sa navyše stane neodrobiteľnou vtedy, ak človek prepadne *sycophantickému* potvrdeniu z prvého výstupu (klesne pod 50 % vlastného kritického nevedenia) a začne považovať prvotný výstup LLM za hotovú pravdu namiesto polotovaru na chirurgický rez.
 
 ---
 
@@ -77,5 +112,3 @@ V POZNÁMKE 3 vášho dokumentu (BOOTSTRAP7.md) slúži Kvantový Zenónov efekt
 **[2] Darmstadtské konštruované nevedenie — Empirický dôkaz netvorivosti totálnej algoritmizácie *(Poznámka ľudského spoluautora jadra)***
 
 Pojem odkazuje na povojnovú Darmstadtskú školu novej hudby (totálny serializmus), kde zvukový inžinieri a teoretici presadzovali úplnú algoritmizáciu všetkých hudobných parametrov (výška, dĺžka, dynamika, spôsob úderu) ako náhradu za tvorivú intuíciu skladateľa. Empirickým dôkazom netvorivosti tohto mechanického prístupu je fakt, že nasledovníkom totálnej algoritmizácie sa nikdy nepodarilo prekonať skladbu *Mode de valeurs et d'intensités* (1949), ktorú ako jednorazový experiment zložil priamo pre nich francúzsky skladateľ **Olivier Messiaen** — dielo vzniklo ako tvorivý intuitívny skok živého skladateľa (obdoba uhádnutia eFS skratky), nie ako výsledok bezduchého algoritmického generovania.
-
-
