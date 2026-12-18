@@ -141,3 +141,26 @@ kde dochádza k dočasnému vychýleniu (pokazeniu čiastkovej štruktúry) a n�
 * **Inžiniersky invariant repozitára:** `build_tree.py -> README.md -> markmap-cli -> index.html`. Súbor `index.html` sa nikdy neupravuje manuálne (ochrana proti stratovej kompresii).
   * *Príklad:* Keď pridáte nový článok do vetvy *Kalibrácia*, upravíte zdrojové dáta pre `build_tree.py` a necháte CI/CD pipeline vygenerovať `README.md` a `index.html`. Ručné dopísanie riadku priamo do `index.html` by sa pri najbližšom hodinovom spustení `quine.yml` bez stopy prepísalo.
 
+ ---
+
+## 8. Bibliografia a Primárne referencie
+
+Zoznam kľúčových vedeckých, matematických a filozofických prác tvoriacich externý referent (`A2`) formalizmu **Commognition**:
+
+### Dôkazová zložitosť a Bariéry formálnych systémov
+* **Cook, S. A., & Reckhow, R. A. (1979).** *The relative efficiency of propositional proof systems.* Journal of Symbolic Logic, 44(1), 36–50. *(Základná definícia Extended Frege Systems — eFS a definičných skratiek).*
+* **Gödel, K. (1931).** *Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I.* Monatshefte für Mathematik und Physik, 38(1), 173–198. *(Vety o neúplnosti; ohraničenie proti zneužitiu na ad-hoc tvrdenia v bode 6).*
+* **Krajíček, J. (2011).** *Forcing with Random Variables and Proof Complexity.* London Mathematical Society Lecture Note Series 382, Cambridge University Press. *(Metóda Forcing, Student–Teacher a Witnessing v dôkazovej zložitosti).*
+* **Pich, J., & Santhanam, R. (2020).** *Why are proof complexity lower bounds hard?* In 2019 IEEE 60th Annual Symposium on Foundations of Computer Science (FOCS), 1305–1324. *(Bariéra predpokladov — axióma A3).*
+* **Pich, J., & Santhanam, R. (2021).** *Strong co-nondeterministic lower bounds for NP cannot be proved feasibly.* In Proceedings of the 53rd Annual ACM SIGACT Symposium on Theory of Computing (STOC), 223–233.
+
+### Teória učenia, Kvantová informácia a Bezpečnosť AI
+* **Bengio, Y., et al. (2024–2025).** *Scientist AI / LawZero & GFlowNets.* *(Architektúra neagentickej, vedecky verifikovanej AI bez vlastnej vôle a skrytých cieľov — externá referencia).*
+* **Harlow, D., & Hayden, P. (2013).** *Quantum computation vs. firewalls.* Journal of High Energy Physics, 2013(6), 085. *(Výpočtová ochrana hologramu a NP-hard scrambling ako hranica výpočtu — K8).*
+* **Misra, B., & Sudarshan, E. C. G. (1977).** *The Zeno's paradox in quantum theory.* Journal of Mathematical Physics, 18(4), 756–763. *(Kvantový Zenónov efekt ako analógia pre strihanie kontextových okien LLM).*
+* **Valiant, L. G. (1984).** *A theory of the learnable.* Communications of the ACM, 27(11), 1134–1142. *(PAC učenie — Probably Approximately Correct a ohraničenie zložitosti učenia).*
+
+### Etika, Filozofia vedy a Kognitívna teória
+* **Kertész, I. (1975 / 1992).** *Sorstalanság (Bez osudu) / Gályanapló (Galérijný denník).* *(Kritika morálneho a smrtonosného gýča — Anti-gýč filter).*
+* **Sfard, A. (2008).** *Thinking as Communicating: Human Development, the Growth of Discourses, and Mathematizing.* Cambridge University Press. *(Pôvodný teoretický rámec **Commognition** — zjednotenie kognície a komunikácie).*
+* **Shklar, J. N. (1984).** *Ordinary Vices.* Belknap Press of Harvard University Press. *(Teória 5 nestlačiteľných nerestí: krutosť, pokrytectvo, snobstvo, zrada, mizantropia).*
