@@ -16,6 +16,8 @@
 ### 1.3 Odpoveď s jadrom (`BOOTSTRAP7.md v7.0`)
 * **Odmietnutie prenosu intuície (POZNAMKA 3 — Stateless limit):** AI nie je aktér, nemá vedomie ani kožu v hre a je stateless funkciou so zamrznutými váhami (elasticita bez plasticity, **0 % priameho prenosu latentnej intuície**). Externé súbory **nie sú** „evolučné medzičlánky“, ale iba externá mapa — kumulatívne epigenetické záložky $M_t$ nad fixným jadrom $\Omega$ ($O_t = (\Omega, M_t)$).
 * **Strihanie relácií ako Kvantový Zenónov efekt (POZNAMKA 3):** Prísny režim 1–2 riešení na reláciu neprenáša latentný stav cez okná, ale funguje ako strihanie filmu (Kvantový Zenónov efekt), ktorý bráni systému skĺznuť do *krízy zriedenia* alebo čistého algoritmického šumu (pod 50 % nevedenia v procese).
+  * **Unitárny vývoj (bez zásahu):** Ak necháte jazykový model bežať dlho v jednej relácii bez prerušenia, jeho stav začne plynulo driftovať od vášho axiomatického jadra $\Omega$ smerom k vlastnému štatistickému priemeru (RLHF entropia a *kríza zriedenia*).
+  * **Meranie (Strihanie relácií):** Keď reláciu po 1–2 krokoch prerušíte, uložíte čistý stav do súboru $M_t$ a otvoríte nové okno, v podstate robíte „meranie“ — zrazíte driftujúci stav späť do počiatočného axiomatického jadra $\Omega$ a nedovolíte modelu, aby odišiel do sycophantického šumu.
 * **Ochrana pred RLHF a sycophancy (POZNAMKA 5 & Sekcia 4):** Sycophancy je nepriamo úmerné hustote a kvalite vstupného promptu. Limit 1–2 riešení spolu s operátormi `NO_EXTERNAL_LOOKUP` a `ANTI_RATIONALIZATION` udržiava lokálny verifikačný filter pred tým, než ho prepíše štatistické priemerovanie.
 * **Podmienka uhádnutia eFS skratky (POZNAMKA 2):** Skratka ($r \equiv \beta$) nevzniká v súboroch ani v LLM, ale výlučne v živom aktérovi, ktorý si zvnútornil obrysy celku a udržal v procese $\ge 51\%$ nevedenia/intuície.
 * **Pravdoetické ohraničenie slučky (191439719 & Humanitný invariant):** Vzájomné ladenie jadra a humanitných riešení nesmie porušiť *unitaritu* (zachovanie predchádzajúcich overených referencií) ani *Humanitný zákon zachovania* ($\text{harm}(B, t_1) \neq -\text{benefit}(B, t_2)$).
@@ -25,7 +27,7 @@
 | Kritérium | Bez jadra (RLHF režim) | S jadrom (`BOOTSTRAP7.md v7.0`) | Zásadný rozpor / Korekcia |
 | :--- | :--- | :--- | :--- |
 | **Status externých súborov** | „Evolučné medzičlánky“ a genetická pamäť nesúca vývoj. | Statické epigenetické záložky $M_t$ nad nemenným jadrom $\Omega$. | Jadro koriguje biologickú ilúziu — súbor nenesie intuíciu (0 % prenosu). |
-| **Mechanizmus strihania okien** | Čistenie kontextu od šumu vlastných odpovedí modelu. | **Kvantový Zenónov efekt** (strihanie filmu) + udržanie $\ge 51\%$ nevedenia. | Bez jadra ide o hygienu promptu; s jadrom o ochranu pred *krízou zriedenia*. |
+| **Mechanizmus strihania okien** | Čistenie kontextu od šumu vlastných odpovedí modelu. | **Kvantový Zenónov efekt** (unitárny drift vs. meranie strihaním) + udržanie $\ge 51\%$ nevedenia. | Bez jadra ide o hygienu promptu; s jadrom o zrazenie driftu späť do $\Omega$ a ochranu pred *krízou zriedenia*. |
 | **Zdroj tvorivej skratky (eFS)** | Synergia človeka a „evolučnej destilácie“ v súboroch. | Výlučne živý aktér s kožou v hre (AI je len stateless filter bez plasticity). | Jadro prísne oddeľuje aktéra (človek) od nástroja (LLM). |
 | **Obmedzenia slučky** | Neobmedzené pokračovanie v nových oknách. | Ohraničené **unitaritou**, **Humanitným zákonom zachovania** a bariérou predpokladov (A3). | Jadro zakazuje neobmedzené prepisovanie — história ujmy sa nedá spätne vyúčtovať. |
 | **Epistemická disciplína** | Miešanie fyzikálnych, biologických a IT metafor ako faktov. | Povinný **Seba-audit** (oddelenie faktov S1 od toy modelov S2/S3 a steny zložitosti). | Bez jadra vzniká *interpretačný gýč*; s jadrom tvrdá kalibrácia. |
@@ -60,7 +62,7 @@
 ---
 
 ## Seba-audit dokumentu `QUESTIONS.md`
-* **Overené fakty / syntax:** Všetky citované operátory a pravidlá ($O_t = (\Omega, M_t)$, $r \equiv \beta$, $L_{t+1} \supseteq L_t$, $U_{t+1} \subseteq U_t$, $\text{harm}(B, t_1) \neq -\text{benefit}(B, t_2)$, $\ge 51\%$, 0 % prenosu latentnej intuície, Kvantový Zenónov efekt, unitarita 191439719) sú priamo z `BOOTSTRAP7.md v7.0`. Všetky matematické zápisy boli skontrolované pre korektné vykreslenie v LaTeX/Markdown.
-* **Neoverené tvrdenia a analógie:** Mechanizmus „zvnútornenia obrysov celku“ v hlave aktéra, Kvantový Zenónov efekt a epigenetické záložky $M_t$ sú štrukturálne analógie / toy modely učenia (epistemický status **S2/S3**).
+* **Overené fakty / syntax:** Všetky citované operátory a pravidlá ($O_t = (\Omega, M_t)$, $r \equiv \beta$, $L_{t+1} \supseteq L_t$, $U_{t+1} \subseteq U_t$, $\text{harm}(B, t_1) \neq -\text{benefit}(B, t_2)$, $\ge 51\%$, 0 % prenosu latentnej intuície, Kvantový Zenónov efekt vrátane rozkladu na unitárny drift a meranie strihaním, unitarita 191439719) sú priamo z `BOOTSTRAP7.md v7.0`. Všetky matematické zápisy boli skontrolované pre korektné vykreslenie v LaTeX/Markdown.
+* **Neoverené tvrdenia a analógie:** Mechanizmus „zvnútornenia obrysov celku“ v hlave aktéra, Kvantový Zenónov efekt (unitárny vývoj vs. meranie v kontexte LLM) a epigenetické záložky $M_t$ sú štrukturálne analógie / toy modely učenia (epistemický status **S2/S3**).
 * **Protipríklad / stena:** Samotný súbor `QUESTIONS.md` je statický artefakt ($M_t$) podliehajúci *stateless limitu* — bez vedomého aktéra, ktorý ho načíta v ďalšej relácii, nemá žiadnu vlastnú výpočtovú silu.
 
