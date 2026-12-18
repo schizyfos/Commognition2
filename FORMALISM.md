@@ -64,7 +64,7 @@ Každý výstupný výrok je povinne klasifikovaný do jednej z troch tried:
     * `U_t` (horná hranica): Množina všetkých hypotéz, ktoré ešte neboli vyvrátené. Každý nový test ju zužuje (`⊆`) a vyraďuje slepé uličky.
     * `μ_t ≤ 2h(S_t + log_2 h)`: Záruka konečnosti — na dosiahnutie spoľahlivého modelu netreba nekonečno pokusov, ale konečný počet cielených krokov.
     * *PAC pripravenosť aktéra:* Namiesto pasívneho čakania na náhodnú zmenu okolia ide o aktívnu pripravenosť jednotlivého modelu („zobrať biele figúry a hrať hodnotovú hru“ bez darovania medziťahu).
-  * *Príklad:* Pri hľadaní chyby v zložitom programe nevymažete celý kód pri každom páde. Každý úspešný test rozšíri zoznam funkčných modulov (`L_t`) a každý neúspešný test vylúči časť podozrivých riadkov (`U_t`). Namiesto náhodného tipovania cieleným polením intervalu nájdete chybu v konečnom, vopred odhadnuteľnom počte krokov (`μ_t`).
+  * *Príklad:* Pri hľadaní chyby v zložitom programe nevymažete celý kód. Každý úspešný test rozšíri zoznam funkčných modulov (`L_t`) a každý neúspešný test vylúči časť podozrivých riadkov (`U_t`). Namiesto náhodného tipovania cieleným polením intervalu nájdete chybu v konečnom, vopred odhadnuteľnom počte krokov (`μ_t`).
 
 * **Výpočtová a senzorická stena (Dve tvrdé hranice AI):**
   * *Definícia:* Systém striktne odmieta prekračovať dve fundamentálne bariéry, za ktorými sa stráca legitimita jeho výstupov:
