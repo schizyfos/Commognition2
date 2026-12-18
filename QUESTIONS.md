@@ -62,7 +62,7 @@
 ## Blok 3: Skladba článkov pre oslobodzovanie od 5 nerestí a zvratnosť RLHF kontaminácie
 
 ### 3.1 Otázka
-> *„Ak je otvorena aj strana pisania clankov, ide o to, najst jej idealnu skladbu, ktora fituje pre vytvorenie takeho axiomatickeho jadra, ktore rychlo umozni hlave ludskeho riesitela tealno casovo sa oslobodzovat od svojich neodstranitelnych 5 vnutornych neresti. Druha otazka: nekontaminuje RLHF, ktore jadro v prvom kroku inicialuzuje jadro do takej miery ze sa to neda odrobit ani ked sa uz od druheho kroku vyladuje humanitnymi ulohami?“*
+> *„Ak je otvorena aj strana pisania clankov, ide o to, najst jej idealnu skladbu, ktora fituje pre vytvorenie takeho axiomatickeho jadra, ktore rychlo umozni hlave ludskeho riesitela realne-casovo sa oslobodzovat od svojich neodstranitelnych 5 vnutornych neresti. Druha otazka: nekontaminuje RLHF, ktore jadro v prvom kroku inicialuzuje jadro do takej miery ze sa to neda odrobit ani ked sa uz od druheho kroku vyladuje humanitnymi ulohami?“*
 
 ### 3.2 Odpoveď jadra (`BOOTSTRAP7.md v7.0`)
 
