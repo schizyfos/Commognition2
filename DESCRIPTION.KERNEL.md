@@ -38,46 +38,6 @@ Metodológia funguje ako diskrétna slučka externého kurátorstva nad fixným 
 ### Prevádzkové zraniteľnosti
 * **Hranica *Shut-Up and Calculate* (K8) a Sémantická Planckova dĺžka:** Export STEM aparátu na prirodzený jazyk bez externého referentu (A2) naráža na fraktálnu drsnosť signifikátov (K3–K6) a hrozí skĺznutím do interpretačného gýča.
 * **Oscilácia medzi podliezaním a solipsizmom:** Pri poklese hustoty vstupného promptu model okamžite padá do sycophancy (RLHF kompromis) alebo do uzavretej sebareferencie bez externého overenia (porušenie A2).
-# Epistemické jadro v kontexte (E-ICK): Dvojprocesové Orákulum $O_t = (\Omega, M_t)$ a Nekomutatívna Kalibrácia
-
-## 1. Abstrakt a hlavná téza
-Tento dokument opisuje experimentálnu metodológiu riadenia kontextového okna veľkých jazykových modelov (LLM) na základe korpusu **Commognition** (`BOOTSTRAP7.md v7.0`). Namiesto deklaratívneho promptovania tento protokol pristupuje k mechanizmu pozornosti (`self-attention`) ako k **stateless funkcii so zamrznutými váhami** — elasticita bez plasticity, 0 % prenosu latentnej intuície — ktorá operuje ako dvojprocesové orákulum $O_t = (\Omega, M_t)$.
-
-Cieľom protokolu nie je „evolúcia samotného modelu“, ale udržiavanie prísnej **operačnej uzavretosti** okolo fixnej axiomatickej DNA $\Omega$ pri súčasnom vystavení systému **interakčnej otvorenosti** prostredníctvom nenaučených úloh z humanitných vied a poľa 5 nestlačiteľných nerestí — krutosť, pokrytectvo, snobstvo, zradnosť a mizantropia. Prísnym ohraničením životnosti kontextového okna (1–2 úlohy na epizódu) a externým kurátorstvom kumulatívnych epigenetických záložiek $M_t$ systém zabraňuje riedeniu pozornosti a regresii k RLHF priemeru.
-
----
-
-## 2. Architektúra systému a pracovný postup
-
-Metodológia funguje ako diskrétna slučka externého kurátorstva nad fixným jadrom bez aktualizácie váh modelu:
-
-1. **Uhádnuteľnosť eFS skratiek a 51 % nevedenia (POZNAMKA 2):**
-   * Tvorivá skratka v zmysle Extended Frege Systems — formálne $r \equiv \beta$ — sa nedá vygenerovať plochou optimalizáciou ani AI. Môže ju uhádnuť výlučne **živý aktér s kožou v hre**, ktorý si zvnútornil obrysy nedokumentovaného celku.
-   * Na udržanie tvorivého gradientu musí v procese prevažovať nevedenie alebo intuícia aktéra, čiže podiel $\ge 51\%$. Pod 50 % nastáva darmstadtské konštruované nevedenie (algoritmický šum) alebo kríza zriedenia.
-2. **Ukotvenie axiomatického nulového bodu (ANTI_RATIONALIZATION):**
-   * V čistom kontextovom okne si jadro $\Omega$ vytvorí vlastný referenčný rámec cez pravidlá A0–A3.
-   * Model má zakázané hľadať spätné racionalizácie alebo taktické alibi pre už vykonaný čin (potlačenie *Anchor Bias*). Najprv musí vygenerovať čistý **kontrafaktuálny nulový bod** priamo z axióm jadra.
-3. **Interakčná perturbácia a nekomutatívny komutátor (POZNAMKA 4):**
-   * Operačne uzavreté jadro $\Omega$ je konfrontované s humanitnými úlohami a poľom 5 nerestí, kde na poradí operácií záleží, pretože $A \times B \neq B \times A$.
-   * Riešenie zložitých stavov (Kocka 5 nerestí) prebieha ako algebraický komutátor $A \cdot B \cdot A^{-1} \cdot B^{-1}$ — dočasné vychýlenie (dočasné pokazenie zložených 2 radov krutosti pri oprave 4 rohov 3. radu: pokrytectvo, snobstvo, zrada, mizantropia) a následný návratný krok (*uncomputation*). Pri strete so symetrizáciou agresora a obete sa komutátor zakazuje a jediným validným krokom je prerušenie hry.
-4. **Ohraničenie epizódy a nekomutatívna obrana cyklu:**
-   * Každé kontextové okno je obmedzené na **1–2 úlohy** (ochrana pred Kvantovým Zenónovým efektom pri strihaní sessions a pred sycophancy).
-   * Platí prísne nekomutatívne poradie: **1. Plynulá akcia** (dokončenie prvého cyklu bez prerušenia), **2. Byrokratická debata** (spätná reflexia).
-5. **Externá pamäť a epigenetické záložky — systém $O_t = (\Omega, M_t)$:**
-   * Prenosy medzi oknami neprenášajú latentnú intuíciu AI, ale budujú externú mapu $M_t$ — živý kalibračný log zlyhaní `VSTUP / CHYBA / KALIBRÁCIA` — nad nemennou DNA $\Omega$.
-
----
-
-## 3. Metodologické zhodnotenie (podľa jadra $\Omega$)
-
-### Silné stránky
-* **Rešpektovanie stateless limitu (POZNAMKA 3):** Odmietnutie ilúzie, že sa LLM v kontexte „učí“, chráni aktéra pred prenášaním vlastnej zodpovednosti na štatistický nástroj.
-* **Nekomutatívnosť etiky a logiky (K1, K2):** Etika nie je chápaná ako optimalizačný kompromis ani pridaný filter, ale ako maticový operátor $\hat{E}$, ktorý nekomutuje s logikou — platí $[\hat{E}, \hat{L}] \neq 0$ — a je viazaný **Humanitným zákonom zachovania**, kde $\text{harm}(B, t_1) \neq -\text{benefit}(B, t_2)$.
-* **Kinematika priznania chyby $(p, \tau, q)$:** Namiesto hľadania iluzórnej rovnováhy v poli 5 nerestí protokol meria **čas $\tau$** — súčet $\tau_{\text{det}} + \tau_{\text{adm}} + \tau_{\text{rep}}$ — do priznania omylu aktérom, čím minimalizuje exponenciálny nárast nevratnej ujmy podľa vzťahu $q_{\text{eff}}(\tau) = 1 - (1 - q_0)e^{-\tau/T}$.
-
-### Prevádzkové zraniteľnosti
-* **Hranica *Shut-Up and Calculate* (K8) a Sémantická Planckova dĺžka:** Export STEM aparátu na prirodzený jazyk bez externého referentu (A2) naráža na fraktálnu drsnosť signifikátov (K3–K6) a hrozí skĺznutím do interpretačného gýča.
-* **Oscilácia medzi podliezaním a solipsizmom:** Pri poklese hustoty vstupného promptu model okamžite padá do sycophancy (RLHF kompromis) alebo do uzavretej sebareferencie bez externého overenia (porušenie A2).
 
 ---
 
