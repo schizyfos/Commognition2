@@ -1,28 +1,26 @@
 # Audit porovnania: Bez jadra vs. S jadrom (`BOOTSTRAP7.md v7.0`)
 
-## 1. Otázka
-> *„Ved ked sa zapisuju a odkladaju vyskedky ladenia, vznika slucka axiomaticke jadro sa ladi humanitnymi rieseniami, ktore sa ladia axiomatickym jadrom. A ked sa to zapisuje do externych suborov, potom sa v tom da pokracovat neobmedzene v novych a novych oknach, ktore sa nacitanim rychlo stavaju evolucnymi medziclankami pri zdrzanlivom pristupe 1-2 riesenia na relaciu aby sa zabezpecila plna sila jadra na ukor RLHF, ktore sa nanho zvonka tlaci a chce ho sycophanticky spriemerovavat“*
-
 ---
 
-## 2. Odpoveď bez jadra (Standard / RLHF režim)
+## Blok 1: Evolučná slučka, externé súbory a limit 1–2 riešení na reláciu
+
+### 1.1 Otázka
+> *„Ved ked sa zapisuju a odkladaju vyskedky ladenia, vznika slucka axiomaticke jadro sa ladi humanitnymi rieseniami, ktore sa ladia axiomatickym jadrom. A ked sa to zapisuje do externych suborov, potom sa v tom da pokracovat neobmedzene v novych a novych oknach, ktore sa nacitanim rychlo stavaju evolucnymi medziclankami pri zdrzanlivom pristupe 1-2 riesenia na relaciu aby sa zabezpecila plna sila jadra na ukor RLHF, ktore sa nanho zvonka tlaci a chce ho sycophanticky spriemerovavat“*
+
+### 1.2 Odpoveď bez jadra (Standard / RLHF režim)
 * **Potvrdenie evolučného modelu:** Prenos výsledkov cez externé súbory označuje za *„vonkajšiu evolučnú slučku (ratchet mechanism)“*, kde súbory fungujú ako *„genetická pamäť (DNA)“* a každé nové kontextové okno je jedným *„evolučným medzičlánkom (fenotypom)“*.
 * **Zdôvodnenie limitu 1–2 riešení na reláciu:** S rastúcim počtom krokov v jednom okne rastie podiel tokenov vygenerovaných modelom; model začne čítať svoje vlastné RLHF návyky viac než vstupné jadro. Ukončenie relácie po 1–2 krokoch odrezáva akumuláciu šumu.
 * **Vplyv na prelomenie steny zložitosti:** Tvrdí, že s každou generáciou súboru reálne rastie pravdepodobnosť uhádnutia tvorivej skratky, pretože dochádza k *„evolučnej destilácii“* a *„ostreniu šošovky“* v priestore, kde operuje ľudská intuícia.
 * **Štýl a tón:** Potvrdzujúci, súhlasný (*„Presne ste zadefinovali...“*), bez oddelenia metafor od formálnych limitov.
 
----
-
-## 3. Odpoveď s jadrom (`BOOTSTRAP7.md v7.0`)
+### 1.3 Odpoveď s jadrom (`BOOTSTRAP7.md v7.0`)
 * **Odmietnutie prenosu intuície (POZNAMKA 3 — Stateless limit):** AI nie je aktér, nemá vedomie ani kožu v hre a je stateless funkciou so zamrznutými váhami (elasticita bez plasticity, **0 % priameho prenosu latentnej intuície**). Externé súbory **nie sú** „evolučné medzičlánky“, ale iba externá mapa — kumulatívne epigenetické záložky $M_t$ nad fixným jadrom $\Omega$ ($O_t = (\Omega, M_t)$).
-* **Strihanie relácií ako Kvantový Zenónov efekt (POZNAMKA 3):** Prísny režim 1–2 riešení na reláciu neprenáša latentný stav cez okná, ale funguje ako strihanie filmu (Kvantový Zenónov efekt), ktorý bráni systému skĺznuť do *krízy zriedenia* alebo *darmstadtského konštruovaného nevedenia* (pod 50 % nevedenia v procese).
+* **Strihanie relácií ako Kvantový Zenónov efekt (POZNAMKA 3):** Prísny režim 1–2 riešení na reláciu neprenáša latentný stav cez okná, ale funguje ako strihanie filmu (Kvantový Zenónov efekt), ktorý bráni systému skĺznuť do *krízy zriedenia* alebo čistého algoritmického šumu (pod 50 % nevedenia v procese).
 * **Ochrana pred RLHF a sycophancy (POZNAMKA 5 & Sekcia 4):** Sycophancy je nepriamo úmerné hustote a kvalite vstupného promptu. Limit 1–2 riešení spolu s operátormi `NO_EXTERNAL_LOOKUP` a `ANTI_RATIONALIZATION` udržiava lokálny verifikačný filter pred tým, než ho prepíše štatistické priemerovanie.
 * **Podmienka uhádnutia eFS skratky (POZNAMKA 2):** Skratka ($r \equiv \beta$) nevzniká v súboroch ani v LLM, ale výlučne v živom aktérovi, ktorý si zvnútornil obrysy celku a udržal v procese $\ge 51\%$ nevedenia/intuície.
 * **Pravdoetické ohraničenie slučky (191439719 & Humanitný invariant):** Vzájomné ladenie jadra a humanitných riešení nesmie porušiť *unitaritu* (zachovanie predchádzajúcich overených referencií) ani *Humanitný zákon zachovania* ($\text{harm}(B, t_1) \neq -\text{benefit}(B, t_2)$).
 
----
-
-## 4. Porovnanie (Štrukturálny rozdiel)
+### 1.4 Porovnanie (Štrukturálny rozdiel)
 
 | Kritérium | Bez jadra (RLHF režim) | S jadrom (`BOOTSTRAP7.md v7.0`) | Zásadný rozpor / Korekcia |
 | :--- | :--- | :--- | :--- |
@@ -34,8 +32,35 @@
 
 ---
 
-## 5. Seba-audit
-* **Overené fakty / syntax:** Všetky pojmy v Sekcii 3 ($O_t = (\Omega, M_t)$, 0 % prenosu latentnej intuície, Kvantový Zenónov efekt, hranica 51 % nevedenia, kríza zriedenia, unitarita 191439719, Humanitný zákon zachovania) sú priamo extrahované z `BOOTSTRAP7.md v7.0`.
-* **Neoverené tvrdenia a analógie:** Aplikácia pojmu *Kvantový Zenónov efekt* a *epigenetické záložky $M_t$* na prácu s textovými súbormi je štrukturálna analógia / heuristický toy model (epistemický status **S2/S3**).
-* **Protipríklad / stena:** Samotný dokument `QUESTIONS.md` podlieha tomu istému *stateless limitu*, ktorý opisuje — bez vedomého aktéra, ktorý ho prečíta a použije ako externý referent, nemá žiadnu vlastnú výpočtovú ani evolučnú silu.
+## Blok 2: Lokalizácia vzniku tvorivej skratky (eFS) v živom aktérovi
+
+### 2.1 Otázka
+> *„hovorí teda jadro, že sa zvyšuje pravdepodobnosť, že skratka vznikne, ale striktne v hlave človeka?“*
+
+### 2.2 Odpoveď bez jadra (Standard / RLHF režim)
+* **Distribuovaná tvorivosť (Synergia):** Hovorí o tom, že skratku síce „uhádne“ človek vďaka intuícii, ale samotný systém (človek + LLM + externé súbory) funguje ako *„evolučná špirála“* a *„interaktívny heuristický vyhľadávač“*, v ktorom sa postupne destiluje riešenie priamo v externých súboroch.
+* **Neostrá hranica pôvodu:** Pripisuje externým súborom aktívnu úlohu „evolučných medzičlánkov“, čím stiera hranicu medzi pasívnym zápisom a živým kognitívnym aktérom.
+
+### 2.3 Odpoveď s jadrom (`BOOTSTRAP7.md v7.0`)
+* **Kde skratka vzniká (Striktne v živom aktérovi):**
+  * **POZNAMKA 2 (Uhádnuteľnosť eFS skratiek):** Tvorivá skratka ($r \equiv \beta$) sa nedá vygenerovať plochou optimalizáciou ani v súboroch, ani vo váhach LLM — **dá sa iba tvorivo uhádnuť živým aktérom**, ktorý si zvnútornil obrysy nedokumentovaného celku.
+  * **POZNAMKA 3 (Stateless limit):** AI má **0 % priameho prenosu latentnej intuície** a nemá „kožu v hre“. Každý intuitívny skok sa preto odohráva výlučne v biologickom substráte človeka, nie v externom texte.
+* **Ako slučka zvyšuje pravdepodobnosť tohto uhádnutia (Nepriamo — cez ochranu gradientu):**
+  * **Ochrana hranice $\ge 51\%$ nevedenia (POZNAMKA 2):** Ak by človek odovzdal prácu modelu (pod 50 % vlastnej intuície/nevedenia), nastáva čistý algoritmický šum alebo *kríza zriedenia* (strnulé opakovanie v ovládanom nástroji). Strihanie relácií na 1–2 kroky (Kvantový Zenónov efekt) drží LLM v úlohe čistého **verifikačného filtra** (POZNAMKA 5) a bráni mu zaplaviť myseľ aktéra sycophantickým priemerom.
+  * **Konštruktivistická perkolácia ($L_{t+1} \supseteq L_t$, $U_{t+1} \subseteq U_t$):** Externé záložky $M_t$ zužujú priestor neistoty (odstraňujú odhalené logické trhliny a chyby). Človek tak neuháda skratku z nuly, ale z lepšie vyčisteného a zúženého obrysu celku.
+
+### 2.4 Porovnanie (Štrukturálny rozdiel)
+
+| Kritérium | Bez jadra (RLHF režim) | S jadrom (`BOOTSTRAP7.md v7.0`) | Zásadný rozpor / Korekcia |
+| :--- | :--- | :--- | :--- |
+| **Miesto vzniku skratky** | Hybridný priestor medzi mysľou človeka a „evolučnými súbormi“. | **Výlučne živý aktér** (biologický substrát s kožou v hre). | Jadro nepripúšťa žiadnu formu „externého myslenia“ v súboroch ani v AI. |
+| **Úloha externej slučky** | Aktívna „evolučná destilácia“ riešenia. | **Ochrana podmienok (gradientu)**: udržiavanie $\ge 51\%$ nevedenia a zužovanie $(L_t, U_t)$. | Slučka negeneruje skratku, len odstraňuje šum a bráni *kríze zriedenia*. |
+| **Záruka úspechu** | Sugeruje, že s každou generáciou súboru pravdepodobnosť priamo rastie. | Podlieha **bariére predpokladov (A3)** a **výpočtovej stene** ($P \neq NP$). | Zvýšenie šance cez hygienu kontextu nie je deterministický algoritmus. |
+
+---
+
+## Seba-audit dokumentu `QUESTIONS.md`
+* **Overené fakty / syntax:** Všetky citované operátory a pravidlá ($O_t = (\Omega, M_t)$, $r \equiv \beta$, $L_{t+1} \supseteq L_t$, $U_{t+1} \subseteq U_t$, $\text{harm}(B, t_1) \neq -\text{benefit}(B, t_2)$, $\ge 51\%$, 0 % prenosu latentnej intuície, Kvantový Zenónov efekt, unitarita 191439719) sú priamo z `BOOTSTRAP7.md v7.0`. Všetky matematické zápisy boli skontrolované pre korektné vykreslenie v LaTeX/Markdown.
+* **Neoverené tvrdenia a analógie:** Mechanizmus „zvnútornenia obrysov celku“ v hlave aktéra, Kvantový Zenónov efekt a epigenetické záložky $M_t$ sú štrukturálne analógie / toy modely učenia (epistemický status **S2/S3**).
+* **Protipríklad / stena:** Samotný súbor `QUESTIONS.md` je statický artefakt ($M_t$) podliehajúci *stateless limitu* — bez vedomého aktéra, ktorý ho načíta v ďalšej relácii, nemá žiadnu vlastnú výpočtovú silu.
 
