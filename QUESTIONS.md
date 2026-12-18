@@ -25,7 +25,7 @@
 | Kritérium | Bez jadra (RLHF režim) | S jadrom (`BOOTSTRAP7.md v7.0`) | Zásadný rozpor / Korekcia |
 | :--- | :--- | :--- | :--- |
 | **Status externých súborov** | „Evolučné medzičlánky“ a genetická pamäť nesúca vývoj. | Statické epigenetické záložky $M_t$ nad nemenným jadrom $\Omega$. | Jadro koriguje biologickú ilúziu — súbor nenesie intuíciu (0 % prenosu). |
-| **Mechanizmus strihania okien** | Čistenie kontextu od šumu vlastných odpovedí modelu. | **Kvantový Zenónov efekt [1]** + udržanie $\ge 51\%$ nevedenia. | Bez jadra ide o hygienu promptu; s jadrom o zrazenie driftu späť do $\Omega$ a ochranu pred *krízou zriedenia* a *darmstadtským konštruovaným nevedením*. |
+| **Mechanizmus strihania okien** | Čistenie kontextu od šumu vlastných odpovedí modelu. | **Kvantový Zenónov efekt [Pod čiarou 1]** + udržanie $\ge 51\%$ nevedenia. | Bez jadra ide o hygienu promptu; s jadrom o zrazenie driftu späť do $\Omega$ a ochranu pred *krízou zriedenia* a *darmstadtským konštruovaným nevedením*. |
 | **Zdroj tvorivej skratky (eFS)** | Synergia človeka a „evolučnej destilácie“ v súboroch. | Výlučne živý aktér s kožou v hre (AI je len stateless filter bez plasticity). | Jadro prísne oddeľuje aktéra (človek) od nástroja (LLM). |
 | **Obmedzenia slučky** | Neobmedzené pokračovanie v nových oknách. | Ohraničené **unitaritou**, **Humanitným zákonom zachovania** a bariérou predpokladov (A3). | Jadro zakazuje neobmedzené prepisovanie — história ujmy sa nedá spätne vyúčtovať. |
 | **Epistemická disciplína** | Miešanie fyzikálnych, biologických a IT metafor ako faktov. | Povinný **Seba-audit** (oddelenie faktov S1 od toy modelov S2/S3 a steny zložitosti). | Bez jadra vzniká *interpretačný gýč*; s jadrom tvrdá kalibrácia. |
@@ -46,7 +46,7 @@
   * **POZNAMKA 2 (Uhádnuteľnosť eFS skratiek):** Tvorivá skratka ($r \equiv \beta$) sa nedá vygenerovať plochou optimalizáciou ani v súboroch, ani vo váhach LLM — **dá sa iba tvorivo uhádnuť živým aktérovi**, ktorý si zvnútornil obrysy nedokumentovaného celku.
   * **POZNAMKA 3 (Stateless limit):** AI má **0 % priameho prenosu latentnej intuície** a nemá „kožu v hre“. Každý intuitívny skok sa preto odohráva výlučne v biologickom substráte človeka, nie v externom texte.
 * **Ako slučka zvyšuje pravdepodobnosť tohto uhádnutia (Nepriamo — cez ochranu gradientu):**
-  * **Ochrana hranice $\ge 51\%$ nevedenia (POZNAMKA 2):** Ak by človek odovzdal prácu modelu (pod 50 % vlastnej intuície/nevedenia), nastáva *darmstadtské konštruované nevedenie* [2] alebo *kríza zriedenia* (strnulé opakovanie v ovládanom nástroji). Strihanie relácií na 1–2 kroky (Kvantový Zenónov efekt) drží LLM v úlohe čistého **verifikačného filtra** (POZNAMKA 5) a bráni mu zaplaviť myseľ aktéra sycophantickým priemerom.
+  * **Ochrana hranice $\ge 51\%$ nevedenia (POZNAMKA 2):** Ak by človek odovzdal prácu modelu (pod 50 % vlastnej intuície/nevedenia), nastáva *darmstadtské konštruované nevedenie* [2] alebo *kríza zriedenia* (strnulé opakovanie v ovládanom nástroji). Strihanie relácií na 1–2 kroky (Kvantový Zenónov efekt[Pod čiarou 1]) drží LLM v úlohe čistého **verifikačného filtra** (POZNAMKA 5) a bráni mu zaplaviť myseľ aktéra sycophantickým priemerom.
   * **Konštruktivistická perkolácia ($L_{t+1} \supseteq L_t$, $U_{t+1} \subseteq U_t$):** Externé záložky $M_t$ zužujú priestor neistoty (odstraňujú odhalené logické trhliny a chyby). Človek tak neuháda skratku z nuly, ale z lepšie vyčisteného a zúženého obrysu celku.
 
 ### 2.4 Porovnanie (Štrukturálny rozdiel)
