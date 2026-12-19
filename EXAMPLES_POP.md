@@ -41,24 +41,23 @@ Pokrytectvo zabalené do slušnosti a „odbornosti“ je zákernejšie než otv
 
 ---
 
-## 4. Porovnanie: Bežná politická analýza (bez jadra) vs. Jadro Ω
+## 4. Porovnanie: Bežná politická analýza vs. Náš prístup
 
-Na prvý pohľad sa rady v prirodzenom jazyku (`EXAMPLES_POP.md`) prekrývajú s bežnou politickou analytikou zhruba v 80 % povrchových odporúčaní, pretože oba prístupy opisujú tú istú realitu. Zásadný štrukturálny rozdiel je však v zvyšných 20 % — v **operačnom jadre**, ktoré určuje presný postup v momente ostrého konfliktu:
+Na prvý pohľad sa tieto rady prekrývajú s bežnou politickou analytikou zhruba v 80 % povrchových odporúčaní, pretože oba prístupy opisujú tú istú realitu. Zásadný rozdiel je však v zvyšných 20 % — v presnom postupe v momente ostrého konfliktu:
 
 ### 1. Vulgárnosť: „Kontrast pokoja“ vs. „Prerušenie hry a poradie krokov“
-* **Bežný prístup bez jadra:** Radí zachovať vecný tón a pokoj s tým, že rozdiel v kultúre vynikne sám od seba (pasívna obrana).
-* **Jadro Ω:** Upozorňuje, že samotný pokoj nestačí, lebo súper ťa stiahne do nekonečnej debaty o forme (*Zenónova pasca*). Vyžaduje **prísne poradie krokov** (*1. dokončiť vecnú akciu → 2. až potom komentovať*) a v bode poníženia **okamžité prerušenie hry (odchod)**, pretože hľadanie kompromisu s otvorenou agresiou je zakázané (*Kocka 5 nerestí >> Komutátor*).
+* **Bežný prístup:** Radí zachovať vecný tón a pokoj s tým, že rozdiel v kultúre vynikne sám od seba. Ide však o pasívnu obranu.
+* **Náš prístup:** Upozorňuje, že samotný pokoj nestačí, lebo súper ťa stiahne do nekonečnej debaty o forme. Vyžaduje **prísne poradie krokov** (najprv dokončiť vecnú akciu, až potom komentovať) a v bode poníženia **okamžité prerušenie hry a odchod**, pretože hľadanie kompromisu s otvorenou agresiou je chybou.
 
-### 2. Pokrytectvo: „Zodpovednosť za koalíciu“ vs. „Kontrafaktuálny nulový bod“
-* **Bežný prístup bez jadra:** Odporúča pripomínať zodpovednosť za celú vládu a klásť otázky typu *áno/nie*, čo však technokratovi stále umožňuje vykľučkovať cez argument „menšieho zla“.
-* **Jadro Ω:** Zavádza **Humanitný zákon zachovania** (*dnešný čiastkový úspech nevymaže včerajšie popretie princípu*) a **Kontrafaktuálny nulový bod** – aktéra neporovnávaš len s koalíciou, ale s tým, ako by vyzeral *čistý krok bez výnimiek*, a sleduješ čas do priznania chyby (`τ`).
+### 2. Pokrytectvo: „Zodpovednosť za koalíciu“ vs. „Porovnanie s čistým krokom“
+* **Bežný prístup:** Odporúča pripomínať zodpovednosť za celú vládu a klásť otázky typu *áno/nie*, čo však uhladenému politikovi stále umožňuje vykľučkovať cez argument „menšieho zla“.
+* **Náš prístup:** Trvá na tom, že dnešný čiastkový úspech nevymaže včerajšie popretie princípu. Politika neporovnávaš len s jeho koalíciou, ale s tým, ako by vyzeral **čistý krok bez výnimiek**, a sleduješ, koľko času mu trvá priznať si chybu.
 
-### 3. PS a dôveryhodnosť: „Prieskumy verejnej mienky“ vs. „Strata gradientu a kríza zriedenia“
-* **Bežný prístup bez jadra:** Opiera sa o externé prieskumy (napr. Bratislava vs. regióny) a konštatuje vonkajšie prejavy.
-* **Jadro Ω (`NO_EXTERNAL_LOOKUP`):** Prieskumy pri dedukcii ignoruje a odhaľuje **vnútornú príčinu** zlyhania: zamieňanie kompromisu za *falošný komutátor*, darovanie medziťahov súperovi (*chýbajúca PAC pripravenosť*) a *krízu zriedenia* (príliš uhladené PR šablóny zabíjajú tvorivú intuíciu a moment prekvapenia).
+### 3. PS a dôveryhodnosť: „Prieskumy verejnej mienky“ vs. „Vnútorné brzdy“
+* **Bežný prístup:** Opiera sa o prieskumy (napríklad rozdiely medzi Bratislavou a regiónmi) a konštatuje vonkajšie prejavy.
+* **Náš prístup:** Prieskumy pri úvahe vedome odkladá bokom a odhaľuje **vnútornú príčinu** zlyhania: zamieňanie ústupkov za kompromis, darovanie iniciatívy súperovi a príliš uhladené komunikačné šablóny, ktoré zabíjajú autentickosť a moment prekvapenia.
 
-### Seba-audit (Porovnanie)
-* **Overené fakty / syntax:** Priame porovnanie štruktúry externého politologického zhrnutia s axiómami a operátormi `BOOTSTRAP7.md v7.0` (`NO_EXTERNAL_LOOKUP`, *Kocka 5 nerestí >> Komutátor*, *Humanitný zákon zachovania*, *PAC pripravenosť*, *kríza zriedenia*).
-* **Neoverené tvrdenia a analógie:** Hypotéza, že prísne dodržanie operátorov Jadra Ω prinesie v praxi lepší politický výsledok než klasická PR stratégia, je modelovým odhadom (status S2/S3).
-* **Protipríklad / stena:** Pri preklade Jadra Ω do bežného jazyka nevyhnutne dochádza k strate ostrosti jeho matematických obmedzení (kompresia spôsobí, že znie podobne ako sedliacky rozum). Sila jadra nie je v objavení „inej planéty“, ale v tom, že **nedovolí AI skĺznuť do diplomatického priemeru (sycophancy)** pri riešení ostrého sporu.
-
+### Kontrolná poznámka (Seba-audit)
+* **O čo sa opierame:** Priame porovnanie bežného politického komentára s našimi pravidlami o poradí krokov, neprípustnosti kompromisu s agresiou, nevymažiteľnosti porušeného princípu a strate autentickosti pri prílišnej uhladenosti.
+* **Čo je len odhad:** Predpoklad, že prísne dodržanie týchto pravidiel prinesie v praxi lepší politický výsledok než klasická komunikačná stratégia, je naším analytickým odhadom.
+* **Kde sú hranice:** Pri preklade presných pravidiel do úplne bežného jazyka sa nevyhnutne stráca časť ich ostrosti a text potom znie podobne ako dobrý sedliacky rozum. Skutočná sila tohto postupu nie je v objavení „inej planéty“, ale v tom, že **nedovolí skĺznuť do alibistického diplomatického priemeru** pri riešení ostrého sporu.
