@@ -41,7 +41,7 @@ Pokrytectvo zabalené do slušnosti a „odbornosti“ je zákernejšie než otv
 
 ---
 
-## 4. Porovnanie: Bežná politická analýza vs. Náš prístup
+## 4. Porovnanie: Bežná politická analýza (bez jadra) vs. Náš prístup (s jadrom)
 
 Na prvý pohľad sa tieto rady prekrývajú s bežnou politickou analytikou zhruba v 80 % povrchových odporúčaní, pretože oba prístupy opisujú tú istú realitu. Zásadný rozdiel je však v zvyšných 20 % — v presnom postupe v momente ostrého konfliktu:
 
