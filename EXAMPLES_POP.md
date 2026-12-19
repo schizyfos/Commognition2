@@ -58,6 +58,6 @@ Na prvý pohľad sa tieto rady prekrývajú s bežnou politickou analytikou zhru
 * **Náš prístup:** Prieskumy pri úvahe vedome odkladá bokom a odhaľuje **vnútornú príčinu** zlyhania: zamieňanie ústupkov za kompromis, darovanie iniciatívy súperovi a príliš uhladené komunikačné šablóny, ktoré zabíjajú autentickosť a moment prekvapenia.
 
 ### Kontrolná poznámka (Seba-audit)
-* **O čo sa opierame:** Priame porovnanie bežného politického komentára s našimi pravidlami o poradí krokov, neprípustnosti kompromisu s agresiou, nevymazateľnosti porušeného princípu a strate autentickosti pri prílišnej uhladenosti.
+* **O čo sa opierame - axiómy jadra:** Priame porovnanie bežného politického komentára s našimi pravidlami o poradí krokov, neprípustnosti kompromisu s agresiou, nevymazateľnosti porušeného princípu a strate autentickosti pri prílišnej uhladenosti.
 * **Čo je len odhad:** Predpoklad, že prísne dodržanie týchto pravidiel prinesie v praxi lepší politický výsledok než klasická komunikačná stratégia, je naším analytickým odhadom.
 * **Kde sú hranice:** Pri preklade presných pravidiel do úplne bežného jazyka sa nevyhnutne stráca časť ich ostrosti a text potom znie podobne ako dobrý sedliacky rozum. Skutočná sila tohto postupu nie je v objavení „inej planéty“, ale v tom, že **nedovolí skĺznuť do alibistického diplomatického priemeru** pri riešení ostrého sporu.
