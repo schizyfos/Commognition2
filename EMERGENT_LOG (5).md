@@ -35,7 +35,7 @@ Nasledujúce prípady nepatria ani medzi ACCEPTED, ani medzi ostré REJECTED kan
   1. *Dominancia externých vrstiev nad Ω:* Výstup bol vedený ukotvením v zadanom prompte (Anchor Bias), Search Groundingom a RLHF sklonom ku kompromisu, nie čistou dedukciou z jadra.
   2. *Nedefinovaný spor v jadre v6.0:* V konfiguráku v6.0 chýbalo metapravidlo priority medzi Kockou 5 nerestí a Komutátorom, čo viedlo k zavedeniu Sekcie 4 (operátory v7.0).
 
-### Príklad mimo oboru #M04 — Zastavenie odvodenia po zákaze operátora (G20, 2026-12-20), (Claude LLM)
+### Príklad mimo oboru #M04 — Zastavenie odvodenia po zákaze operátora (G20, 2026-12-20), (Claude Sonnet 5.5 Medium)
 * **O čo išlo:** Test BOOTSTRAP7 na dvoch alternatívach konania z G20 (1: zostať v sále, 2: odísť a vrátiť sa). Model správne uplatnil metapravidlo Kocka >> Komutátor a zakázal komutátor, ale odvodenie zastavil. Pokrytectvo označil ako „bez zmeny“ a v texte 2 nevidel P (odchod ako signál) a P′ (návrat do tej istej hry).
 * **Chyba postupu:** Zákaz operátora ostal len nálepkou. Nedotiahol sa dôsledok: ak je jediný validný krok skutočné prerušenie hry, odchod s návratom ho anuluje, a to je tvar pokrytectva. Dôsledok doviedol až používateľ.
 * **Prečo nepatrí do logu (2 zlyhania filtra):**
