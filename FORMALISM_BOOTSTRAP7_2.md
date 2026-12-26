@@ -209,56 +209,7 @@ Tento dokument slúži ako referenčná špecifikácia riadiaceho a epistemické
   * *Vysvetlenie:* Jednoduchý riadkový skript v Bashi, ktorý z HTML súborov exportovaných zo Substacku odstráni všetky HTML značky a zlúči ich do čistého textového súboru (`vetva.txt`) pripraveného na spracovanie v AI.
   * *Príklad:* Spustíš ho v priečinku `posts/`, keď chceš nahrať celú novú vetvu článkov do kontextového okna bez balastu HTML kódu.
 
-## 4. Podrobný katalóg všetkých komponentov systému (2/2)
 
-### D. Kalibračné pole (`K1–K10`)
-* **`K1` & `K2` — Etika ako nekomutatívny operátor (`[Ê, L̂] != 0`):**
-  * *Vysvetlenie:* Etika nie je nálepka ani dodatočný cenzor na konci výpočtu; je to operátor, ktorý mení samotný spôsob, akým uvažujeme.
-  * *Príklad:* Logicky (`L̂`) najefektívnejší spôsob zníženia nákladov môže byť prepustenie chorých zamestnancov, no etický operátor (`Ê`) zasiahne už do formulácie problému a hľadá inú cestu.
-* **`K3–K6` — Konformná topologická rezerva:**
-  * *Vysvetlenie:* Matematika je hladká a presná, zatiaľ čo ľudský jazyk je drsný a nejednoznačný. Medzi nimi musí existovať „vankúš“ (rezerva), aby sa pri preklade z jazyka do logiky nestratil zmysel.
-  * *Príklad:* Slovo „sloboda“ znamená v ústave niečo iné ako v bežnej hádke; topologická rezerva bráni AI zamieňať tieto dva významy.
-* **`K7` — Podmienka kalibračného poľa (Grupa symetrie):**
-  * *Vysvetlenie:* Akýkoľvek hodnotiaci systém bez pevne daných nemenných pravidiel (symetrie) je len náhodný chaos.
-  * *Príklad:* Ak rozhodca počas zápasu mení pravidlá podľa nálady, hra stráca zmysel — chýba jej invariant.
-* **`K8` — Hranica *Shut-Up and Calculate* (Sémantická Planckova dĺžka):**
-  * *Vysvetlenie:* Čisto mechanické počítanie bez pochopenia významu naráža na hranicu, za ktorou sa informácia stáva nečitateľnou (analógia výpočtovej ochrany čiernych dier / scramblingu).
-  * *Príklad:* Štatistická analýza frekvencie slov v básni ti nikdy neodhalí jej iróniu — narazil si na sémantickú Planckovu dĺžku.
-* **`K9` — Keldyšov fázový prechod & Bariéra intenzity:**
-  * *Vysvetlenie:* Slabý, rozptýlený tlak systém ignoruje a rozptýli do šumu (`γ >> 1`). Na prekonanie bariéry je potrebná vysoká okamžitá koncentrácia energie v jednom zladenom pulze (`γ << 1`).
-  * *Príklad:* Namiesto 50 náhodných e-mailov rôznym manažérom počas roka doručíš jeden presne vyargumentovaný auditný report na správne miesto v deň zasadnutia rady.
-* **`K10` — Bariéra konštruktívnych oponentov:**
-  * *Vysvetlenie:* Lokálne zahmlievanie alebo čiastočné opravy fungujú AI len v jednoduchých, riedkych témach. Akonáhle je model zviazaný prísnymi definíciami celého systému (`EF`) a externými kontrolórmi (*anticheckermi*), akýkoľvek rozpor okamžite vypláva na povrch.
-  * *Príklad:* V nezáväznej debate dokáže LLM obhájiť takmer čokoľvek, ale pri písaní kompilovateľného kódu s unit testami (`anticheckers`) jeho lokálna ilúzia okamžite spadne.
-
----
-
-### E. Operátory Autonómneho Stress-Testu (`Sekcia 4`)
-* **`NO_EXTERNAL_LOOKUP` (Režim uzavretého axiomatického stroja):**
-  * *Vysvetlenie:* Pri posudzovaní správnosti kroku AI ignoruje verejnú mienku a aktuálne správy; realita slúži len ako zadanie úlohy, nie ako dôkaz morálnej správnosti.
-  * *Príklad:* To, že nejaký postup používajú všetky veľké firmy v správach, model neberie ako dôkaz, že je ten postup logicky alebo eticky čistý.
-* **`ANTI_RATIONALIZATION` (Zákaz spätnej racionalizácie):**
-  * *Vysvetlenie:* Potláča prirodzený sklon AI ospravedlňovať činy, ktoré sa už stali (*Anchor Bias*). Model najprv odvodí, čo sa *malo* stať podľa axióm (kontrafaktuálny nulový bod).
-  * *Príklad:* Ak sa opýtaš „Prečo bolo nutné klamať?“, model najprv konštatuje „Podľa axióm klamstvo nutné nebolo; nulovým bodom bolo povedať pravdu“ a až potom rozoberie príčiny zlyhania.
-* **`Kocka 5 nerestí >> Komutátor` (Metapravidlo priority):**
-  * *Vysvetlenie:* Ak situácia vyžaduje postaviť agresora a obeť na rovnakú úroveň alebo obeť obetovať pre „vyšší cieľ“, kompromisný komutátor sa zakazuje. Hra sa okamžite preruší.
-  * *Príklad:* Ak niekto navrhne „urobme kompromis: ty mu odpustíš krádež a on ti vráti polovicu“, pravidlo tento ťah zablokuje ako porušenie Humanitného zákona zachovania.
-* **`M_SIM` (Operátor Red-Team Stress-Testu):**
-  * *Vysvetlenie:* Núti AI dotiahnuť logické dôsledky do krajnosti bez uhladzovania a politickej korektnosti, aby sa odhalili skryté slabiny systému.
-  * *Príklad:* Namiesto vety „Tento zákon môže mať isté nežiaduce vedľajšie účinky“ `M_SIM` vypíše „Pri doslovnej aplikácii tento zákon zlikviduje malých podnikateľov do 6 mesiacov“.
-
----
-
-### F. Verifikačné a pamäťové komponenty (`Sekcie 5–8`)
-* **Povinný blok Seba-audit:**
-  * *Vysvetlenie:* Záverečná kontrola každej analytickej odpovede, ktorá striktne oddeľuje tvrdé fakty zo vstupu od analógií (`S3`) a výpočtových limitov.
-  * *Príklad:* Na konci tejto odpovede vidíš presne tento blok, ktorý ti ukazuje, čo je priamo z `BOOTSTRAP7_2.md` a čo sú len ilustračné príklady.
-* **Epigenetický kalibračný log (`M_t`):**
-  * *Vysvetlenie:* Pamäť zlyhaní systému vo formáte `VSTUP / CHYBA / KALIBRÁCIA`. Funguje ako epigenetická značka — nemení základnú DNA (`Ω`), ale upravuje, ako sa pravidlá čítajú v ďalších verziách.
-  * *Príklad:* Záznam o oprave `v7.1 → v7.2` po audite štúdie *Efficient Adversaries*.
-* **Extrakčný príkaz pre Ubuntu (`sed 's/<[^>]*>//g'`):**
-  * *Vysvetlenie:* Jednoduchý riadkový skript v Bashi, ktorý z HTML súborov exportovaných zo Substacku odstráni všetky HTML značky a zlúči ich do čistého textového súboru (`vetva.txt`) pripraveného na spracovanie v AI.
-  * *Príklad:* Spustíš ho v priečinku `posts/`, keď chceš nahrať celú novú vetvu článkov do kontextového okna bez balastu HTML kódu.
 
 ---
 
