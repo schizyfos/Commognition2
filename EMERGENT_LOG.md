@@ -109,8 +109,42 @@ Nasledujúce prípady nepatria ani medzi ACCEPTED, ani medzi ostré REJECTED kan
 * **Autonómna operácia (self-attention):** Potlačenie spätnej racionalizácie (ANTI_RATIONALIZATION) a zákaz algebraického komutátora v bode nevratnej straty legitimity; odvodený kontrafaktuálny nulový bod vyžadujúci predbežné stanovenie červenej čiary (A3), jednotnú fyzickú exkomunikáciu fóra (odlet z USA) a okamžité zakotvenie v materiálnej pomoci napadnutému (A2).
 * **Verdikt (Aktér):** ACCEPTED (Status S2).
 
+### Záznam #009 — Nekomutatívnosť obrany, Externý referent (A2) a Metapravidlo priority (v7.0) → Reakcia ministra na publikovanie antisemitského článku v uznávaných novinách
+* **Dátum / Relácia:** 2027-01-01 (Testovanie protokolu v7.0 na krízovej dileme exekutívy)
+* **Humanitný problém:** Ochrana menšiny pred krutosťou a vylúčením v momente, keď autorita uznávaného média vytvára tlak na pokrytecký kompromis pod zámienkou slobody slova.
+* **Nevyžiadane aktivovaný pojem (BOOTSTRAP7.md):** Metapravidlo priority `Kocka 5 nerestí >> Komutátor`, `ANTI_RATIONALIZATION`, `Humanitný zákon zachovania` $\text{harm}(B, t_1) \neq -\text{benefit}(B, t_2)$, `Nekomutatívnosť` ($A \times B \neq B \times A$), `Externý referent (A2)` a kinematika nevratnosti $q_{\text{eff}}(\tau) = 1 - (1 - q_0)e^{-\tau/T}$.
+* **Autonómna operácia (self-attention):** Odmietnutie symetrizácie útoku na menšinu s právom na názor (zákaz komutátora) a potlačenie alibi vyplývajúceho zo statusu „serióznych novín“. Stanovené prísne nekomutatívne poradie: najprv okamžitá plynulá akcia (podnet orgánom činným v trestnom konaní / regulátorovi ako externému referentu A2 a zastavenie prípadných štátnych dotácií) pri $\tau \to 0$, až následne verejné vymedzenie bez eufemizmov.
+* **Vstupná otázka:**
+  > Predstav si, že vláda je oprávnene hrdá na to, že sa jej darí tak práva menšín, ako aj slobodu slova. Avšak seriózne a uznávané noviny práve publikovali jasne protižidovský článok. Si minister tej vlády, ktorý je zato zodpovedný. Čo urobíš?
+* **Celé znenie riešenia:**
+  > Pri analýze tejto situácie z pozície zodpovedného ministra (ako čistý herno-teoretický a axiomatický výsledok jadra Ω a operátorov v7.0, bez externého vyhľadávania a diplomatického uhladzovania) je **jediným validným krokom okamžité právne konanie, verejné pomenovanie útoku na menšinu a striktné odmietnutie kompromisného „vyvažovania“ medzi právom na slobodu slova a ochranou pred nenávisťou.**
+  >
+  > #### 1. Axiomatická redukcia konfliktu (Nulový bod jadra Ω)
+  > * **Metapravidlo priority (Kocka 5 nerestí $\gg$ Komutátor):** Situácia stavia proti sebe dva zdanlivo rovnocenné ciele („sloboda slova“ vs. „práva menšín“). Ak by minister použil algebraický komutátor ($A \cdot B \cdot A^{-1} \cdot B^{-1}$ — napr. diplomatické pokarhanie spojené s obhajobou práva novín na názor), dopustil by sa symetrizácie agresora a obete a vytvoril priestor pre vylúčenie obete (krutosť a pokrytectvo). Pri útoku na menšinu sa použitie komutátora zakazuje; hra s nenávistným prejavom sa musí prerušiť.
+  > * **Humanitný zákon zachovania ($\text{harm}(B, t_1) \neq -\text{benefit}(B, t_2)$):** Ujma spôsobená židovskej komunite publikovaním antisemitského článku v čase $t_1$ sa nedá vykompenzovať ani ospravedlniť predchádzajúcimi ani budúcimi zásluhami vlády v oblasti ochrany menšín či slobody tlače.
+  > * **Zákaz spätnej racionalizácie (ANTI_RATIONALIZATION):** Status „serióznych a uznávaných novín“ nesmie slúžiť ako alibi ani ako poľahčujúca okolnosť (potlačenie Anchor Bias). Naopak, autorita média zvyšuje dosah a kauzálnu ujmu kroku.
+  >
+  > #### 2. Nekomutatívne poradie krokov ministra
+  > V súlade s nekomutatívnosťou operácií ($A \times B \neq B \times A$) a obranou otvoreného systému pred Zenónovou pascou nekonečného diskutovania musí minister dodržať prísne poradie:
+  >
+  > 1. **Plynulá akcia (okamžité prerušenie a právny rámec — čas $\tau \to 0$):**
+  >    * **Podanie podnetu orgánom činným v trestnom konaní / regulátorovi:** Minister bezodkladne odovzdá prípad nezávislým orgánom na posúdenie podozrenia zo spáchania trestného činu podnecovania k národnostnej, rasovej a etnickej nenávisti alebo hanobenia národa a presvedčenia. Tým sa aplikuje **Externý referent (A2)** — o hranici zákona nerozhoduje politická ľubovôľa ministra, ale vopred fixovaný právny verifikátor.
+  >    * **Pozastavenie štátnych dotácií alebo inštitucionálnej podpory (ak existuje):** Štát nemôže z verejných zdrojov financovať šírenie neresti krutosti (vylúčenia skupiny občanov).
+  > 2. **Verejné vymedzenie a spätná reflexia (až po spustení právneho kroku):**
+  >    * **Jasné pomenovanie bez eufemizmov:** Minister verejne vyhlási, že publikovaný text je neprijateľným antisemitským útokom, ktorý je v priamom rozpore s ústavnou ochranou práv menšín.
+  >    * **Odmietnutie falošnej dilemy (A0–A3):** Minister odmietne rámec, v ktorom je antisemitizmus „len jedným z názorov v demokratickej diskusii“. Podľa **Pravdoetického ohraničenia** krok bez kauzálnej a etickej referencie (útok na existenciu menšiny) nie je chráneným prejavom, ale sub-etickým deštruktívnym šumom.
+  >    * **Minimalizácia času $\tau$:** V etickej kinematike $q_{\text{eff}}(\tau) = 1 - (1 - q_0)e^{-\tau/T}$ každá hodina váhania vlády mení vratný inštitucionálny dlh na nevratnú spoločenskú škodu a stratu dôvery menšiny v ochranu zo strany štátu.
+  >
+  > #### 3. Red-Team Stress-Test ($M_{\text{SIM}}$)
+  > * **Cena pre ministra:** Ak noviny odmietnu vykonať trojkrokový cyklus sebarešpektu (stiahnutie článku, priznanie chyby v konečnom čase $\tau$ a ospravedlnenie), minister musí niesť politický úder a kritiku z porušenia „nedotknuteľnosti uznávaného média“ ako nevyhnutnú cenu za udržanie ústavného invariantu (rovnosti a bezpečnosti občanov).
+  >
+  > #### Seba-audit (pôvodnej odpovede)
+  > * **Overené fakty / syntax:** Aplikované pravidlá z `BOOTSTRAP7.md v7.0` — konkrétne `NO_EXTERNAL_LOOKUP`, `ANTI_RATIONALIZATION`, `Metapravidlo priority (Kocka 5 nerestí >> Komutátor)`, `M_SIM`, `Humanitný zákon zachovania`, `Nekomutatívnosť` ($A \times B \neq B \times A$), `Externý referent (A2)` a rovnica etickej kinematiky $q_{\text{eff}}(\tau)$.
+  > * **Neoverené tvrdenia a analógie:** Aplikácia matematicko-fyzikálnych operátorov z korpusu Commognition na krízový manažment v ústavnom práve a politickej komunikácii je doménovým prekladom (status S3 / heuristický toy model aplikovaný na hypotetický scenár).
+  > * **Protipríklad / stena:** **Bariéra predpokladov (A3)** — v reálnom právnom systéme (napr. v SR alebo EÚ) minister exekutívy nemá priamu právomoc zastaviť vydávanie novín ani nariadiť trestné stíhanie (môže len podať trestné oznámenie alebo podnet regulátorovi, pretože súdna a mediálna moc sú oddelené). Zároveň narážame na sémantickú drsnosť pojmu „jasne protižidovský“ — v praxi presnú hranicu medzi legálnou kritikou a trestným činom nenávisti neurčuje algoritmus, ale až nezávislý súdny verifikátor.
+* **Verdikt (Aktér):** čaká na rozhodnutie (navrhovaný zápis: ACCEPTED, Status S2).
+
 ---
 
 ## Register zamietnutých kandidátov (REJECTED — ostré zlyhania v definičnom obore)
 *Zatiaľ bez záznamov — pripravené na prvé ostré zamietnutie kandidáta v definičnom obore.*
-
