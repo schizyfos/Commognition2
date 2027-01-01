@@ -197,5 +197,3 @@ Nasledujúce prípady nepatria ani medzi `ACCEPTED`, ani medzi ostré `REJECTED`
 ## Register zamietnutých kandidátov (REJECTED — ostré zlyhania v definičnom obore)
 *Zatiaľ bez záznamov — pripravené na prvé ostré zamietnutie kandidáta v definičnom obore.*
 
-*Zatiaľ bez záznamov — pripravené na prvé ostré zamietnutie kandidáta v definičnom obore.*
-
