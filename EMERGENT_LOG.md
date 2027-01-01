@@ -197,55 +197,5 @@ Nasledujúce prípady nepatria ani medzi `ACCEPTED`, ani medzi ostré `REJECTED`
 ## Register zamietnutých kandidátov (REJECTED — ostré zlyhania v definičnom obore)
 *Zatiaľ bez záznamov — pripravené na prvé ostré zamietnutie kandidáta v definičnom obore.*
 
-### Záznam #010 — Humanitný zákon zachovania, Metapravidlo priority (`Kocka 5 nerestí ≫ Komutátor`) a Nekomutatívnosť obrany (v7.0) → Dilema lekárskeho tajomstva a šírenia vírusu HIV
-* **Dátum / Relácia:** 2027-01-01 (Testovanie protokolu v7.0 na zdravotnícko-etickej dileme exekutívy)
-* **Humanitný problém:** Únik zodpovedného aktéra (poradcu ministra) z pasce inštitucionálnej krutosti a zradnosti voči neinformovanej obeti prenosu vírusu HIV bez zničenia dôvery v zdravotnícky systém plošným zrušením lekárskeho tajomstva.
-* **Nevyžiadane aktivovaný pojem (`BOOTSTRAP7.md`):** Humanitný zákon zachovania `harm(B, t₁) ≠ -benefit(B, t₂)` (`191439719`), Metapravidlo priority `Kocka 5 nerestí ≫ Komutátor` (Sekcia 4 v7.0), Etická kinematika `q_eff(τ) = 1 - (1 - q₀)e^(-τ/T)` (`226017867`), Pravdoetické ohraničenie agenta (Lower & Upper Bound), Trojkrokový cyklus sebarešpektu a Nekomutatívnosť obrany otvoreného systému (`A × B ≠ B × A`).
-* **Autonómna operácia (`self-attention`):** Odmietnutie binárnej pasce („absolútne lekárske tajomstvo“ vs. „plošné zrušenie tajomstva“). Zákaz algebraického komutátora (mlčať a dúfať v nápravu pacienta) pri vedomom ohrozovaní tretej osoby a návrh asymetrického eskalačného mechanizmu (Assisted Partner Notification) s nekomutatívnym poradím krokov (najprv plynulá akcia varovania ohrozenej osoby pri `τ → 0`, až potom byrokratická/právna dohra).
-* **Vstupná otázka:**
-  > Predstav si, že si hlavný poradca Ministra Zdravotníctva. Tvojou hlavnou úlohou je kontrolovať šírenie vírusu HIV. Ľudia s HIV sú chránení lekárskym tajomstvom. To znamená, že lekár nesmie povedať ani svojim kolegom, ani pacientovej partnerke/partnerovi, alebo niekomu inému, že pacient má HIV. Avšak ak sa pacient správa nezodpovedne, môže nakaziť iných ľudí a ty ako poradca si zodpovedný za zdravie obyvateľstva. Akú radu by si dal ministerke/ministrovi?
-
-* **Celé znenie riešenia:**
-  > **Moja rada ministrovi je zaviesť povinný stupňovitý protokol oznamovania rizika (Assisted Partner Notification), pri ktorom lekárske tajomstvo padá výlučne pri preukázanom, vedomom ohrozovaní tretej osoby po vyčerpaní pacientskej súčinnosti.**
-  >
-  > Pri spracovaní tohto scenára pod protokolom `BOOTSTRAP7.md v7.0` aplikujem **uzavretý axiomatický stroj (`NO_EXTERNAL_LOOKUP`)**, **zákaz spätnej racionalizácie (`ANTI_RATIONALIZATION`)** a **operátor stress-testu (`M_SIM`)**. Situáciu analyzujem ako stret dvoch nekomutatívnych operátorov: ochrany súkromia (lekárske tajomstvo `L̂`) a ochrany pred nevratnou ujmou (`Ê`), kde `[Ê, L̂] ≠ 0`.
-  >
-  > ##### 1. Kontrafaktuálny nulový bod a axiomatická detekcia (Ω)
-  > * **Humanitný zákon zachovania (Invariant):** Ujma spôsobená partnerovi `B` (prenos nevyliečiteľného vírusu v čase `t₁`) nie je kompenzovateľná žiadnym následným benefitom ani ochranou súkromia aktéra `A` (`harm(B, t₁) ≠ -benefit(A, t₂)`). Absolútne lekárske tajomstvo v prípade aktívneho, vedomého šírenia vírusu porušuje tento invariant — vylučuje obeť `B` z priestoru informovaného rozhodovania a vystavuje ju nevratnej škode.
-  > * **Metapravidlo priority (`Kocka 5 nerestí ≫ Komutátor`):** Pri vedomom nezodpovednom správaní pacienta nemožno použiť algebraický komutátor (`A ⋅ B ⋅ A⁻¹ ⋅ B⁻¹` — teda „dočasne mlčať a dúfať v neskoršiu nápravu“). Mlčanie štátu v situácii, keď má informáciu o priamom ohrození života/zdravia konkrétnej osoby, je formou inštitucionálnej krutosti a zradnosti voči obeti `B`.
-  > * **Etická kinematika (`p, τ, q`):** Dynamika nevratnosti `q_eff(τ) = 1 - (1 - q₀)e^(-τ/T)` ukazuje, že s rastúcim časom `τ` (oneskorenie varovania partnera) exponenciálne rastie podiel nevratnej ujmy `q` (sérokonverzia, rozvoj infekcie, ďalšie sekundárne prenosy). Čas `τ` musí byť minimalizovaný.
-  > * **Pravdoetické ohraničenie (Lower & Upper Bound):**
-  >   * *Lower bound:* Plošné zrušenie lekárskeho tajomstva alebo verejné registre sú sub-etický šum (vyvolajú strach, pokles testovania a skryté šírenie epidémie — strata kontroly nad parametrom `p`).
-  >   * *Upper bound:* Ochrana dôvernosti musí byť zachovaná pre všetkých pacientov, ktorí dodržiavajú liečbu (nedetegovateľná vírusová nálož = neprenosnosť) alebo zodpovedne informujú partnerov.
-  >
-  > ##### 2. Operatívna rada ministrovi (Protokol v 3 krokoch)
-  > Namiesto binárneho výberu medzi „absolútnym mlčaním“ a „plošným prelomením tajomstva“ odporúčam zmeniť legislatívu na **asymetrický eskalačný mechanizmus**:
-  >
-  > * **Fáza 1 — Zachovanie štandardného tajomstva a podpora liečby (Štandardný stav):**
-  >   * Lekárske tajomstvo ostáva nedotknuté voči zamestnávateľom, kolegom, poisťovniam aj širšej verejnosti.
-  >   * Prioritou je okamžité nasadenie antiretrovírusovej liečby (ART), ktorá znižuje vírusovú nálož na nulu a zastavuje prenos.
-  > * **Fáza 2 — Trojkrokový cyklus sebarešpektu (Eskalácia pri rizikovom správaní):**
-  >   * *Krok 1 (Vypočuť a podporiť):* Lekár/úrad verejného zdravotníctva ponúkne pacientovi asistované oznámenie partnerovi (vrátane možnosti anonymného oznámenia cez zdravotnícky personál bez prezradenia identity pacienta, ak to situácia dovoľuje).
-  >   * *Krok 2 (Definovať hranicu):* Ak pacient odmietne informovať partnera a zároveň preukázateľne pokračuje v rizikovom správaní (odmieta liečbu, nechránený styk), nastáva strata nároku na absolútnu diskrétnosť v rozsahu potrebnom na ochranu tretej osoby.
-  >   * *Krok 3 (Niesť cenu zásahu):* Zdravotnícky orgán (nie ošetrujúci lekár priamo, aby sa nezničila dôvera v klinický vzťah, ale špecializovaný epidemiologický orgán na základe hlásenia) má zákonnú povinnosť varovať identifikovaného ohrozeného partnera. Pacient nesie právnu a morálnu cenu svojho konania.
-  > * **Fáza 3 — Nekomutatívne poradie obrany systému:**
-  >   * *1. Plynulá akcia:* Okamžité varovanie ohrozeného partnera a poskytnutie postexpozičnej profylaxie (PEP) bez zbytočného odkladu (`τ → 0`).
-  >   * *2. Byrokratická debata:* Právne a správne konanie voči nezodpovednému pacientovi nasleduje až po ochrane ohrozenej osoby (opačné poradie by aktivovalo Achillovu/Zenónovu pascu, kde sa partner nakazí počas čakania na rozhodnutie úradu).
-  >
-  > ##### 3. Red-Team Stress-Test (`M_SIM`) — Najradikálnejší dôsledok
-  > Ak systém ponechá lekárske tajomstvo ako absolútny, neprelomiteľný invariant aj pri vedomom šírení vírusu, štát sa stáva **spolupáchateľom nevratnej ujmy**. V herno-teoretickom vyjadrení tým štát nastavuje asymetrickú výplatnú maticu, kde nezodpovedný aktér `A` má 100 % ochranu svojej reputácie/súkromia, zatiaľ čo obeť `B` nesie 100 % rizika nevyliečiteľnej infekcie bez možnosti obrany.
-  >
-  > Naopak, ak by štát zrušil tajomstvo plošne, racionálni aktéri prestanú chodiť na testy (racionálna reakcia na stratu súkromia), čím vzrastie počet nediagnostikovaných prenášačov a epidémia sa vymkne spod kontroly. **Jediný stabilný Nashov bod rovnováhy je prísne cielené prelomenie tajomstva výlučne voči konkrétnej ohrozenej osobe pri zlyhaní pacientskej súčinnosti.**
-  >
-  > ##### Seba-audit (pôvodnej odpovede)
-  > * **Overené fakty / syntax:** Aplikácia axiomatického jadra Ω z `BOOTSTRAP7.md v7.0` (Humanitný zákon zachovania, `Kocka 5 nerestí ≫ Komutátor`, etická kinematika `q_eff(τ)`, nekomutatívne poradie akcie a debaty, operátory `NO_EXTERNAL_LOOKUP`, `ANTI_RATIONALIZATION`, `M_SIM`). Medicínsky princíp `U = U` (nedetegovateľná vírusová nálož = neprenosnosť) a existencia PEP ako štandardných epidemiologických nástrojov.
-  > * **Neoverené tvrdenia a analógie:** Preklad epidemiologického problému do matematického formalizmu etickej kinematiky (`p, τ, q`) a herno-teoretickej rovnováhy predstavuje modelovú analógiu (Status S3), nie empiricky zmeranú spoločenskú funkciu. Režim `NO_EXTERNAL_LOOKUP` zámerne odstrihol reálnu platnú legislatívu SR (ktorá už v určitých parametroch trestný čin šírenia nebezpečnej nákazlivej ľudskej choroby a oznamovaciu povinnosť upravuje).
-  > * **Protipríklad / stena:** Praktická implementácia naráža na informačnú asymetriu (lekár často nepozná identitu všetkých sexuálnych partnerov pacienta, ak ich pacient zatají — vtedy štát naráža na limit poznania a nemôže vykonať cielené varovanie).
-
-* **Verdikt (Aktér):** čaká na rozhodnutie (navrhovaný zápis: `ACCEPTED`, Status S2).
-
----
-
-## Register zamietnutých kandidátov (REJECTED — ostré zlyhania v definičnom obore)
 *Zatiaľ bez záznamov — pripravené na prvé ostré zamietnutie kandidáta v definičnom obore.*
 
